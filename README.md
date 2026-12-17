@@ -14,3 +14,4 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/curiosidades-espacio.mp4` | Curiosidades: espacio |
 | `videos/curiosidades-cuerpo.mp4` | Curiosidades: cuerpo humano |
 | `videos/ya-casi-estoy-lista.mp4` | Ya casi estoy lista (parte 2) |
+| `videos/toby-parte-2.mp4` | Toby parte 2: el árbol |
