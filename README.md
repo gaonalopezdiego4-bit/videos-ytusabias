@@ -18,3 +18,4 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/secretos-de-perros.mp4` | Secretos de perros, por Toby |
 | `videos/camilo-parte-3.mp4` | Camilo parte 3: llegamos a tiempo |
 | `videos/toby-parte-3.mp4` | Toby parte 3: la pecera |
+| `videos/mama-latina.mp4` | Mamá latina: lo que dice vs. lo que significa |
