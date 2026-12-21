@@ -27,7 +27,7 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
 
 ## Guion 1: "La novena"
 
-**Duración:** ~1:55 · **Narrador:** segunda persona · **Publicar:** 21 al 24 de diciembre
+**Duración:** ~2:00 · **Narrador:** segunda persona · **Publicar:** 21 al 24 de diciembre
 
 | # | Voz | Lo que se ve | Texto / sonido / música |
 |---|---|---|---|
@@ -77,7 +77,7 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
 
 ## Guion 2: "El ascensor"
 
-**Duración:** ~1:55 · **Narrador:** segunda persona
+**Duración:** ~2:18 · **Narrador:** segunda persona
 
 | # | Voz | Lo que se ve | Texto / sonido / música |
 |---|---|---|---|
@@ -85,15 +85,15 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
 | 2 | **Celador (citófono):** No salga. Y si alguien se sube, no le diga en qué piso vive. | Citófono del ascensor titilando. | Voz con interferencia |
 | 3 | **Narrador:** Son las dos y catorce de la madrugada. Vienes de una fiesta. En la portería, que estaba sola, te encontraste a tu hermano Mateo. Dijo que bajó a esperarte. | Portería vacía; Mateo en chaqueta y gorra, sonriendo. | Texto: **2:14 a. m.** |
 | 4 | **Narrador:** Viven en el séptimo. | Mateo espicha el 7 dentro del ascensor. | |
-| 5 | **Narrador:** En la pantallita, donde va el número del piso, ahora dice tres minutos. Y empieza a bajar. | Pantalla: **3:00 → 2:59**. | Tic de reloj |
-| 6 | **Mateo:** Es don Jairo molestando. | Mateo espicha el 7 diez veces. | Clics rápidos |
+| 5 | **Narrador:** En la pantallita, donde va el número del piso, ahora dice dos minutos. Y empieza a bajar. | Pantalla: **2:00 → 1:59**. | Tic de reloj |
+| 6 | **Mateo:** Es don Jairo, el celador, molestando. | Mateo espicha el 7 diez veces. | Clics rápidos |
 | 7 | **Narrador:** Las puertas no se cierran. Afuera hay un pasillo igualito al de ustedes. Pero los apartamentos van al revés: setecientos diez, setecientos nueve, setecientos ocho… | Pasillo idéntico; números de puertas al revés. | |
 | 8 | **Narrador:** Al fondo sale doña Gloria, la vecina del setecientos uno, en bata. Camina hacia ustedes sin mover los brazos. | Señora en bata, brazos pegados al cuerpo, sonrisa fija. | Chanclas arrastrándose. Música protagonista |
 | 9 | **Doña Gloria:** ¿Para qué piso van, mijos? | Primer plano en la puerta. | |
 | 10 | **Narrador:** Mateo abre la boca. Tú se la tapas. | Tu mano tapando la boca de Mateo. | |
 | 11 | **Narrador:** Te llega un WhatsApp de don Jairo: una foto de la cámara del ascensor, de ahora mismo. Estás tú. Solo tú. | Foto en blanco y negro desde la esquina del techo: tú, nadie más. | **Música se corta → golpe en "Solo tú"** |
 | 12 | **Narrador:** Miras a tu lado. Mateo está ahí. Respirando. | Mateo, quieto, mirándote. | Respiración |
-| 13 | **Celador (citófono):** Su hermano subió hace una hora y no ha bajado. Lo que está con usted no es él. Yo no puedo subir: en mi pantalla, ese ascensor no está en ningún piso. Y cuando el reloj llegue a cero, las puertas se cierran. Con quien esté adentro. | Citófono titilando. Pantalla: **0:45**. | Voz con interferencia |
+| 13 | **Celador (citófono):** Su hermano subió hace una hora y no ha bajado. Lo que está con usted no es él. Yo no puedo subir: en mi pantalla, ese ascensor no está en ningún piso. Y cuando el reloj llegue a cero, las puertas se cierran. Con quien esté adentro. | Citófono titilando. Pantalla: **0:51**. | Voz con interferencia |
 | 14 | **Mateo:** Eso no lo mandó don Jairo. Don Jairo no tiene tu número. | Mano de Mateo en tu brazo. | |
 | 15 | **Narrador:** Y es verdad. Pero en el espejo del ascensor, el reflejo de Mateo no está espichando el siete. Está espichando el cero. | Espejo: el reflejo con el dedo en el **0**; el Mateo real, quieto. | **Silencio → golpe en "cero"** |
 | 16 | **Narrador:** Doña Gloria pone un pie adentro. Quedan treinta segundos. | Chancla entrando. Pantalla: **0:30**. | Crescendo |
@@ -104,6 +104,33 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
 **Ideas para la parte 2:**
 - **Gana A:** el ascensor sube al séptimo, pero en tu apartamento ya hay luz y alguien con tu voz pregunta "¿quién es?".
 - **Gana B:** en cada piso de la escalera hay un Mateo distinto pidiéndote que lo esperes.
+
+### Plan visual (fase 7)
+
+| # | Lo que se ve | Aparece en la palabra | Tensión | Cara | Color y luz | Cámara |
+|---|---|---|---|---|---|---|
+| 1 | Botón **0** ya encendido (primer fotograma); las puertas se abren al pasillo oscuro | "cero" | 3 | — | Frío; rojo solo en el 0 | Acercamiento al panel; corte a las puertas |
+| 2 | Citófono, luz que titila al hablar | — | 3 | — | Frío | Quieta |
+| 3 | Portería sola; Mateo sonriendo | "Mateo" | 1 | Mateo sonríe (calma) | Cálido | Lenta hacia Mateo |
+| 4 | Recuerdo: mano espicha el 7; el **0 todavía no existe** | "séptimo" | 2 | — | Neutro | Acercamiento al 7 |
+| 5 | Pantalla: 0 → **2:00** | "minutos" | 3 | — | Rojo del reloj (amenaza) | Quieta |
+| 6 | Mateo bromea y espicha el 7; detrás, el **espejo** (pista sembrada) | — | 2 | Mateo ríe | Neutro | Quieta |
+| 7 | Pasillo igual; placas 710, 709, 708 aparecen al nombrarlas | "diez", "nueve", "ocho" | 3 | — | Luces que titilan | Entra al pasillo |
+| 8 | Doña Gloria al fondo, **a contraluz**, brazos pegados | "doña" | 4 | Silueta | Oscuro | Lenta hacia ella |
+| 9 | Doña Gloria en la puerta, **media sombra**, cabeza ladeada | — | 4 | Sonrisa fija, ojos sin pestañear | Luz fría desde abajo | Quieta |
+| 10 | Mateo abre la boca; tu mano se la tapa | "boca", "tapas" | 4 | Mateo sorprendido | Frío | Quieta |
+| 11 | WhatsApp de don Jairo; foto de la cámara: una sola persona | "WhatsApp"; corte de cerca en "Solo" | 4 | — | Blanco y negro | **Quieta en el silencio**, corte en "Solo" |
+| 12 | Mateo quieto, respirando | — | 4 | Sin sonrisa, ojos fijos, sin pestañear | Más frío | Lenta hacia la cara |
+| 13 | Citófono; pantalla 0:51 | — | 4 | — | Frío | Quieta |
+| 14 | Mateo serio, mano en tu brazo | — | 4 | Párpados a media, cejas bajas | Frío | Quieta |
+| 15 | Espejo: el real quieto; el reflejo **sonríe** y espicha el 7… y el **0** | "cero" | 5 | Real inexpresivo; reflejo sonriendo | Rojo solo en el 0 | **Quieta en el silencio**, corte al dedo en "cero" |
+| 16 | Chancla entrando; pantalla 0:30 | "pie", "treinta" | 5 | — | Oscuro | Quieta |
+| 17 | Doña Gloria completa por primera vez | "¿Para…" | 5 | Sonrisa fija, cabeza ladeada | **Rojo** (clímax) | Acercamiento |
+| 18 | Tarjetas A (botón 7) y B (escaleras) | "A", "B" | 3 | — | Neutro | Quieta |
+
+Golpes visuales (temblor y destello): solo en "cero" (inicio), "Solo tú", "cero" (espejo) y la segunda pregunta de doña Gloria.
+
+**Música por momentos:** pista principal (`terror-01`) con su golpe en "cero" → `terror-03` (latidos y reloj) cuando arranca la cuenta → `terror-01` manda cuando aparece doña Gloria → silencio y golpe en "Solo tú" → latido rápido mientras habla el celador → silencio y golpe en "cero" → subida que estalla en la segunda pregunta de doña Gloria.
 
 ### Reporte del filtro
 - **Fase 1:** idea elegida con 24/25 (lugar universal, regla clara, final muy discutible).
@@ -120,13 +147,22 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
   - "¿Por qué no salen por las escaleras desde el principio?" → es justo la opción B, y tiene un precio: dejar a Mateo.
   - "¿Cómo sabe que el reflejo no es un error?" → el reflejo hace algo distinto (espichar el cero) mientras el Mateo real está quieto: no puede ser un reflejo normal.
 - **Fase 6 (producción):** "2:14" y "701" pasaron a palabras en la voz (en pantalla siguen en números); voces: narrador David Misterioso, Mateo Santiago, doña Gloria Amparo (abuela), celador Miguel Cine con filtro de citófono; ~1.250 caracteres de voz.
-- **Duración final:** ~1:55 · **Caracteres de voz:** ~1.250.
+- **Fase 7 (visual):**
+  - El reloj saltaba entre tomas (2:30 → 2:07 → 0:55) y no cuadraba con "tres minutos" → la voz dice "dos minutos" y el reloj corre parejo: 2:00 → 0:51 (celador) → 0:30 ("treinta segundos").
+  - Mateo sonreía en "Respirando" → ahora está inexpresivo, con los ojos fijos.
+  - Doña Gloria se veía tierna → contraluz al fondo, media sombra en la puerta y completa solo al final, con cabeza ladeada y brazos pegados.
+  - La gorra de Mateo era roja → verde; el rojo queda solo para el reloj, el botón 0 y el clímax.
+  - En el recuerdo del botón 7 aparecía el 0, que todavía no existía → se quitó.
+  - El espejo no aparecía antes del final → se ve detrás de Mateo desde la toma 6.
+  - El reflejo espichaba el 0 antes de que la voz lo dijera → cambia justo en "cero".
+  - Mateo aclara que don Jairo es el celador, para que se entienda el WhatsApp.
+- **Duración final:** ~2:18 · **Caracteres de voz:** ~1.610.
 
 ---
 
 ## Guion 3: "La excursión" (parte 1)
 
-**Duración:** ~1:35 · **Formato:** solo diálogos, cámara en primera persona (eres un estudiante del bus).
+**Duración:** ~1:46 · **Formato:** solo diálogos, cámara en primera persona (eres un estudiante del bus).
 
 **Personajes:** Profe Patricia, don Hernando (conductor), Kevin, Sofi y Juanes. **Escenario:** bus escolar bajando de noche por una carretera de montaña después de una salida a una represa, con niebla.
 
@@ -140,7 +176,7 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
 | 6 | Don Hernando | ¡Ciérrela, mijo! | La ventana cierra de golpe |
 | 7 | — | — | **Tres golpes en el techo.** Todos miran arriba. Música se corta |
 | 8 | Profe Patricia | Una rama. Tranquilos. Vamos a contarnos, como en la mañana. Salimos treinta y uno. | La profe de pie en el pasillo |
-| 9 | Profe Patricia | …veintinueve, treinta, treinta y uno… treinta y dos. | Su dedo se detiene **en el puesto vacío al lado de Juanes** · **golpe** |
+| 9 | Profe Patricia | Veintiocho, veintinueve, treinta, treinta y uno… treinta y dos. | El 31 es Juanes, en la última fila; el 32 cae **en el puesto vacío a su lado** · **golpe** |
 | 10 | Kevin | Profe, ahí no hay nadie. | |
 | 11 | Profe Patricia | Ya sé. Pero conté treinta y dos. | La profe baja la mano despacio |
 | 12 | Don Hernando | *(en voz baja)* Profesora… esa curva ya la pasamos. Tres veces. | Parabrisas: la misma curva con la misma valla oxidada |
@@ -161,6 +197,30 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
 
 **Ideas para la parte 2:** la profe vuelve a contar y ahora son treinta y uno… pero el que falta es Juanes, y su maleta está en el puesto vacío.
 
+### Plan visual (fase 7)
+
+| # | Lo que se ve | Aparece en la palabra | Tensión | Cara | Color y luz | Cámara |
+|---|---|---|---|---|---|---|
+| 1 | Pasillo del bus, PARTE 1 | — | 1 | — | Luz cálida | Lenta |
+| 2–4 | Kevin con "Sin señal"; Sofi y la ventana que se empaña; ojos de don Hernando en el retrovisor | — | 1–2 | Normales | Cálido | Quieta |
+| 5 | Juanes forcejea con la ventana; a su lado, el **puesto vacío** (pista sembrada) | — | 2 | Esfuerzo | Cálido | Quieta |
+| 7 | Tres golpes en el techo: la luz parpadea en cada golpe | golpe 1, 2, 3 | 3 | — | Cálido | Sacudida corta |
+| 8–9 | Conteo: los números aparecen en cada palabra; **31 es Juanes, 32 el puesto vacío** | "Veintiocho" … "dos" | 4 | — | Cálido; el 32 en rojo | **Quieta en el silencio**, corte de cerca en "dos" |
+| 10–11 | Kevin asustado; la profe baja la mano despacio | — | 4 | Ojos abiertos, cejas preocupadas | Cálido → más oscuro | Lenta |
+| 12 | Parabrisas con niebla; la **misma valla oxidada** pasa | "curva" | 4 | — | Oscuro | Quieta |
+| 13 | Tarjeta 40 MINUTOS DESPUÉS | — | 4 | — | **Gris azulado** desde aquí | Lenta |
+| 14–17 | Kevin y Sofi cansados; celular: "Llamada fallida" y el mensaje de la mamá | "llamada", "mensaje" | 3–4 | Párpados a media; Sofi asustada | Frío | Acercamiento al mensaje |
+| 18–21 | Juanes le susurra al puesto vacío; en el vidrio empañado aparece una **mano pequeña** | "contó" | 4–5 | Juanes sonríe tranquilo | Frío | Lenta hacia Juanes |
+| 22 | Frenazo; la puerta se abre sola y entra niebla | — | 5 | — | **Rojo** (luz de emergencia) | Sacudida |
+| 23 | Don Hernando grita | — | 5 | Ojos muy abiertos | Rojo | Quieta |
+| 24 | Tu ventana empañada: **una mano por cada golpe** | golpe 1, 2, 3 | 5 | — | Rojo | Sacudida en cada golpe |
+| 25 | Juanes te mira a la cámara | "Dice…" | 5 | Sonrisa fija, sin pestañear | Rojo | Acercamiento |
+| 26 | ¿Quién se baja con él? Comenta · PARTE 2 MAÑANA | — | 3 | — | Oscuro | Quieta |
+
+El "nuevo" nunca se ve completo: solo el puesto vacío, el número 32 y las manos en el vidrio. Golpes visuales: "treinta y dos", el frenazo, el tercer golpe en tu ventana y la última frase de Juanes. Nadie lleva rojo puesto; el rojo entra con el frenazo.
+
+**Música por momentos:** viento con campana (`terror-04`, carretera con niebla) → silencio para los golpes del techo → latidos (`terror-03`) mientras la profe cuenta → golpe de `terror-01` en "treinta y dos" → golpe del pulso en "40 minutos después" y latido rápido → cajita de música (`terror-02`) cuando Juanes habla con el nuevo → silencio en el frenazo y viento por la puerta → subida de `terror-01` bajo los golpes en tu ventana, que estalla cuando Juanes te mira.
+
 ### Reporte del filtro
 - **Fase 1:** idea elegida con 21/25 (colegio y excursión muy reconocibles; formato de solo diálogos para variar).
 - **Fase 3:** la profe dice al inicio cuántos salieron (31), así el 32 se entiende sin explicación.
@@ -173,4 +233,10 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
   - "¿Por qué no se bajan y caminan?" → noche, niebla y montaña; el conductor lo prohíbe, y la puerta que se abre sola es justamente la amenaza.
   - "Si el nuevo es invisible, ¿cómo lo contó la profe?" → es el misterio central; la profe lo admite ("ya sé, pero conté treinta y dos") y queda para la parte 2.
 - **Fase 6 (producción):** números de la voz en palabras; voces: profe Lily, don Hernando Miguel Cine, Kevin Santiago, Sofi Sandra, Juanes Lulu; ~900 caracteres de voz.
-- **Duración final:** ~1:35 · **Caracteres de voz:** ~900.
+- **Fase 7 (visual):**
+  - La profe contaba hacia un puesto que no se veía → el 31 es Juanes y el 32 cae en el puesto vacío a su lado, visible desde la toma 5.
+  - "Llamada fallida" aparecía antes de que Kevin lo dijera → aparece en "llamada".
+  - El "nuevo" se muestra solo por partes: el puesto vacío, el 32 en rojo y manos en el vidrio empañado (una por golpe).
+  - Luz cálida al inicio, gris azulada desde "40 minutos después" y roja desde el frenazo.
+  - Se agregó la risita de Juanes como línea de voz.
+- **Duración final:** ~1:46 · **Caracteres de voz:** ~890.
