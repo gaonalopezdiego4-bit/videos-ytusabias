@@ -70,8 +70,8 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
   - "¿Por qué no se levanta y se va?" → la mamá falsa le aprieta la rodilla y no lo suelta; además las dos opciones del final son las únicas salidas.
   - "¿Por qué la abuela no cuenta ella misma?" → no puede dejar de rezar: habla sin parar el rosario (se ve en la escena 2).
   - "¿Cómo sabe cuál figurita es la suya?" → las figuritas están pintadas con la ropa de cada uno; la tuya tiene tu chaqueta.
-- **Fase 6 (producción):** horas y números de la voz escritos como se dicen; voces fijas (narrador David Misterioso, abuela Amparo, mamá Lily, Andrés Santiago); ~1.050 caracteres de voz.
-- **Duración final:** ~1:55 · **Caracteres de voz:** ~1.050.
+- **Fase 6 (producción):** horas y números de la voz escritos como se dicen; voces fijas (narrador David Misterioso, abuela Amparo, mamá Lily, Andrés Santiago); ~1.330 caracteres de voz.
+- **Duración final:** ~1:55 · **Caracteres de voz:** ~1.330.
 
 ---
 
