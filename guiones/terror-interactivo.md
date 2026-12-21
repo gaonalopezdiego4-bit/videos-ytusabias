@@ -1,6 +1,6 @@
 # Guiones: terror interactivo "¿Qué haces?"
 
-Tres guiones en el formato de las referencias: historia de 1:30 a 2:00, subtítulos palabra por palabra y un final abierto para que el público vote en comentarios. Los tres pasaron por el filtro de `guiones/FILTRO.md`.
+Tres guiones en el formato de las referencias: historia de 1:30 a 2:00, subtítulos palabra por palabra y un final abierto para que el público vote en comentarios. Los tres pasaron por el filtro de `guiones/FILTRO.md` (versión 2, 6 fases).
 
 Música: `musica/terror-01-cuatro-platos.mp3` (principal). La música baja debajo de la voz, sube cuando no hay voz, **se corta justo antes de cada revelación** y entra con un **golpe** en la revelación.
 
@@ -41,11 +41,11 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
 | 8 | **Andrés:** ¡Ay, eso es la abuela asustándonos! ¡Ven, ven, ven! | Andrés con buzo navideño, sacude las maracas, se ríe. | Maracas |
 | 9 | **Narrador:** Nadie lo sigue. Solo una voz, al fondo, más lenta que todas. | Cámara se acerca a la figura de la ruana. | |
 | 10 | **Ruana:** Veeen… veeen… | La figura de la ruana, inmóvil, cabeza ladeada. | Voz lenta y grave con eco. Música protagonista |
-| 11 | **Narrador:** En el pesebre ya no hay pastores. Hay catorce figuritas de barro. Son ustedes. Y la tuya está mirando hacia la ventana. | Pesebre con 14 figuritas de barro; zoom a la tuya, de lado, mirando a la ventana. | **Música se corta en "Son ustedes"; golpe en "ventana"** |
+| 11 | **Narrador:** En el pesebre ya no hay pastores. Hay catorce figuritas de barro. Son ustedes. Y la tuya está mirando hacia la ventana. | Pesebre con 14 figuritas de barro pintadas con la ropa de cada uno; zoom a la tuya (misma chaqueta azul), de lado, mirando a la ventana. | **Música se corta en "Son ustedes"; golpe en "ventana"** |
 | 12 | **Narrador:** Te escribe tu mamá. | Celular en la mano: grupo "Familia". | Vibración. Texto: **11:56 p. m.** |
 | 13 | **Mamá (mensaje):** Ya casi llegamos, hay un trancón horrible. Guárdennos natilla. | Burbuja del mensaje de "Mamá". | |
 | 14 | **Narrador:** Pero tu mamá está sentada a tu lado. | La mamá a tu lado, rezando con un devocionario. | |
-| 15 | **Mamá (a tu lado):** No mires el celular, mi amor. Cuenta otra vez. | Abre los ojos y te mira, sonrisa quieta. | |
+| 15 | **Mamá (a tu lado):** No mires el celular, mi amor. Cuenta otra vez. | Abre los ojos y te mira, sonrisa quieta; su mano te aprieta la rodilla y no te suelta. | |
 | 16 | **Narrador:** Si tu mamá no ha llegado… nunca fueron trece. En la pared, su sombra no tiene devocionario. Tiene algo largo, levantado detrás de ti. | Pared con las sombras de todos; la sombra de la mamá sube algo largo detrás de la tuya. | **Música se corta en "Tiene algo largo"**; silencio total |
 | 17 | **Narrador:** Queda un minuto. Todos se ponen de pie para el último coro. Y la figura de la ruana se da vuelta: tiene tu cara… hecha de barro. | La figura de la ruana de espaldas; se da vuelta: cara de barro. | **Crescendo → golpe fuerte al darse vuelta.** Texto: **11:59** |
 | 18 | **Narrador:** ¿Qué haces? La A: cantas con todos, para que no sepan que ya te diste cuenta. O la B: soplas las velas antes de las doce. | Tarjetas A (maracas) y B (vela). | Texto: **A** / **B** |
@@ -66,7 +66,12 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
   - Si la mamá real viene en camino, la de al lado también sobra → giro "nunca fueron trece".
   - La opción A rompía la regla sin razón → "para que no sepan que ya te diste cuenta".
 - **Fase 5:** el narrador ahora cuenta que la figura de la ruana se da vuelta (antes solo se veía, y solo con audio no se entendía). Las horas en pantalla avanzan en orden: 11:50 → 11:53 → 11:56 → 11:59.
-- **Duración final:** ~1:55.
+- **Fase 5 (abogado del diablo):**
+  - "¿Por qué no se levanta y se va?" → la mamá falsa le aprieta la rodilla y no lo suelta; además las dos opciones del final son las únicas salidas.
+  - "¿Por qué la abuela no cuenta ella misma?" → no puede dejar de rezar: habla sin parar el rosario (se ve en la escena 2).
+  - "¿Cómo sabe cuál figurita es la suya?" → las figuritas están pintadas con la ropa de cada uno; la tuya tiene tu chaqueta.
+- **Fase 6 (producción):** horas y números de la voz escritos como se dicen; voces fijas (narrador David Misterioso, abuela Amparo, mamá Lily, Andrés Santiago); ~1.050 caracteres de voz.
+- **Duración final:** ~1:55 · **Caracteres de voz:** ~1.050.
 
 ---
 
@@ -78,17 +83,17 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
 |---|---|---|---|
 | 1 | **Narrador:** El ascensor de tu edificio se abre en un piso que no existe. El cero. | Panel: se ilumina un botón **0** que antes no estaba. Las puertas se abren a un pasillo oscuro. | *Ding* deformado, golpe |
 | 2 | **Celador (citófono):** No salga. Y si alguien se sube, no le diga en qué piso vive. | Citófono del ascensor titilando. | Voz con interferencia |
-| 3 | **Narrador:** Son las 2:14 de la madrugada. Vienes de una fiesta. En la portería, que estaba sola, te encontraste a tu hermano Mateo. Dijo que bajó a esperarte. | Portería vacía; Mateo en chaqueta y gorra, sonriendo. | Texto: **2:14 a. m.** |
+| 3 | **Narrador:** Son las dos y catorce de la madrugada. Vienes de una fiesta. En la portería, que estaba sola, te encontraste a tu hermano Mateo. Dijo que bajó a esperarte. | Portería vacía; Mateo en chaqueta y gorra, sonriendo. | Texto: **2:14 a. m.** |
 | 4 | **Narrador:** Viven en el séptimo. | Mateo espicha el 7 dentro del ascensor. | |
 | 5 | **Narrador:** En la pantallita, donde va el número del piso, ahora dice tres minutos. Y empieza a bajar. | Pantalla: **3:00 → 2:59**. | Tic de reloj |
 | 6 | **Mateo:** Es don Jairo molestando. | Mateo espicha el 7 diez veces. | Clics rápidos |
 | 7 | **Narrador:** Las puertas no se cierran. Afuera hay un pasillo igualito al de ustedes. Pero los apartamentos van al revés: setecientos diez, setecientos nueve, setecientos ocho… | Pasillo idéntico; números de puertas al revés. | |
-| 8 | **Narrador:** Al fondo sale doña Gloria, la vecina del 701, en bata. Camina hacia ustedes sin mover los brazos. | Señora en bata, brazos pegados al cuerpo, sonrisa fija. | Chanclas arrastrándose. Música protagonista |
+| 8 | **Narrador:** Al fondo sale doña Gloria, la vecina del setecientos uno, en bata. Camina hacia ustedes sin mover los brazos. | Señora en bata, brazos pegados al cuerpo, sonrisa fija. | Chanclas arrastrándose. Música protagonista |
 | 9 | **Doña Gloria:** ¿Para qué piso van, mijos? | Primer plano en la puerta. | |
 | 10 | **Narrador:** Mateo abre la boca. Tú se la tapas. | Tu mano tapando la boca de Mateo. | |
 | 11 | **Narrador:** Te llega un WhatsApp de don Jairo: una foto de la cámara del ascensor, de ahora mismo. Estás tú. Solo tú. | Foto en blanco y negro desde la esquina del techo: tú, nadie más. | **Música se corta → golpe en "Solo tú"** |
 | 12 | **Narrador:** Miras a tu lado. Mateo está ahí. Respirando. | Mateo, quieto, mirándote. | Respiración |
-| 13 | **Celador (citófono):** Su hermano subió hace una hora y no ha bajado. Lo que está con usted no es él. Y cuando ese reloj llegue a cero, las puertas se cierran. Con quien esté adentro. | Citófono titilando. Pantalla: **0:45**. | Voz con interferencia |
+| 13 | **Celador (citófono):** Su hermano subió hace una hora y no ha bajado. Lo que está con usted no es él. Yo no puedo subir: en mi pantalla, ese ascensor no está en ningún piso. Y cuando el reloj llegue a cero, las puertas se cierran. Con quien esté adentro. | Citófono titilando. Pantalla: **0:45**. | Voz con interferencia |
 | 14 | **Mateo:** Eso no lo mandó don Jairo. Don Jairo no tiene tu número. | Mano de Mateo en tu brazo. | |
 | 15 | **Narrador:** Y es verdad. Pero en el espejo del ascensor, el reflejo de Mateo no está espichando el siete. Está espichando el cero. | Espejo: el reflejo con el dedo en el **0**; el Mateo real, quieto. | **Silencio → golpe en "cero"** |
 | 16 | **Narrador:** Doña Gloria pone un pie adentro. Quedan treinta segundos. | Chancla entrando. Pantalla: **0:30**. | Crescendo |
@@ -110,7 +115,12 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
   - La opción A ahora tiene una razón para tentar: el ascensor no arranca con el botón.
   - Se quitó "sola" para no asumir el género de quien ve.
 - **Fase 5:** la pantalla del ascensor avanza en orden (3:00 → 0:45 → 0:30) y coincide con la narración.
-- **Duración final:** ~1:55.
+- **Fase 5 (abogado del diablo):**
+  - "¿Por qué el celador no sube a ayudar?" → lo dice él: en su pantalla el ascensor no está en ningún piso.
+  - "¿Por qué no salen por las escaleras desde el principio?" → es justo la opción B, y tiene un precio: dejar a Mateo.
+  - "¿Cómo sabe que el reflejo no es un error?" → el reflejo hace algo distinto (espichar el cero) mientras el Mateo real está quieto: no puede ser un reflejo normal.
+- **Fase 6 (producción):** "2:14" y "701" pasaron a palabras en la voz (en pantalla siguen en números); voces: narrador David Misterioso, Mateo Santiago, doña Gloria Amparo (abuela), celador Miguel Cine con filtro de citófono; ~1.250 caracteres de voz.
+- **Duración final:** ~1:55 · **Caracteres de voz:** ~1.250.
 
 ---
 
@@ -137,7 +147,7 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
 | 13 | — | — | Tarjeta: **40 MINUTOS DESPUÉS**. Música protagonista |
 | 14 | Kevin | ¿Hace cuánto vamos bajando? | Luz gris azulada; todos cansados |
 | 15 | Sofi | Como una hora. Y la represa estaba a veinte minutos. | |
-| 16 | Kevin | Volvió la señal… Mi mamá: «¿Por qué no contestas? El colegio dice que el bus nunca salió del parque». | Notificación con el mensaje |
+| 16 | Kevin | Volvió la señal… pero no entra ninguna llamada. Solo un mensaje de mi mamá: «¿Por qué no contestas? El colegio dice que el bus nunca salió del parque». | Kevin llama: "Llamada fallida". Luego entra la notificación |
 | 17 | Sofi | ¿Cómo que nunca salió? | |
 | 18 | — | — | Risita bajita: Juanes habla con el puesto vacío |
 | 19 | Sofi | Juanes… ¿con quién estás hablando? | |
@@ -158,4 +168,9 @@ Se eligen las tres primeras: tienen los mejores ganchos y usan lugares y costumb
   - El puesto contado como 32 no tenía relación con el "nuevo" → ahora es el puesto vacío al lado de Juanes, y Juanes lo dice: "el que la profe contó".
   - Kevin decía "salimos treinta y uno" después del conteo → ahora lo dice la profe antes, y Kevin señala que ahí no hay nadie.
 - **Fase 5:** la pregunta final se alinea con la historia: "¿Quién se baja con él?".
-- **Duración final:** ~1:35.
+- **Fase 5 (abogado del diablo):**
+  - "¿Por qué no llaman a la policía?" → Kevin lo intenta: no entra ninguna llamada, solo el mensaje.
+  - "¿Por qué no se bajan y caminan?" → noche, niebla y montaña; el conductor lo prohíbe, y la puerta que se abre sola es justamente la amenaza.
+  - "Si el nuevo es invisible, ¿cómo lo contó la profe?" → es el misterio central; la profe lo admite ("ya sé, pero conté treinta y dos") y queda para la parte 2.
+- **Fase 6 (producción):** números de la voz en palabras; voces: profe Lily, don Hernando Miguel Cine, Kevin Santiago, Sofi Sandra, Juanes Lulu; ~900 caracteres de voz.
+- **Duración final:** ~1:35 · **Caracteres de voz:** ~900.
