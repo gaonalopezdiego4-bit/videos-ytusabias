@@ -1,0 +1,21 @@
+[
+ ["n1","nar","El ascensor de tu edificio se abre en un piso que no existe. El cero."],
+ ["c1","celador","No salga. Y si alguien se sube, no le diga en qué piso vive."],
+ ["n2","nar","Son las dos y catorce de la madrugada. Vienes de una fiesta. En la portería, que estaba sola, te encontraste a tu hermano Mateo. Dijo que bajó a esperarte."],
+ ["n3","nar","Viven en el séptimo."],
+ ["n4","nar","En la pantallita, donde va el número del piso, ahora dice dos minutos. Y empieza a bajar."],
+ ["mt1","mateo","Es don Jairo, el celador, molestando."],
+ ["n5","nar","Las puertas no se cierran. Afuera hay un pasillo igualito al de ustedes. Pero los apartamentos van al revés: setecientos diez, setecientos nueve, setecientos ocho..."],
+ ["n6","nar","Al fondo sale doña Gloria, la vecina del setecientos uno, en bata. Camina hacia ustedes sin mover los brazos."],
+ ["g1","gloria","¿Para qué piso van, mijos?"],
+ ["n7","nar","Mateo abre la boca. Tú se la tapas."],
+ ["n8","nar","Te llega un WhatsApp de don Jairo: una foto de la cámara del ascensor, de ahora mismo. Estás tú. Solo tú."],
+ ["n9","nar","Miras a tu lado. Mateo está ahí. Respirando."],
+ ["c2","celador","Su hermano subió hace una hora y no ha bajado. Lo que está con usted no es él. Yo no puedo subir: en mi pantalla, ese ascensor no está en ningún piso. Y cuando el reloj llegue a cero, las puertas se cierran. Con quien esté adentro."],
+ ["mt2","mateo","Eso no lo mandó don Jairo. Don Jairo no tiene tu número."],
+ ["n10","nar","Y es verdad. Pero en el espejo del ascensor, el reflejo de Mateo no está espichando el siete. Está espichando el cero."],
+ ["n11","nar","Doña Gloria pone un pie adentro. Quedan treinta segundos."],
+ ["g2","gloria","¿Para qué piso van, mijos?"],
+ ["n12","nar","¿Qué haces? La A: le dices «séptimo», a ver si así el ascensor por fin arranca. O la B: sales por las escaleras de emergencia y dejas a Mateo en el ascensor."],
+ ["n13","nar","Comenta A o B. Lo que gane, pasa en la parte dos."]
+]
