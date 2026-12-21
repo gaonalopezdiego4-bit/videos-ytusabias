@@ -19,3 +19,4 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/camilo-parte-3.mp4` | Camilo parte 3: llegamos a tiempo |
 | `videos/toby-parte-3.mp4` | Toby parte 3: la pecera |
 | `videos/mama-latina.mp4` | Mamá latina: lo que dice vs. lo que significa |
+| `videos/la-novena.mp4` | Terror interactivo: La novena (¿Qué haces? A o B) |
