@@ -119,5 +119,5 @@ Los ajustes de estabilidad y estilo de cada personaje están en el diccionario `
 | Historia | 2D | 3D (Blender EEVEE) |
 |---|---|---|
 | La novena | listo (`videos/la-novena.mp4`); hecho antes de la fase 7, conviene pasarle el filtro visual | — |
-| El ascensor | listo (`videos/el-ascensor.mp4`) | `ascensor3d.py` terminado; render en curso en la nube |
+| El ascensor | listo (`videos/el-ascensor.mp4`) | listo (`videos/el-ascensor-3d.mp4`) |
 | La excursión, parte 1 | listo (`videos/la-excursion.mp4`) | por hacer: puede seguir el modelo de `ascensor3d.py` (bus por dentro, niebla, luces de emergencia) |

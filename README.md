@@ -21,4 +21,5 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/mama-latina.mp4` | Mamá latina: lo que dice vs. lo que significa |
 | `videos/la-novena.mp4` | Terror interactivo: La novena (¿Qué haces? A o B) |
 | `videos/el-ascensor.mp4` | Terror interactivo: El ascensor (¿Qué haces? A o B) |
+| `videos/el-ascensor-3d.mp4` | Terror interactivo: El ascensor, versión 3D (Blender EEVEE) |
 | `videos/la-excursion.mp4` | Terror: La excursión, parte 1 |
