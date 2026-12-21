@@ -1,6 +1,6 @@
-# Filtro de guiones (versión 2)
+# Filtro de guiones (versión 3)
 
-Todo guion de cualquier canal (terror, Toby, curiosidades, familia) pasa por estas 6 fases, en orden. **No se generan voces ni se anima nada hasta aprobar la fase 6.**
+Todo guion de cualquier canal (terror, Toby, curiosidades, familia) pasa por estas 7 fases, en orden. **No se generan voces ni se anima nada hasta aprobar la fase 6. El video completo no se genera hasta aprobar la fase 7.**
 
 Si una fase encuentra un problema, se corrige y se vuelve a pasar desde la fase 3.
 
@@ -87,6 +87,46 @@ Ejemplo: "¿Por qué no sale corriendo?" → mostrar por qué no puede (puertas,
 - [ ] El cierre pide la acción correcta (comentar, seguir, parte 2).
 - [ ] La duración final está dentro del objetivo.
 
+## Fase 7: Filtro visual (que la imagen cuente lo mismo y sume al suspenso)
+
+El sonido y la narración mandan en el suspenso; la imagen los acompaña y nunca los contradice. Esta fase tiene dos partes: el **plan visual** (antes de animar) y la **hoja de contacto** (antes de generar el video completo).
+
+### 7.1 Plan visual (tabla en el guion)
+
+Tabla toma por toma: **# | lo que se ve | aparece en la palabra | tensión (1–5) | cara y expresión | color y luz | cámara**.
+
+### 7.2 Reglas
+
+**Imagen y voz dicen lo mismo**
+- [ ] **La imagen nunca se adelanta a la voz:** lo que se revela aparece en la palabra exacta que lo dice ("Catorce", "Solo tú"), nunca antes.
+- [ ] Lo que se nombra se ve; nada importante aparece sin que la historia lo use.
+- [ ] Números, horas y relojes en pantalla iguales a la voz y **continuos entre tomas** (un reloj no salta de 2:30 a 2:07 sin razón).
+
+**Esconder para asustar**
+- [ ] La amenaza se ve por partes (sombra, espalda, contraluz, borde del cuadro) y **completa solo en el clímax**.
+- [ ] **Cara según la emoción de cada línea:** nadie sonríe de caricatura en un momento tenso. Lo raro se nota en detalles: sonrisa fija, ojos que no pestañean, cabeza ladeada, reflejo que no coincide.
+- [ ] Los personajes "normales" se ven normales y el que asusta se ve distinto (luz, quietud, mirada).
+
+**La imagen sigue la curva de tensión**
+- [ ] Calma: planos abiertos, luz cálida, cámara quieta. Tensión: acercamiento lento, colores más fríos y oscuros, tomas más cortas.
+- [ ] **Silencio visual:** en el silencio antes de un golpe, la imagen se queda quieta; el golpe trae el corte, el temblor o el destello.
+- [ ] **Golpes visuales contados:** temblor y destello solo en las 3 o 4 revelaciones principales.
+- [ ] **Color del miedo reservado:** un color (rojo por defecto) solo aparece con la amenaza; ningún personaje normal lo lleva puesto.
+
+**Pistas y continuidad**
+- [ ] **Siembra visual:** la pista del final se ve en el fondo antes (el espejo, el botón, el puesto vacío).
+- [ ] Ropa, posiciones, luz, puertas y objetos iguales entre tomas; en un recuerdo no aparece lo que todavía no existía.
+- [ ] **Punto de vista:** si la historia dice "tú", se ve desde tus ojos (tus manos, tu celular), nunca tu cara.
+
+### 7.3 Hoja de contacto (antes del video completo)
+
+Un fotograma por toma y uno en cada revelación, revisados contra las reglas.
+
+- [ ] **Prueba en mudo:** solo con imagen y subtítulos, ¿se entiende la historia?
+- [ ] **Prueba a ciegas:** solo con el audio, ¿da miedo?
+- [ ] **Prueba de celular:** en tamaño pequeño lo importante se entiende en 1 segundo, está en el centro y no queda bajo los subtítulos (franja del 75 % al 85 % de la altura).
+- [ ] **Primer fotograma:** ya muestra lo raro.
+
 ---
 
 ## Plantilla: Reporte del filtro
@@ -98,5 +138,6 @@ Ejemplo: "¿Por qué no sale corriendo?" → mostrar por qué no puede (puertas,
 - Fase 4 (lógica): falla → corrección.
 - Fase 5 (abogado del diablo): 3 comentarios críticos → cómo se resolvieron.
 - Fase 6 (coordinación y producción): ajustes de sincronía, textos, voz, plataforma.
+- Fase 7 (visual): reglas que fallaron en la hoja de contacto → corrección.
 - Duración final: X s · Caracteres de voz: N.
 ```

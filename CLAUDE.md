@@ -4,7 +4,7 @@ Videos del canal **¿Y Tú Sabías?** y series relacionadas (Toby, familia, terr
 
 ## Regla obligatoria para guiones
 
-Todo guion nuevo o modificado pasa por el filtro de `guiones/FILTRO.md`, sus 6 fases y en orden:
+Todo guion nuevo o modificado pasa por el filtro de `guiones/FILTRO.md`, sus 7 fases y en orden:
 
 1. Ideas (al menos 5, calificadas)
 2. Guion
@@ -12,8 +12,9 @@ Todo guion nuevo o modificado pasa por el filtro de `guiones/FILTRO.md`, sus 6 f
 4. Fallas de lógica
 5. Abogado del diablo
 6. Coordinación final y producción
+7. Filtro visual (plan visual y hoja de contacto)
 
-No se generan voces ni animación hasta aprobar la fase 6. Cada guion termina con su "Reporte del filtro".
+No se generan voces ni animación hasta aprobar la fase 6, ni el video completo hasta aprobar la fase 7. Cada guion termina con su "Reporte del filtro".
 
 ## Carpetas
 
