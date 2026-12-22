@@ -1,0 +1,36 @@
+{
+ "voces": {
+  "1": "S06gYRGOjoWgLE1vjMYx",
+  "2": "LcMajEnHqf3tUTha5ppa",
+  "3": "9iaRiYAiGlZImkI1Ruyh",
+  "4": "iJQjCIhyynnZMKT6NN3H",
+  "5": "lRf3yb6jZby4fn3q3Q7M"
+ },
+ "lineas": [
+  {
+   "k": "1",
+   "quien": "1",
+   "texto": "[deadpan, mischievous storyteller] Este microondas calentó un arroz… y terminó en la cárcel. Doña Olla vio una luz rara. ¿Radiactivo? Ya veremos, créeme."
+  },
+  {
+   "k": "2",
+   "quien": "2",
+   "texto": "[deadpan, mischievous storyteller] Este microondas calentó un arroz… y terminó en la cárcel. Doña Olla vio una luz rara. ¿Radiactivo? Ya veremos, créeme."
+  },
+  {
+   "k": "3",
+   "quien": "3",
+   "texto": "[deadpan, mischievous storyteller] Este microondas calentó un arroz… y terminó en la cárcel. Doña Olla vio una luz rara. ¿Radiactivo? Ya veremos, créeme."
+  },
+  {
+   "k": "4",
+   "quien": "4",
+   "texto": "[deadpan, mischievous storyteller] Este microondas calentó un arroz… y terminó en la cárcel. Doña Olla vio una luz rara. ¿Radiactivo? Ya veremos, créeme."
+  },
+  {
+   "k": "5",
+   "quien": "5",
+   "texto": "[deadpan, mischievous storyteller] Este microondas calentó un arroz… y terminó en la cárcel. Doña Olla vio una luz rara. ¿Radiactivo? Ya veremos, créeme."
+  }
+ ]
+}
