@@ -1,8 +1,9 @@
 // Prueba de 15 s: historia narrada, cámara viajera, personajes que actúan
 import {T,S,R,cam,X,W,H,FPS,PI,cv,grime,rnd,mat,mesh,box,cyl,planks,rep,actor,glow,hemi,sun,pt,LM,compose,subtitles,blink,look,mixv,proj,hsh,blob} from './motor.js';
 import {bulb,olla,micro,lerp,cl,ease,spring} from './chars.js';
-const tr=await(await fetch('epprueba.track.json')).json(),L=tr.L,DUR=tr.dur;window.total=Math.round(DUR*FPS);
-const caps=subtitles(tr.words,DUR,L);const mo=(w,f)=>({o:tr.mouth[w]?.o[f]||0,w:tr.mouth[w]?.w[f]||.9});
+// La animación está escrita en su propio reloj (0..16.8); WP[f] dice qué momento va con cada cuadro de la voz (lo calcula epprueba_sfx.py)
+const tr=await(await fetch('epprueba.track.json')).json(),WP=await(await fetch('epprueba.warp.json')).json(),L={b:{s:7.42,e:8.55},c:{s:8.59,e:16.34}},DUR=16.8;window.total=Math.round(tr.dur*FPS);
+const caps=subtitles(tr.words,tr.dur,tr.L);const mo=(w,f)=>({o:tr.mouth[w]?.o[f]||0,w:tr.mouth[w]?.w[f]||.9});
 const M=actor(micro),O=actor(olla),B=actor(bulb),ALL=[M,O,B];
 const grp=(x=0,y=0,z=0)=>{const g=new T.Group();g.position.set(x,y,z);S.add(g);return g};
 const seg=(t,a,b)=>cl((t-a)/(b-a)),E=(t,a,b)=>ease(seg(t,a,b));
@@ -116,7 +117,7 @@ function dive(t,f,ov,g){light('calle');cam.position.set(0,0,0);moon.visible=true
  L3.color.set(scr?'#ff7a20':'#ffb45a');L3.intensity=scr?5:3.2;L3.position.set(x+.55,1.25,-2.3);
  if(t>4.3&&t<4.95)ov.push(zoomB(.1));if(t>5.78&&t<6.1)ov.push(smear(-120*Math.sin(seg(t,5.78,6.1)*PI),0));if(t>L.b.s-.02&&t<L.b.s+.2)ov.push(zoomB(.14));
  if(scr)ov.push(()=>{const[a,b]=[W/2,H*.44];X.strokeStyle='rgba(255,236,190,.9)';X.lineCap='round';for(let i=0;i<26;i++){const q=i/26*2*PI+hsh(i+Math.floor(t*15))*.2,r=690+hsh(i*3+Math.floor(t*15))*160;X.lineWidth=7+hsh(i)*13;X.beginPath();X.moveTo(a+Math.cos(q)*r,b+Math.sin(q)*r*1.25);X.lineTo(a+Math.cos(q)*1300,b+Math.sin(q)*1600);X.stroke()}});
- if(scr){const v=seg(t,L.b.s,L.b.s+.55);ov.push(()=>{const[a,b]=proj(-1.3,1.0-.4*v*v*2.4+v*.5,-2.6);X.translate(a+v*90,b);X.rotate(v*5);X.scale(.9,.9);X.fillStyle='#fff6e0';X.strokeStyle='#17100e';X.lineWidth=11;X.beginPath();X.roundRect(-20,-60,40,110,8);X.fill();X.stroke()})}
+ if(scr){const v=seg(t,L.b.s,L.b.s+.55);ov.push(()=>{const[a,b]=proj(-1.12,.95-.4*v*v*2.4+v*.5,-2.6);X.translate(a+v*90,b);X.rotate(v*5);X.scale(.9,.9);X.fillStyle='#fff6e0';X.strokeStyle='#17100e';X.lineWidth=11;X.beginPath();X.roundRect(-20,-60,40,110,8);X.fill();X.stroke()})}
  g.bloom=inside?.42:.34;g.vig=.42}
 function chase(t,f,ov,g){light('calle');const u=t-T3;moon.visible=true;moon.scale.setScalar(.9);glow.visible=false;Ba.visible=false;
  const run=t<TS,s=t-TS;let x=RUN(Math.min(t,TS)),y=0,rot=.16,sq=0,dx=0;const zS=1.35;
@@ -157,7 +158,7 @@ function cell2(t,f,ov,g){light('celda');Ba.position.set(60,0,0);setCable(null);m
  if(t>TB)ov.push(()=>{const[a,b]=proj(60.39,1.31,-2.3),r=(t-TB);X.strokeStyle='#ffe27a';X.lineCap='round';for(let i=0;i<16;i++){const q=i/16*2*PI+t*.35,p=330+20*Math.sin(t*9+i*2),e=p+60*spring(r*1.4);X.lineWidth=13;X.beginPath();X.moveTo(a+Math.cos(q)*p,b+Math.sin(q)*p);X.lineTo(a+Math.cos(q)*e,b+Math.sin(q)*e);X.stroke()}});
  if(t>TB&&t<TB+.2)g.flash=.45*(1-(t-TB)/.2);g.bloom=.36+.1*Li;g.vig=.45;g.ao=.75}
 const shot=(t,f,cp)=>(fn)=>{ALL.forEach(a=>a.hide());glow.visible=false;const ov=[],g={bloom:.35,vig:.4,dof:0,flash:0,ao:.8};fn(t,f,ov,g);sky.position.copy(cam.position);moon.lookAt(cam.position);return[ov,g,cp]};
-window.frame=f=>{const t=f/FPS,run=(fn,pre,cp)=>{const[ov,g]=shot(t,f)(fn);if(pre)ov.push(pre);return compose(f,t,ov,g,cp)};
+window.frame=f=>{const t=WP[f],real=f/FPS,run=(fn,pre,cp)=>{const[ov,g]=shot(t,f)(fn);if(pre)ov.push(pre);return compose(f,real,ov,g,cp)};
  if(t<T1)return run(kitchen1,null,caps);
  if(t<T2)return run(cell1,null,caps);
  if(t<T2b){run(cell1,null,[]);const c=document.createElement('canvas');c.width=W;c.height=H;c.getContext('2d').drawImage(X.canvas,0,0);const a=1-E(t,T2,T2b);return run(dive,()=>{X.globalAlpha=a;X.drawImage(c,0,0);X.globalAlpha=1},caps)}

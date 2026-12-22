@@ -1,22 +1,30 @@
 {
  "voces": {
-  "N": "Ea3eYxXujQVVwq2KhqGC",
-  "O": "rEVYTKPqwSMhytFPayIb"
+  "N": "eenbp9bQ68w4OociIBtA",
+  "O": "T2hVhY4eduzTokIkSWvV"
  },
  "tempo": {
-  "N": 1.3,
-  "O": 1.1
+  "N": 1.0,
+  "O": 1.0
  },
  "pausas": {
-  "a": 0.04,
-  "b": 0.04,
-  "c": 0.45
+  "a": 0.3,
+  "d": 0.12,
+  "b": 0.1,
+  "c": 0.95,
+  "e": 0.4,
+  "g": 1.0
  },
  "lineas": [
   {
    "k": "a",
    "quien": "N",
-   "texto": "[intriguing storyteller] Este microondas calentó un arroz, y terminó en la cárcel. Todo empezó a medianoche, cuando Doña Olla vio una luz rara en la cocina."
+   "texto": "[storytelling, lively pace] Este microondas calentó un arroz… y terminó en la cárcel."
+  },
+  {
+   "k": "d",
+   "quien": "N",
+   "texto": "[mischievously] Todo empezó a medianoche, cuando Doña Olla vio una luz rara en la cocina."
   },
   {
    "k": "b",
@@ -26,7 +34,17 @@
   {
    "k": "c",
    "quien": "N",
-   "texto": "[fast, amused] El pobre salió corriendo, pero no llegó ni a la esquina: ¡se le acabó el cable! Y ahora tiene una sola noche para demostrar que es inocente."
+   "texto": "[fast, excited] El pobre salió corriendo… pero no llegó ni a la esquina."
+  },
+  {
+   "k": "e",
+   "quien": "N",
+   "texto": "[deadpan] Se le acabó el cable."
+  },
+  {
+   "k": "g",
+   "quien": "N",
+   "texto": "[storytelling, suspense] Ahora tiene una sola noche para demostrar que es… inocente."
   }
  ]
 }
