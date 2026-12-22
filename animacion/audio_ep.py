@@ -2,7 +2,7 @@
 import re,sys,json,subprocess,numpy as np,wave
 ep=sys.argv[1];src=open('audio.py').read();exec(src[:src.index('def build(')])  # efectos compartidos
 C=json.load(open(ep+'.json'));SR=44100
-TEMPO={'N':1.1,'O':1.12};GAP=C.get('pausas',{})
+TEMPO=C.get('tempo',{'N':1.1,'O':1.12});GAP=C.get('pausas',{})
 def load(k,q):
     raw=subprocess.run(['ffmpeg','-v','error','-i',f'voces/{ep}/{k}.mp3','-af',f'atempo={q}','-ar','44100','-ac','1','-f','s16le','-'],capture_output=True).stdout
     return np.frombuffer(raw,np.int16)/32768

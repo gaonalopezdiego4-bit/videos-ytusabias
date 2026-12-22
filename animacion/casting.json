@@ -1,0 +1,95 @@
+{
+ "voces": {
+  "Horacio": "57D8YIbQSuE3REDPO6Vm",
+  "Santiago": "15bJsujCI3tcDWeoZsQP",
+  "Miguel": "Ea3eYxXujQVVwq2KhqGC",
+  "Mauro": "tlf3ydKW7dkb8xofpKbD",
+  "Amparo": "wAYEahsBfCwardPsJGC0",
+  "Maria": "HRi5Prm2B3PevwpDmVLP",
+  "Sandra": "rEVYTKPqwSMhytFPayIb",
+  "Faraon": "W1hAcdh0RNsPYUA7fkJh",
+  "Maxi": "5ZcUJrbabkUNEop7ky8o",
+  "Cine": "k8cFOyAg7B9qwBlDDNTC",
+  "Jaider": "rpqlUOplj0Q0PIilat8h",
+  "Boga": "NGuczaxV7CJACyG07XxA",
+  "Lulu": "CPv3Zr3CQCqE4ZzuCgBP",
+  "Marcela": "86V9x9hrQds83qf7zaGn"
+ },
+ "lineas": [
+  {
+   "k": "1narrador_A",
+   "quien": "Santiago",
+   "texto": "[curious] Hoy juzgan al microondas. ¿Culpable… o inocente?"
+  },
+  {
+   "k": "1narrador_B",
+   "quien": "Miguel",
+   "texto": "[curious] Hoy juzgan al microondas. ¿Culpable… o inocente?"
+  },
+  {
+   "k": "1narrador_C",
+   "quien": "Mauro",
+   "texto": "[curious] Hoy juzgan al microondas. ¿Culpable… o inocente?"
+  },
+  {
+   "k": "2olla_A",
+   "quien": "Maria",
+   "texto": "[furious] ¡Ese aparato vuelve radiactiva la comida! [scoffs] ¡Cabezón!"
+  },
+  {
+   "k": "2olla_B",
+   "quien": "Sandra",
+   "texto": "[furious] ¡Ese aparato vuelve radiactiva la comida! [scoffs] ¡Cabezón!"
+  },
+  {
+   "k": "2olla_C",
+   "quien": "Marcela",
+   "texto": "[furious] ¡Ese aparato vuelve radiactiva la comida! [scoffs] ¡Cabezón!"
+  },
+  {
+   "k": "3fosforo_A",
+   "quien": "Maxi",
+   "texto": "[calm] Yo soy un juez muy tranquilo. [shouting] ¿¡Cabezón!?"
+  },
+  {
+   "k": "3fosforo_B",
+   "quien": "Cine",
+   "texto": "[calm] Yo soy un juez muy tranquilo. [shouting] ¿¡Cabezón!?"
+  },
+  {
+   "k": "3fosforo_C",
+   "quien": "Jaider",
+   "texto": "[calm] Yo soy un juez muy tranquilo. [shouting] ¿¡Cabezón!?"
+  },
+  {
+   "k": "4bombillo_A",
+   "quien": "Santiago",
+   "texto": "[excited] ¡Señoría, tengo la prueba brillante! [confused] Eh… ¿cuál era?"
+  },
+  {
+   "k": "4bombillo_B",
+   "quien": "Miguel",
+   "texto": "[excited] ¡Señoría, tengo la prueba brillante! [confused] Eh… ¿cuál era?"
+  },
+  {
+   "k": "4bombillo_C",
+   "quien": "Lulu",
+   "texto": "[excited] ¡Señoría, tengo la prueba brillante! [confused] Eh… ¿cuál era?"
+  },
+  {
+   "k": "5micro_A",
+   "quien": "Jaider",
+   "texto": "[whimpering] ¡Yo solo calentaba un arroz! [relieved] ¡Soy libre!"
+  },
+  {
+   "k": "5micro_B",
+   "quien": "Marcela",
+   "texto": "[whimpering] ¡Yo solo calentaba un arroz! [relieved] ¡Soy libre!"
+  },
+  {
+   "k": "5micro_C",
+   "quien": "Boga",
+   "texto": "[whimpering] ¡Yo solo calentaba un arroz! [relieved] ¡Soy libre!"
+  }
+ ]
+}

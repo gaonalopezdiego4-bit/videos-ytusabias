@@ -1,0 +1,54 @@
+{
+ "voces": {
+  "N": "Ea3eYxXujQVVwq2KhqGC"
+ },
+ "tempo": {
+  "N": 1.0
+ },
+ "pausas": {
+  "p": 0.5,
+  "q": 0.35,
+  "r": 0.35,
+  "s": 0.35,
+  "u": 0.35,
+  "v": 0.3,
+  "w": 0.9
+ },
+ "lineas": [
+  {
+   "k": "p",
+   "quien": "N",
+   "texto": "Miren lo que esconde por dentro."
+  },
+  {
+   "k": "q",
+   "quien": "N",
+   "texto": "Este tubo es el magnetrón. Convierte la electricidad en microondas."
+  },
+  {
+   "k": "r",
+   "quien": "N",
+   "texto": "Las ondas pasan por este canal, entran, y rebotan en las paredes de metal."
+  },
+  {
+   "k": "s",
+   "quien": "N",
+   "texto": "El plato gira para calentar más parejo."
+  },
+  {
+   "k": "u",
+   "quien": "N",
+   "texto": "La comida tiene agua. Y cada molécula tiene un lado positivo y uno negativo."
+  },
+  {
+   "k": "v",
+   "quien": "N",
+   "texto": "La onda cambia de dirección miles de millones de veces por segundo, y el agua gira tratando de seguirla."
+  },
+  {
+   "k": "w",
+   "quien": "N",
+   "texto": "Al moverse, chocan entre ellas… ¡y eso es el calor!"
+  }
+ ]
+}
