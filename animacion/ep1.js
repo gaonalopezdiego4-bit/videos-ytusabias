@@ -1,7 +1,8 @@
 // Episodio 1: ¿Culpable o inocente? — El microondas
 import {T,S,R,cam,X,W,H,FPS,PI,cv,grime,rnd,mat,mesh,box,cyl,planks,rep,sign,actor,glow,hemi,sun,pt,LM,compose,text,subtitles,blink,look,mixv,proj,hsh,blob} from './motor.js';
 import {bulb,match,olla,micro,jury,lerp,cl,ease,spring} from './chars.js';
-const tr=await(await fetch('ep1.track.json')).json(),L=tr.L,DUR=tr.dur;L.h=L.i;window.total=Math.round(DUR*FPS);
+const tr=await(await fetch((new URLSearchParams(location.search).get('track')||'ep1')+'.track.json')).json(),L=tr.L,DUR=tr.dur;if(!L.a){L.a={s:L.b.s-.2,e:L.b.s-.1};L.c={s:L.d.s,e:L.d.s}} // en la versión larga la acusación y la defensa ya pasaron en la apertura
+L.h=L.i;window.total=Math.round(DUR*FPS);
 const caps=subtitles(tr.words,DUR,L);window.caps=caps;
 const mo=(w,f)=>tr.mouth[w]?{o:tr.mouth[w].o[f]||0,w:tr.mouth[w].w[f]||.9}:{};
 const JZ=actor(match),B=actor(bulb),O=actor(olla),M=actor(micro),JU=actor(jury);JU.m.userData.fixed=true;const ALL=[JZ,B,O,M,JU];

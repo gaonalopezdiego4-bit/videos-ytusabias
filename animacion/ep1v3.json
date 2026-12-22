@@ -1,0 +1,156 @@
+{
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "O": "T2hVhY4eduzTokIkSWvV",
+  "F": "k8cFOyAg7B9qwBlDDNTC",
+  "B": "Ea3eYxXujQVVwq2KhqGC"
+ },
+ "tempo": {
+  "N": 1.0,
+  "O": 1.0,
+  "F": 1.0,
+  "B": 1.0
+ },
+ "pausas": {
+  "oa": 0.3,
+  "od": 0.12,
+  "ob": 0.1,
+  "oc": 0.95,
+  "oe": 0.4,
+  "og": 0.85,
+  "b": 0.3,
+  "d": 0.35,
+  "e": 0.12,
+  "f": 0.75,
+  "p": 0.35,
+  "q": 0.25,
+  "r": 0.3,
+  "s": 0.3,
+  "u": 0.3,
+  "v": 0.25,
+  "w": 0.75,
+  "g": 0.55,
+  "i": 0.45,
+  "j": 0.85,
+  "l": 0.9,
+  "m": 0.45,
+  "n": 1.0
+ },
+ "lineas": [
+  {
+   "k": "oa",
+   "quien": "N",
+   "texto": "[storytelling, lively pace] Este microondas calentó un arroz… y terminó en la cárcel."
+  },
+  {
+   "k": "od",
+   "quien": "N",
+   "texto": "[mischievously] Todo empezó a medianoche, cuando Doña Olla vio una luz rara en la cocina."
+  },
+  {
+   "k": "ob",
+   "quien": "O",
+   "texto": "[screaming] ¡¡Es radiactivo!!"
+  },
+  {
+   "k": "oc",
+   "quien": "N",
+   "texto": "[fast, excited] El pobre salió corriendo… pero no llegó ni a la esquina."
+  },
+  {
+   "k": "oe",
+   "quien": "N",
+   "texto": "[deadpan] Se le acabó el cable."
+  },
+  {
+   "k": "og",
+   "quien": "N",
+   "texto": "[storytelling, suspense] Ahora tiene una sola noche para demostrar que es… inocente."
+  },
+  {
+   "k": "b",
+   "quien": "N",
+   "texto": "[storytelling] A la mañana siguiente… el juicio."
+  },
+  {
+   "k": "d",
+   "quien": "F",
+   "texto": "[calm] Orden. Yo soy un juez muy tranquilo."
+  },
+  {
+   "k": "e",
+   "quien": "B",
+   "texto": "[excited] ¡Señoría, tengo la prueba brillante!"
+  },
+  {
+   "k": "f",
+   "quien": "B",
+   "texto": "[confused] Eh… ¿cuál era?"
+  },
+  {
+   "k": "p",
+   "quien": "N",
+   "texto": "[deadpan] Gran abogado. Mejor miremos por dentro."
+  },
+  {
+   "k": "q",
+   "quien": "N",
+   "texto": "[curious, lively] Este es el magnetrón: convierte la electricidad en microondas."
+  },
+  {
+   "k": "r",
+   "quien": "N",
+   "texto": "[lively] Las ondas entran… y rebotan en el metal."
+  },
+  {
+   "k": "s",
+   "quien": "N",
+   "texto": "[lively] El plato gira para calentar más parejo."
+  },
+  {
+   "k": "u",
+   "quien": "N",
+   "texto": "[curious] Cada molécula de agua tiene un lado positivo y uno negativo."
+  },
+  {
+   "k": "v",
+   "quien": "N",
+   "texto": "[amazed] La onda cambia de dirección miles de millones de veces por segundo, y el agua intenta seguirla."
+  },
+  {
+   "k": "w",
+   "quien": "N",
+   "texto": "[excited] Chocan entre ellas… ¡y eso es el calor!"
+  },
+  {
+   "k": "g",
+   "quien": "N",
+   "texto": "[excited] Vota ya: ¿culpable… o inocente?"
+  },
+  {
+   "k": "i",
+   "quien": "N",
+   "texto": "[calm, confident] No deja la comida radiactiva. Se apaga… y las ondas desaparecen."
+  },
+  {
+   "k": "j",
+   "quien": "F",
+   "texto": "[firmly] ¡Inocente!"
+  },
+  {
+   "k": "l",
+   "quien": "O",
+   "texto": "[mocking, sassy] Hable más duro… cabezón."
+  },
+  {
+   "k": "m",
+   "quien": "F",
+   "texto": "[shouting angrily] ¿¡Cómo que cabezón!?"
+  },
+  {
+   "k": "n",
+   "quien": "N",
+   "texto": "[deadpan] Muy tranquilo. [lively] ¿A quién llevamos a juicio la próxima vez?"
+  }
+ ]
+}
