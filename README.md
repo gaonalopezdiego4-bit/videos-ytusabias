@@ -21,5 +21,7 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/mama-latina.mp4` | Mamá latina: lo que dice vs. lo que significa |
 | `videos/bombillo.mp4` | Serie nueva: Bombillo (presentación, 10 s) |
 | `videos/fosforo.mp4` | Serie nueva: Fósforo (presentación, 10 s) |
+| `videos/bombillo-ropa.mp4` | Bombillo con ropa (cardigan, corbatín y tenis) |
+| `videos/fosforo-ropa.mp4` | Fósforo con ropa (traje de karate) |
 
-El formato de las series nuevas (escenarios 3D, personajes dibujados, narrador) está en `animacion/`. Para rehacer un video: `animacion/hacer.sh bombillo`.
+El formato de las series nuevas (escenarios 3D, personajes dibujados, narrador) está en `animacion/`. Para rehacer un video con ropa: `animacion/hacer.sh bombillo`.
