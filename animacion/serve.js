@@ -1,0 +1,2 @@
+const http=require('http'),fs=require('fs'),path=require('path');const R=__dirname;
+module.exports=()=>new Promise(r=>{const s=http.createServer((q,a)=>{const f=path.join(R,decodeURIComponent(q.url.split('?')[0]));if(!f.startsWith(R)||!fs.existsSync(f)){a.writeHead(404);return a.end()}a.writeHead(200,{'Content-Type':{'.js':'text/javascript','.html':'text/html','.json':'application/json'}[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(a)}).listen(0,'127.0.0.1',()=>r(s))});

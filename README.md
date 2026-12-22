@@ -19,3 +19,7 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/camilo-parte-3.mp4` | Camilo parte 3: llegamos a tiempo |
 | `videos/toby-parte-3.mp4` | Toby parte 3: la pecera |
 | `videos/mama-latina.mp4` | Mamá latina: lo que dice vs. lo que significa |
+| `videos/bombillo.mp4` | Serie nueva: Bombillo (presentación, 10 s) |
+| `videos/fosforo.mp4` | Serie nueva: Fósforo (presentación, 10 s) |
+
+El formato de las series nuevas (escenarios 3D, personajes dibujados, narrador) está en `animacion/`. Para rehacer un video: `animacion/hacer.sh bombillo`.
