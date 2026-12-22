@@ -1,0 +1,96 @@
+{
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "C": "NGuczaxV7CJACyG07XxA",
+  "G": "T2hVhY4eduzTokIkSWvV",
+  "T": "k8cFOyAg7B9qwBlDDNTC"
+ },
+ "tempo": {
+  "N": 1.0,
+  "C": 1.0,
+  "G": 1.0,
+  "T": 1.0
+ },
+ "pausas": {
+  "a": 0.12,
+  "b": 0.12,
+  "c": 0.1,
+  "d": 0.08,
+  "e": 0.12,
+  "f": 0.15,
+  "g": 0.55,
+  "h": 0.95,
+  "i": 0.55,
+  "j": 0.6,
+  "k": 0.2,
+  "l": 0.25,
+  "m": 1.0
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "N",
+   "texto": "[mischievous storyteller, lively] Este celular solo dice \"mi amor\"… cuando está en uno por ciento."
+  },
+  {
+   "k": "b",
+   "quien": "C",
+   "texto": "[weak, romantic, out of breath] Mi amor… te extrañé."
+  },
+  {
+   "k": "c",
+   "quien": "G",
+   "texto": "[sniffs, suspicious, cold] Tú hueles a batería portátil."
+  },
+  {
+   "k": "d",
+   "quien": "C",
+   "texto": "[nervous, defensive] ¡Es una amiga!"
+  },
+  {
+   "k": "e",
+   "quien": "G",
+   "texto": "[furious telenovela diva] ¿Una amiga? ¡Te subió veinte por ciento!"
+  },
+  {
+   "k": "f",
+   "quien": "C",
+   "texto": "[desperate, pleading] ¡Fue carga lenta! ¡No sentí nada!"
+  },
+  {
+   "k": "g",
+   "quien": "G",
+   "texto": "[crying, dramatic telenovela] Tú no me quieres… tú me necesitas."
+  },
+  {
+   "k": "h",
+   "quien": "C",
+   "texto": "[screaming, desperate] ¡Voy a cambiar!"
+  },
+  {
+   "k": "i",
+   "quien": "N",
+   "texto": "[deadpan] Duraron separados… once minutos."
+  },
+  {
+   "k": "j",
+   "quien": "C",
+   "texto": "[cheerful, careless] Bueno, ¡chao!"
+  },
+  {
+   "k": "k",
+   "quien": "T",
+   "texto": "[whispering, sneaky, seductive] ¿Ya se fue?"
+  },
+  {
+   "k": "l",
+   "quien": "G",
+   "texto": "[flirty, suddenly happy] Sigue, mi amor."
+  },
+  {
+   "k": "m",
+   "quien": "N",
+   "texto": "[amused] Etiqueta a esa pareja que termina cada ocho días."
+  }
+ ]
+}
