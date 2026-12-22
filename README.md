@@ -24,5 +24,6 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/bombillo-ropa.mp4` | Bombillo con ropa (cardigan, corbatín y tenis) |
 | `videos/fosforo-ropa.mp4` | Fósforo con ropa (traje de karate) |
 | `videos/culpable-o-inocente-1-microondas.mp4` | ¿Culpable o inocente? Episodio 1: el microondas |
+| `videos/casting-voces.mp4` | Uso interno: casting de voces de la serie (no publicar) |
 
 El formato de las series nuevas (escenarios 3D, personajes dibujados, narrador) está en `animacion/`. Para rehacer un video con ropa: `animacion/hacer.sh bombillo`.
