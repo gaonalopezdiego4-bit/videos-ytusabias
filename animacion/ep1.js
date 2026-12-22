@@ -1,7 +1,7 @@
 // Episodio 1: ¿Culpable o inocente? — El microondas
 import {T,S,R,cam,X,W,H,FPS,PI,cv,grime,rnd,mat,mesh,box,cyl,planks,rep,sign,actor,glow,hemi,sun,pt,LM,compose,text,subtitles,blink,look,mixv,proj,hsh,blob} from './motor.js';
 import {bulb,match,olla,micro,jury,lerp,cl,ease,spring} from './chars.js';
-const tr=await(await fetch('ep1.track.json')).json(),L=tr.L,DUR=tr.dur;window.total=Math.round(DUR*FPS);
+const tr=await(await fetch('ep1.track.json')).json(),L=tr.L,DUR=tr.dur;L.h=L.i;window.total=Math.round(DUR*FPS);
 const caps=subtitles(tr.words,DUR,L);window.caps=caps;
 const mo=(w,f)=>tr.mouth[w]?{o:tr.mouth[w].o[f]||0,w:tr.mouth[w].w[f]||.9}:{};
 const JZ=actor(match),B=actor(bulb),O=actor(olla),M=actor(micro),JU=actor(jury);JU.m.userData.fixed=true;const ALL=[JZ,B,O,M,JU];
@@ -102,7 +102,7 @@ window.frame=f=>{const t=f/FPS,over=[];let g={bloom:.3,vig:.42,dof:0};court();
    const w=760,p=1-cl((q-.3)/2.8);X.lineWidth=14;X.strokeStyle='#17100e';X.fillStyle='#17100e';X.beginPath();X.roundRect(W/2-w/2,1500,w,44,22);X.fill();X.stroke();X.fillStyle=p>.35?'#ffd23c':'#ff5a3c';X.beginPath();X.roundRect(W/2-w/2,1500,Math.max(44,w*p),44,22);X.fill()});
  }else if(t<L.j.s-.07){vis();oven.visible=true;const q=t-L.h.s,off=ease((t-ON)/.25);sun.intensity=0;fill.intensity=0;hemi.color.set(0xfff0d8);hemi.groundColor.set(0x9a7a60);hemi.intensity=lerp(1.0,1.5,off);hemi.color.lerp(new T.Color(0xcfe2ff),off);pt.position.set(OX+.9,3.1,.5);pt.color.set(0xffb648);pt.intensity=lerp(30,4,off);S.environmentIntensity=.55;S.background.set('#201a24');
   plate.rotation.y=.5+(Math.min(t,ON)-L.h.s)*.55;const z=ease((q-1.0)/1.4),b=ease((t-L.i.s)/.5);const c=mixv(mixv([OX+.1,1.75,3.55],[OX+.05,1.9,2.45],z),[OX,1.7,3.1],b);look(...c,OX,lerp(1.05,1.15,z),-.4,52);g.dof=0;
-  const heat=cl(q/4.8);
+  const heat=1;
   over.push(()=>{X.globalAlpha=1;const A=(1-off)*cl(q*3);// ondas
    for(let i=0;i<5;i++){const y0=1.3+i*.3,ph=t*9+i*1.4;for(const[lw,co,al]of[[26,'#ff7a2a',.28],[9,'#fff0b0',.95]]){X.globalAlpha=A*al;X.lineWidth=lw;X.strokeStyle=co;X.lineCap='round';X.beginPath();for(let k=0;k<=46;k++){const u=k/46;const[a,bb]=proj(OX+1.6-u*3.2,y0+.075*Math.sin(u*26+ph)+(.16*Math.sin(u*3+i)),-.9+i*.18);k?X.lineTo(a,bb):X.moveTo(a,bb)}X.stroke()}}X.globalAlpha=1;
    for(let i=0;i<10;i++){const p=((t*.55+i/10)%1),[a,bb]=proj(OX+(hsh(i)-.5)*1.3+.08*Math.sin(t*3+i),1.4+p*.95,-.4);blob(a,bb,(14+p*44),'#ffffff',(1-p)*.5*heat,null)}

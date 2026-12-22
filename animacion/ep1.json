@@ -1,31 +1,97 @@
 {
  "voces": {
-  "N": "57D8YIbQSuE3REDPO6Vm",
-  "B": "NGuczaxV7CJACyG07XxA",
-  "F": "W1hAcdh0RNsPYUA7fkJh",
-  "O": "wAYEahsBfCwardPsJGC0",
-  "M": "CPv3Zr3CQCqE4ZzuCgBP"
+  "N": "Ea3eYxXujQVVwq2KhqGC",
+  "B": "Ea3eYxXujQVVwq2KhqGC",
+  "O": "rEVYTKPqwSMhytFPayIb",
+  "F": "k8cFOyAg7B9qwBlDDNTC",
+  "M": "NGuczaxV7CJACyG07XxA"
+ },
+ "tempo": {
+  "N": 1.25,
+  "B": 1.15,
+  "O": 1.15,
+  "F": 1.15,
+  "M": 1.15
+ },
+ "tono": {
+  "B": 1.12
+ },
+ "pausas": {
+  "a": 0.12,
+  "b": 0.12,
+  "c": 0.15,
+  "d": 0.45,
+  "p": 0.3,
+  "q": 0.2,
+  "r": 0.25,
+  "s": 0.3,
+  "u": 0.3,
+  "v": 0.2,
+  "w": 0.6,
+  "e": 0.1,
+  "f": 0.5,
+  "g": 0.3,
+  "i": 0.3,
+  "j": 0.8,
+  "l": 0.95,
+  "m": 0.25,
+  "n": 0.6
  },
  "lineas": [
   {
    "k": "a",
    "quien": "O",
-   "texto": "[angry] ¡Ese aparato vuelve radiactiva la comida!"
+   "texto": "[furious] ¡Ese aparato vuelve radiactiva la comida!"
   },
   {
    "k": "b",
    "quien": "N",
-   "texto": "Hoy juzgan al microondas."
+   "texto": "[curious] Hoy juzgan al microondas."
   },
   {
    "k": "c",
    "quien": "M",
-   "texto": "[nervous] ¡Yo solo calentaba un arroz!"
+   "texto": "[whimpering] ¡Yo solo calentaba un arroz!"
   },
   {
    "k": "d",
    "quien": "F",
    "texto": "[calm] Orden. Yo soy un juez muy tranquilo."
+  },
+  {
+   "k": "p",
+   "quien": "N",
+   "texto": "[curious] Miren lo que esconde por dentro."
+  },
+  {
+   "k": "q",
+   "quien": "N",
+   "texto": "El magnetrón convierte la electricidad en microondas."
+  },
+  {
+   "k": "r",
+   "quien": "N",
+   "texto": "Las ondas entran… y rebotan en el metal."
+  },
+  {
+   "k": "s",
+   "quien": "N",
+   "texto": "El plato gira para calentar más parejo."
+  },
+  {
+   "k": "u",
+   "quien": "N",
+   "texto": "Cada molécula de agua tiene un lado positivo y uno negativo."
+  },
+  {
+   "k": "v",
+   "quien": "N",
+   "texto": "La onda cambia de dirección miles de millones de veces por segundo, ¡y el agua la sigue!"
+  },
+  {
+   "k": "w",
+   "quien": "N",
+   "texto": "[excited] Chocan entre ellas… ¡y eso es el calor!"
   },
   {
    "k": "e",
@@ -40,19 +106,12 @@
   {
    "k": "g",
    "quien": "N",
-   "texto": "Vota ya: ¿culpable o inocente?"
-  },
-  {
-   "k": "h",
-   "quien": "N",
-   "texto": "El microondas usa ondas que sacuden las moléculas de agua. Esa sacudida calienta la comida.",
-   "modelo": "eleven_multilingual_v2"
+   "texto": "[excited] Vota ya: ¿culpable o inocente?"
   },
   {
    "k": "i",
    "quien": "N",
-   "texto": "Pero no la vuelve radiactiva. Se apaga, y las ondas desaparecen.",
-   "modelo": "eleven_multilingual_v2"
+   "texto": "No la vuelve radiactiva. Se apaga, y las ondas desaparecen."
   },
   {
    "k": "j",
@@ -67,27 +126,12 @@
   {
    "k": "m",
    "quien": "F",
-   "texto": "[shouting angrily] ¿¡Cabezón!?"
+   "texto": "[shouting angrily] ¿¡Cómo que cabezón!?"
   },
   {
    "k": "n",
    "quien": "N",
-   "texto": "¿A quién llevamos a juicio la próxima vez?"
+   "texto": "[curious] ¿A quién llevamos a juicio la próxima vez?"
   }
- ],
- "pausas": {
-  "a": 0.12,
-  "b": 0.12,
-  "c": 0.15,
-  "d": 0.2,
-  "e": 0.1,
-  "f": 0.5,
-  "g": 0.3,
-  "h": 0.1,
-  "i": 0.3,
-  "j": 0.8,
-  "l": 0.95,
-  "m": 0.25,
-  "n": 0.6
- }
+ ]
 }

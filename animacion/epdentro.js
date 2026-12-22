@@ -1,7 +1,7 @@
 // El microondas por dentro: corte 3D y moléculas de agua
 import {T,S,R,cam,X,W,H,FPS,PI,cv,grime,rnd,mat,mesh,box,cyl,planks,rep,glow,hemi,sun,pt,compose,text,subtitles,look,mixv,proj,hsh,blob} from './motor.js';
 import {face,lerp,cl,ease,spring} from './chars.js';
-const tr=await(await fetch('epdentro.track.json')).json(),L=tr.L,DUR=tr.dur;window.total=Math.round(DUR*FPS);const caps=subtitles(tr.words,DUR,L);
+const tr=await(await fetch((new URLSearchParams(location.search).get('track')||'epdentro')+'.track.json')).json(),L=tr.L,DUR=tr.dur;window.total=Math.round(DUR*FPS);const caps=subtitles(tr.words,DUR,L);
 const steel=mat('#cfd6de',{metalness:.6,roughness:.3}),white=mat('#f3f1ea',{roughness:.35}),dark=mat('#2b2a33',{roughness:.5}),copper=mat('#d9793a',{metalness:.8,roughness:.3}),gold=mat('#e8b545',{metalness:.9,roughness:.25}),grey=mat('#8b95a3',{metalness:.6,roughness:.35}),ns={edge:false};
 const M=new T.Group();S.add(M);const P={p:M},Pt={p:M,thin:1};
 // mesón y pared
@@ -52,34 +52,34 @@ sun.target.position.set(0,.8,0);S.add(sun.target);S.background=new T.Color();
 const T1=L.q.s-.3,T2=L.r.s-.25,T3=L.s.s-.3,T4=L.u.s-.25;
 window.frame=f=>{const t=f/FPS,over=[],g={bloom:.3,vig:.36,dof:0,ao:.42};glow.material.opacity=0;pt.castShadow=false;
  if(t<T4){M.visible=true;Z.visible=false;S.background.set('#2a4a4c');hemi.color.set(0xfff1dc);hemi.groundColor.set(0x7a5a48);hemi.intensity=1.65;S.environmentIntensity=.75;sun.color.set(0xffe6bd);sun.intensity=3;sun.position.set(-3.2,6.5,6.5);
-  const on=ease((t-L.q.s-1.6)/.6);pt.color.set(0xffb648);pt.position.set(-.5,1.75,.35);pt.intensity=2.2+3*on;
-  const o=ease((t-L.p.s-.72)/.75);front.position.set(.05-o*5.2,.87+Math.sin(o*PI)*.5,1.22+o*1.6);front.rotation.set(0,-o*1.1,o*.25);front.visible=o<.99;const sh=t<L.p.s+.7?Math.sin(t*40)*.012*ease((t-.2)/.6):0;M.position.x=sh;
+  const on=ease((t-L.q.s-.9)/.4);pt.color.set(0xffb648);pt.position.set(-.5,1.75,.35);pt.intensity=2.2+3*on;
+  const o=ease((t-L.p.s-.42)/.65);front.position.set(.05-o*5.2,.87+Math.sin(o*PI)*.5,1.22+o*1.6);front.rotation.set(0,-o*1.1,o*.25);front.visible=o<.99;const sh=t<L.p.s+.4?Math.sin(t*40)*.014:0;M.position.x=sh;
   const run=Math.max(0,t-L.q.s);fan.rotation.z=-run*11;plate.rotation.y=.4+run*1.15;
   const A=[.05,1.7,8.9, .05,1.0,0],Bq=[1.75,1.75,2.75,1.42,1.12,-.1],C1=[1.1,2.05,3.3,1.0,1.45,-.1],C2=[-.35,1.75,4.6,-.38,1.05,0],D=[-.5,2.35,2.75,-.5,.42,0];
-  let c=mixv([.05,1.35,9.1,.05,.95,0],A,ease(t/2));c=mixv(c,Bq,ease((t-T1)/.8));c=mixv(c,C1,ease((t-T2)/.7));c=mixv(c,C2,ease((t-L.r.s-2.1)/1.1));c=mixv(c,D,ease((t-T3)/.7));look(...c,52,.008*Math.sin(t));
+  let c=mixv([.05,1.35,9.1,.05,.95,0],A,ease((t-L.p.s+.3)/1.6));c=mixv(c,Bq,ease((t-T1)/.6));c=mixv(c,C1,ease((t-T2)/.5));c=mixv(c,C2,ease((t-L.r.s-.75)/.75));c=mixv(c,D,ease((t-T3)/.5));look(...c,52,.008*Math.sin(t));
   coreGlow.material.opacity=on*(.55+.3*Math.sin(t*22));
   const zoom=ease((t-T4+.35)/.35);if(zoom>0){look(...mixv(c,[-.5,1.0,.75,-.5,.62,-.05],zoom),52)}
-  const head=t<T2?(on?.55*on*0:0)+0:Math.max(0,(t-L.r.s-.35)*1.75);
+  const head=t<T2?(on?.55*on*0:0)+0:Math.max(0,(t-L.r.s-.05)*3.4);
   over.push(()=>{if(head>0)waves(t,t>T3?tot:head,1-zoom);
-   if(t<T1+.1){const s=spring(t-L.p.s-1.0)*(1-ease((t-T1+.3)/.25));if(s>.12){X.save();X.translate(W/2,330);X.scale(cl(s,0,1.1),cl(s,0,1.1));X.rotate(-.025);text('ASÍ ES',0,0,120,'#fff',32);text('POR DENTRO',0,130,130,'#ffd23c',34);X.restore()}}
-   if(t>T1&&t<T2){const[a,b]=proj(1.5,1.0,.2);label('MAGNETRÓN',a,b,W/2,330,t-L.q.s-.7);const q=t-L.q.s-2.1;if(q>0){// electricidad entra, ondas salen
+   if(t<T1+.1){const s=spring(t-L.p.s-.7)*(1-ease((t-T1+.3)/.25));if(s>.12){X.save();X.translate(W/2,330);X.scale(cl(s,0,1.1),cl(s,0,1.1));X.rotate(-.025);text('ASÍ ES',0,0,120,'#fff',32);text('POR DENTRO',0,130,130,'#ffd23c',34);X.restore()}}
+   if(t>T1&&t<T2){const[a,b]=proj(1.5,1.0,.2);label('MAGNETRÓN',a,b,W/2,330,t-L.q.s-.25);const q=t-L.q.s-1.15;if(q>0){// electricidad entra, ondas salen
      for(let i=0;i<7;i++){const u=(t*1.5+i/7)%1,pp=[[1.25,0,.3],[1.08,.3,.4],[1.15,.55,.25],[1.35,.66,0]],k=u*3,j=Math.min(2,Math.floor(k)),p=mixv(pp[j],pp[j+1],k-j),[x,y]=proj(...p);X.save();X.translate(x,y);X.rotate(.2);X.scale(1.25,1.25);X.beginPath();for(const[m,n]of[[-4,-26],[14,-26],[5,-6],[17,-6],[-9,28],[-2,4],[-14,4]])X.lineTo(m,n);X.closePath();X.lineJoin='round';X.lineWidth=9;X.strokeStyle='#17100e';X.stroke();X.fillStyle='#5fd0ff';X.fill();X.restore()}
      const[ax,ay]=proj(1.5,1.5,-.15);for(let i=0;i<4;i++){const u=(t*1.1+i/4)%1;X.globalAlpha=(1-u)*cl(q*2);for(const[w,co]of[[20,'#ff7a1a'],[7,'#fff0b0']]){X.lineWidth=w;X.strokeStyle=co;X.beginPath();for(let k=0;k<=30;k++){const an=PI+PI*k/30,r=40+u*230+9*Math.sin(k*1.7+t*20);X.lineTo(ax+Math.cos(an)*r,ay+Math.sin(an)*r)}X.stroke()}}X.globalAlpha=1;
      const e=proj(1.12,.25,.4);label('ELECTRICIDAD',e[0],e[1],330,1190,q,'#5fd0ff',50)}}
-   if(t>T2&&t<L.r.s+2.3){const[a,b]=proj(1.4,1.9,.1);label('CANAL DE ONDAS',a,b,W/2,330,t-L.r.s-.45)}
-   if(t>L.r.s+3.3&&t<T3){const[a,b]=proj(-1.8,1.1,-.1);label('METAL: REBOTAN',a,b,W/2,360,t-L.r.s-3.6)}
+   if(t>T2&&t<L.r.s+1.0){const[a,b]=proj(1.4,1.9,.1);label('CANAL DE ONDAS',a,b,W/2,330,t-L.r.s-.08)}
+   if(t>L.r.s+1.45&&t<T3){const[a,b]=proj(-1.8,1.1,-.1);label('METAL: REBOTAN',a,b,W/2,360,t-L.r.s-1.5)}
    if(t>T3&&zoom<.3){const q=cl((t-L.s.s-.1)*2),[a,b]=proj(-.5,.12,-.05),[e]=proj(.42,.12,-.05),rx=(e-a)*1.12,ry=rx*.62,s0=t*1.6;X.lineCap='butt';for(const k of[0,PI]){for(const[w,co,x]of[[42,'#17100e',0],[24,'#ffd23c',.03]]){X.lineWidth=w;X.strokeStyle=co;X.globalAlpha=q;X.beginPath();X.ellipse(a,b,rx,ry,0,-s0+k+x,-s0+k+1.35-x);X.stroke()}const an=-s0+k,x=a+Math.cos(an)*rx,y=b+Math.sin(an)*ry;arrow(x,y,x+Math.sin(an)*78,y-Math.cos(an)*78*.62,24,'#ffd23c')}X.globalAlpha=1;label('PLATO GIRATORIO',...proj(-.5,.1,.86),W/2,1590,t-L.s.s-.15)}});
   g.flash=zoom>.6?(zoom-.6)*2:0;
- }else{M.visible=false;Z.visible=true;const q=t-T4,mv=ease((t-L.v.s+.1)/.5),hot=ease((t-L.w.s)/2.6);S.background.set('#1d6fa8').lerp(new T.Color('#c8431c'),hot*.9);hemi.color.set(0xdff2ff);hemi.groundColor.set(0x2a5a9a);hemi.intensity=1.3;S.environmentIntensity=.9;sun.position.set(77,7,8);sun.target.position.set(80,0,0);sun.intensity=3;pt.color.set(0xff7a2a);pt.position.set(80,-2.5,3);pt.intensity=lerp(0,45,hot);
-  look(...mixv([80.1,.1,5.2,80.15,.1,0],[80,.15,8.6,80,.1,0],ease((t-L.v.s+.35)/.9)),50,.012*Math.sin(t*.7));
+ }else{M.visible=false;Z.visible=true;const q=t-T4,mv=ease((t-L.v.s+.1)/.5),hot=ease((t-L.w.s)/(L.w.e-L.w.s));S.background.set('#1d6fa8').lerp(new T.Color('#c8431c'),hot*.9);hemi.color.set(0xdff2ff);hemi.groundColor.set(0x2a5a9a);hemi.intensity=1.3;S.environmentIntensity=.9;sun.position.set(77,7,8);sun.target.position.set(80,0,0);sun.intensity=3;pt.color.set(0xff7a2a);pt.position.set(80,-2.5,3);pt.intensity=lerp(0,45,hot);
+  look(...mixv([80.1,.1,5.2,80.15,.1,0],[80,.15,8.6,80,.1,0],ease((t-L.v.s+.22)/.9)),50,.012*Math.sin(t*.7));
   const om_=2*PI/1.12,ph=(t-L.v.s)*om_,E=Math.cos(ph),fast=hot*9;
   // cada molécula persigue el campo con retraso
   mols.forEach((o,i)=>{const lag=.45+.25*o.r,ang=(1-Math.tanh(3.2*Math.cos(ph-lag)))*PI/2+(Math.floor((ph-lag+PI/2)/(2*PI)))*0,free=.5*Math.sin(t*.9+o.ph)+o.ph*(i?1:0);const jit=(.03+hot*.3)*mv;
    o.g.rotation.set(.25*Math.sin(t*1.1+o.ph)*(1-mv*.6)*(i?1:.3),.3*Math.sin(t*.8+o.ph*2)*(i?1:.3),lerp(i?free:.12*Math.sin(t*1.5),ang*(o.r>0?1:-1)+hot*.5*Math.sin(t*17+o.ph),mv));
-   o.g.position.set(o.p[0]*(1-hot*.12)+jit*Math.sin(t*(3+fast)+o.ph),o.p[1]*(1-hot*.12)+jit*Math.cos(t*(3.7+fast)+o.ph*2),o.p[2]);o.g.visible=i===0||t>L.v.s-.45;o.g.scale.setScalar(i===0?1:ease((t-L.v.s+.45-i*.02)/.35)||.001)});
+   o.g.position.set(o.p[0]*(1-hot*.12)+jit*Math.sin(t*(3+fast)+o.ph),o.p[1]*(1-hot*.12)+jit*Math.cos(t*(3.7+fast)+o.ph*2),o.p[2]);o.g.visible=i===0||t>L.v.s-.3;o.g.scale.setScalar(i===0?1:ease((t-L.v.s+.3-i*.02)/.35)||.001)});
   over.push(()=>{const m0=mols[0].g;m0.updateWorldMatrix(true,true);const wp=(o,x,y)=>{const v=new T.Vector3(x,y,.45).applyMatrix4(o.g.matrixWorld);return proj(v.x,v.y,v.z)};
    const sg=(o,z,al)=>{X.globalAlpha=al;o.g.updateWorldMatrix(true,false);const[a,b]=wp(o,0,0);text('−',a,b+z*.36,z,'#fff',z*.22,'#17100e');for(const s of[-1,1]){const[c,d]=wp(o,.36,s*.52);text('+',c,d+z*.3,z*.8,'#ffd23c',z*.2,'#17100e')}X.globalAlpha=1};
-   if(t<L.v.s-.35){const s=spring(q-.5);X.save();X.translate(W/2,340);X.scale(cl(s,0,1.1),cl(s,0,1.1));text('MOLÉCULA DE AGUA',0,0,92,'#fff',26);X.restore();const a=wp(mols[0],.62,.62),b=wp(mols[0],-.42,-.1);label('LADO +',a[0],a[1],800,560,t-L.u.s-(L.u.e-L.u.s)*.6,'#ffd23c',64);label('LADO −',b[0],b[1],250,560,t-L.u.s-(L.u.e-L.u.s)*.82,'#7fd0ff',64);sg(mols[0],96,1)}
+   if(t<L.v.s-.22){const s=spring(q-.2);X.save();X.translate(W/2,340);X.scale(cl(s,0,1.1),cl(s,0,1.1));text('MOLÉCULA DE AGUA',0,0,92,'#fff',26);X.restore();const a=wp(mols[0],.62,.62),b=wp(mols[0],-.42,-.1);label('LADO +',a[0],a[1],800,560,t-L.u.s-(L.u.e-L.u.s)*.55,'#ffd23c',64);label('LADO −',b[0],b[1],250,560,t-L.u.s-(L.u.e-L.u.s)*.78,'#7fd0ff',64);sg(mols[0],96,1)}
    else{mols.slice(0,9).forEach(o=>sg(o,54,mv));
     // campo eléctrico
     const al=mv*(1-hot);if(al>.02){X.globalAlpha=al*.86;X.fillStyle='#0d2c4a';X.strokeStyle='#17100e';X.lineWidth=12;X.beginPath();X.roundRect(36,130,W-72,440,40);X.fill();X.stroke();X.globalAlpha=al;const Ln=E*330;arrow(W/2-Ln,470,W/2+Ln,470,46,E>0?'#ffd23c':'#7fd0ff');X.globalAlpha=al;for(const[w,co]of[[26,'#17100e'],[13,'#fff4c0']]){X.lineWidth=w;X.strokeStyle=co;X.lineCap='round';X.beginPath();for(let x=60;x<=W-60;x+=10){const y=270+72*Math.cos(ph-(x-W/2)*.0105);x===60?X.moveTo(x,y):X.lineTo(x,y)}X.stroke()}const y=270+72*Math.cos(ph);blob(W/2,y,24,'#ff7a1a',al);X.globalAlpha=al;text('CÁMARA MUY LENTA',W/2,1560,50,'#fff',16);X.globalAlpha=1}

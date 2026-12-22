@@ -3,12 +3,13 @@ import re,sys,json,subprocess,numpy as np,wave
 ep=sys.argv[1];src=open('audio.py').read();exec(src[:src.index('def build(')])  # efectos compartidos
 C=json.load(open(ep+'.json'));SR=44100
 TEMPO=C.get('tempo',{'N':1.1,'O':1.12});GAP=C.get('pausas',{})
-def load(k,q):
-    raw=subprocess.run(['ffmpeg','-v','error','-i',f'voces/{ep}/{k}.mp3','-af',f'atempo={q}','-ar','44100','-ac','1','-f','s16le','-'],capture_output=True).stdout
+TONO=C.get('tono',{})
+def load(k,q,p=1):
+    raw=subprocess.run(['ffmpeg','-v','error','-i',f'voces/{ep}/{k}.mp3','-af',f'aresample=44100,asetrate={int(44100*p)},aresample=44100,atempo={q/p}','-ar','44100','-ac','1','-f','s16le','-'],capture_output=True).stdout
     return np.frombuffer(raw,np.int16)/32768
 t=.12;L={};words=[];mouth={};parts=[]
 for l in C['lineas']:
-    k,who=l['k'],l['quien'];q=TEMPO.get(who,1.05);x=norm(load(k,q));e=np.convolve(np.abs(x),np.ones(882)/882,'same');on=np.where(e>.02)[0]
+    k,who=l['k'],l['quien'];q=TEMPO.get(who,1.05);x=norm(load(k,q,TONO.get(who,1)));e=np.convolve(np.abs(x),np.ones(882)/882,'same');on=np.where(e>.02)[0]
     a0=max(0,on[0]/SR-.03);a1=min(len(x)/SR,on[-1]/SR+.07);y=x[int(a0*SR):int(a1*SR)].copy();h=300;y[:h]*=np.linspace(0,1,h);y[-h:]*=np.linspace(1,0,h)
     L[k]=dict(s=round(t,3),e=round(t+a1-a0,3),quien=who);parts.append((t,y,k,who,a0,q));t+=a1-a0+GAP.get(k,.15)
 DUR=round(t*30)/30;N=int(DUR*SR);NF=int(round(DUR*30));v=np.zeros(N)
@@ -44,4 +45,4 @@ g=globals();S={k:x['s'] for k,x in L.items()};E={k:x['e'] for k,x in L.items()}
 exec(open(ep+'_sfx.py').read())
 e=np.convolve(np.abs(v),np.ones(4410)/4410,'same');duck=1-.5*np.clip(e/.05,0,1);x=np.tanh((v+s+m*duck)*1.25)*.88;f=int(.05*SR);x[-f:]*=np.linspace(1,0,f)
 w=wave.open(ep+'.mix.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((x*32767).astype(np.int16).tobytes());w.close()
-print(DUR,NF,L)
+print(DUR,NF,{k:(round(float(x['s']),2),round(float(x['e']),2)) for k,x in L.items()})
