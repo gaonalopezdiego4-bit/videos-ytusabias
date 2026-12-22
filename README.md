@@ -23,7 +23,8 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/fosforo.mp4` | Serie nueva: Fósforo (presentación, 10 s) |
 | `videos/bombillo-ropa.mp4` | Bombillo con ropa (cardigan, corbatín y tenis) |
 | `videos/fosforo-ropa.mp4` | Fósforo con ropa (traje de karate) |
-| `videos/culpable-o-inocente-1-microondas-v2.mp4` | ¿Culpable o inocente? Episodio 1: el microondas (versión final) |
+| `videos/culpable-o-inocente-1-microondas-v3.mp4` | ¿Culpable o inocente? Episodio 1: el microondas (historia completa, 75 s) |
+| `videos/culpable-o-inocente-1-microondas-v2.mp4` | Episodio 1, segunda versión (reemplazada por la v3) |
 | `videos/culpable-o-inocente-1-microondas.mp4` | Episodio 1, primera versión (reemplazada por la v2) |
 | `videos/microondas-por-dentro.mp4` | Cómo calienta el microondas, por dentro (escena para el episodio 1, voz provisional) |
 | `videos/prueba-historia-microondas-v2.mp4` | Prueba de 20 s con Edwin, Yolanda y música latina (no publicar todavía) |
