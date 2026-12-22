@@ -1,0 +1,93 @@
+{
+ "voces": {
+  "N": "57D8YIbQSuE3REDPO6Vm",
+  "B": "NGuczaxV7CJACyG07XxA",
+  "F": "W1hAcdh0RNsPYUA7fkJh",
+  "O": "wAYEahsBfCwardPsJGC0",
+  "M": "CPv3Zr3CQCqE4ZzuCgBP"
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "O",
+   "texto": "[angry] ¡Ese aparato vuelve radiactiva la comida!"
+  },
+  {
+   "k": "b",
+   "quien": "N",
+   "texto": "Hoy juzgan al microondas."
+  },
+  {
+   "k": "c",
+   "quien": "M",
+   "texto": "[nervous] ¡Yo solo calentaba un arroz!"
+  },
+  {
+   "k": "d",
+   "quien": "F",
+   "texto": "[calm] Orden. Yo soy un juez muy tranquilo."
+  },
+  {
+   "k": "e",
+   "quien": "B",
+   "texto": "[excited] ¡Señoría, tengo la prueba brillante!"
+  },
+  {
+   "k": "f",
+   "quien": "B",
+   "texto": "[confused] Eh… ¿cuál era?"
+  },
+  {
+   "k": "g",
+   "quien": "N",
+   "texto": "Vota ya: ¿culpable o inocente?"
+  },
+  {
+   "k": "h",
+   "quien": "N",
+   "texto": "El microondas usa ondas que sacuden las moléculas de agua. Esa sacudida calienta la comida.",
+   "modelo": "eleven_multilingual_v2"
+  },
+  {
+   "k": "i",
+   "quien": "N",
+   "texto": "Pero no la vuelve radiactiva. Se apaga, y las ondas desaparecen.",
+   "modelo": "eleven_multilingual_v2"
+  },
+  {
+   "k": "j",
+   "quien": "F",
+   "texto": "[firmly] ¡Inocente!"
+  },
+  {
+   "k": "l",
+   "quien": "O",
+   "texto": "[mocking] Hable más duro, cabezón."
+  },
+  {
+   "k": "m",
+   "quien": "F",
+   "texto": "[shouting angrily] ¿¡Cabezón!?"
+  },
+  {
+   "k": "n",
+   "quien": "N",
+   "texto": "¿A quién llevamos a juicio la próxima vez?"
+  }
+ ],
+ "pausas": {
+  "a": 0.12,
+  "b": 0.12,
+  "c": 0.15,
+  "d": 0.2,
+  "e": 0.1,
+  "f": 0.5,
+  "g": 0.3,
+  "h": 0.1,
+  "i": 0.3,
+  "j": 0.8,
+  "l": 0.95,
+  "m": 0.25,
+  "n": 0.6
+ }
+}
