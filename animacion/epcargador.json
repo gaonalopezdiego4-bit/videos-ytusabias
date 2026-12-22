@@ -1,0 +1,64 @@
+{
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "C": "NGuczaxV7CJACyG07XxA",
+  "G": "T2hVhY4eduzTokIkSWvV"
+ },
+ "tempo": {
+  "N": 1.0,
+  "C": 1.0,
+  "G": 1.0
+ },
+ "pausas": {
+  "a": 0.35,
+  "b": 0.35,
+  "c": 0.4,
+  "d": 0.4,
+  "e": 2.0,
+  "f": 1.25,
+  "g": 0.9,
+  "h": 1.0
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "N",
+   "texto": "[dramatic soap opera narrator] El Celular solo lo buscaba… cuando estaba en uno por ciento."
+  },
+  {
+   "k": "b",
+   "quien": "C",
+   "texto": "[weak, romantic, out of breath] Mi amor… te extrañé."
+  },
+  {
+   "k": "c",
+   "quien": "G",
+   "texto": "[cold, hurt, telenovela diva] ¡Mentira! Anoche te vi… con la batería portátil."
+  },
+  {
+   "k": "d",
+   "quien": "C",
+   "texto": "[desperate, pleading] ¡Ella no significa nada! ¡Solo fueron veinte por ciento!"
+  },
+  {
+   "k": "e",
+   "quien": "G",
+   "texto": "[crying, dramatic telenovela] Tú no me quieres… tú me necesitas."
+  },
+  {
+   "k": "f",
+   "quien": "C",
+   "texto": "[screaming, desperate] ¡No me dejes! ¡Voy a cambiar!"
+  },
+  {
+   "k": "g",
+   "quien": "N",
+   "texto": "[deadpan] Tranquilos. Mañana vuelven."
+  },
+  {
+   "k": "h",
+   "quien": "N",
+   "texto": "[amused] Etiqueta a esa pareja que termina cada ocho días."
+  }
+ ]
+}
