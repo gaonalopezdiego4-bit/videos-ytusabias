@@ -84,7 +84,8 @@ const radi=(a,b,r,q)=>{X.save();X.translate(a,b);X.scale(q,q);X.lineWidth=r*.12;
 const vis=(...a)=>ALL.forEach(q=>a.includes(q)||q.hide());
 const ON=Li.s+(Li.e-Li.s)*.52,IG=L.m.s-.1,END=L.n.s-.12;
 // cámara en mano: nunca se queda clavada
-let now=0;const look=(a,b,c,d,e,g,fov,ro=0)=>{const k=oven.visible?0:1;look0(a+k*.045*Math.sin(now*1.9),b+k*.03*Math.sin(now*2.7+1),c,d+k*.02*Math.sin(now*2.3+2),e+k*.018*Math.sin(now*3.1),g,fov,ro+k*.012*Math.sin(now*1.6))};
+let now=0;const look=(a,b,c,d,e,g,fov,ro=0)=>{const k=oven.visible?0:1;if(V4){const D=Math.hypot(a-d,b-e,c-g),z=k?(D<4.6?1.42:1.12):1.22;a=d+(a-d)*z;b=e+(b-e)*z;c=g+(c-g)*z;if(k&&a<-.4&&c>2.2){const m=(2.2-g)/(c-g);a=d+(a-d)*m;b=e+(b-e)*m;c=2.2;fov=2*Math.atan(Math.tan(fov*PI/360)/m)*180/PI}} // planos más abiertos (sin salirse de la sala)
+ look0(a+k*.045*Math.sin(now*1.9),b+k*.03*Math.sin(now*2.7+1),c,d+k*.02*Math.sin(now*2.3+2),e+k*.018*Math.sin(now*3.1),g,fov,ro+k*.012*Math.sin(now*1.6))};
 const hop=(q,d,h)=>q>0&&q<d?h*4*(q/d)*(1-q/d):0,land=(q,k=.16)=>q>0?k*Math.exp(-q*11)*Math.cos(q*24):0;
 const LX3=!!L.oa; // versión larga
 const wL=(k,x)=>{const w=tr.words.find(w=>w[3]===k&&w[0].toLowerCase().includes(x));return w?w[1]:L[k].e-.6};

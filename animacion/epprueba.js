@@ -10,7 +10,7 @@ const seg=(t,a,b)=>cl((t-a)/(b-a)),E=(t,a,b)=>ease(seg(t,a,b));
 const out=x=>1-Math.pow(1-cl(x),3),inn=x=>Math.pow(cl(x),2.4);
 // recorrido de cámara por puntos [t, px,py,pz, tx,ty,tz, fov, roll] con curva suave
 const path=(K,t)=>{if(t<=K[0][0])return K[0].slice(1);const n=K.length;if(t>=K[n-1][0])return K[n-1].slice(1);let i=0;while(t>K[i+1][0])i++;const a=K[i],b=K[i+1],h=b[0]-a[0],u=(t-a[0])/h,p=K[i-1]||a,q=K[i+2]||b;return a.slice(1).map((v,j)=>{j++;const m0=p===a?0:(b[j]-p[j])/(b[0]-p[0])*h,m1=q===b?0:(q[j]-a[j])/(q[0]-a[0])*h,u2=u*u,u3=u2*u;return(2*u3-3*u2+1)*a[j]+(u3-2*u2+u)*m0+(-2*u3+3*u2)*b[j]+(u3-u2)*m1})};
-const go=(c,sh=0,t=0)=>look(c[0]+Math.sin(t*61)*sh,c[1]+Math.sin(t*73+1)*sh,c[2],c[3]+Math.sin(t*53)*sh,c[4]+Math.sin(t*67+2)*sh,c[5],c[6],c[7]||0);
+const LEJOS=TK==='ep1v4';const go=(c,sh=0,t=0)=>{if(LEJOS){const D=Math.hypot(c[0]-c[3],c[1]-c[4],c[2]-c[5]),k=1+.58*cl((4.4-D)/1.6);c=[...c];c[6]=2*Math.atan(Math.tan(c[6]*PI/360)*k)*180/PI}look(c[0]+Math.sin(t*61)*sh,c[1]+Math.sin(t*73+1)*sh,c[2],c[3]+Math.sin(t*53)*sh,c[4]+Math.sin(t*67+2)*sh,c[5],c[6],c[7]||0);}
 const Mx=(c,o={})=>mat(c,{envMapIntensity:.5,...o}),emi=(c,k=1)=>new T.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:k});
 const add=(c,a)=>new T.MeshBasicMaterial({color:c,transparent:true,opacity:a,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide,toneMapped:false});
 // ---------- cielo
