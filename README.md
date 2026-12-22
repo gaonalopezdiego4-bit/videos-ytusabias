@@ -26,6 +26,7 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/culpable-o-inocente-1-microondas-v2.mp4` | ¿Culpable o inocente? Episodio 1: el microondas (versión final) |
 | `videos/culpable-o-inocente-1-microondas.mp4` | Episodio 1, primera versión (reemplazada por la v2) |
 | `videos/microondas-por-dentro.mp4` | Cómo calienta el microondas, por dentro (escena para el episodio 1, voz provisional) |
+| `videos/prueba-historia-microondas.mp4` | Prueba de 17 s del formato de historia narrada (no publicar todavía) |
 | `videos/casting-voces.mp4` | Uso interno: casting de voces de la serie (no publicar) |
 
 El formato de las series nuevas (escenarios 3D, personajes dibujados, narrador) está en `animacion/`. Para rehacer un video con ropa: `animacion/hacer.sh bombillo`.
