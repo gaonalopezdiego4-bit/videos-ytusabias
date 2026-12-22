@@ -1,0 +1,122 @@
+{
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "O": "T2hVhY4eduzTokIkSWvV",
+  "F": "k8cFOyAg7B9qwBlDDNTC",
+  "B": "Ea3eYxXujQVVwq2KhqGC",
+  "M": "NGuczaxV7CJACyG07XxA"
+ },
+ "tempo": {
+  "N": 1.0,
+  "O": 1.0,
+  "F": 1.0,
+  "B": 1.0,
+  "M": 1.0
+ },
+ "pausas": {
+  "oa": 0.6,
+  "ob": 0.1,
+  "oc": 0.95,
+  "oe": 1.6,
+  "d": 0.2,
+  "e": 0.1,
+  "f": 0.5,
+  "i": 0.4,
+  "x": 0.35,
+  "y": 1.75,
+  "j": 1.35,
+  "z": 1.35,
+  "m": 0.3,
+  "c1": 0.4,
+  "c2": 0.75,
+  "c3": 0.6,
+  "n": 1.0
+ },
+ "lineas": [
+  {
+   "k": "oa",
+   "quien": "N",
+   "texto": "[storytelling, lively pace] Este microondas calentó un arroz… y terminó en la cárcel."
+  },
+  {
+   "k": "ob",
+   "quien": "O",
+   "texto": "[screaming] ¡¡Es radiactivo!!"
+  },
+  {
+   "k": "oc",
+   "quien": "N",
+   "texto": "[fast, excited] El pobre salió corriendo… pero no llegó ni a la esquina."
+  },
+  {
+   "k": "oe",
+   "quien": "N",
+   "texto": "[deadpan] Se le acabó el cable."
+  },
+  {
+   "k": "d",
+   "quien": "F",
+   "texto": "[calm] Orden. Yo soy un juez muy tranquilo."
+  },
+  {
+   "k": "e",
+   "quien": "B",
+   "texto": "[excited] ¡Señoría, tengo la prueba brillante!"
+  },
+  {
+   "k": "f",
+   "quien": "B",
+   "texto": "[confused] Eh… ¿cuál era?"
+  },
+  {
+   "k": "i",
+   "quien": "M",
+   "texto": "[nervous, pleading] Yo solo muevo el agüita de la comida. Me apago… y no queda nada."
+  },
+  {
+   "k": "x",
+   "quien": "F",
+   "texto": "[calm, curious] Señora… entonces, ¿por qué lo acusa?"
+  },
+  {
+   "k": "y",
+   "quien": "O",
+   "texto": "[sad, voice breaking] Porque desde que él llegó… [crying] nadie me usa."
+  },
+  {
+   "k": "j",
+   "quien": "F",
+   "texto": "[firmly] ¡Inocente!"
+  },
+  {
+   "k": "z",
+   "quien": "B",
+   "texto": "[excited] ¡Ya me acordé! ¡Él fue el que calentó pescado en la oficina!"
+  },
+  {
+   "k": "m",
+   "quien": "F",
+   "texto": "[furious, shouting] ¡¡CULPABLE!!"
+  },
+  {
+   "k": "c1",
+   "quien": "F",
+   "texto": "[solemn, shouting] Lo condeno a quemar los bordes… ¡y dejar el centro congelado!"
+  },
+  {
+   "k": "c2",
+   "quien": "F",
+   "texto": "[shouting] ¡A pitar cinco veces… a las tres de la mañana!"
+  },
+  {
+   "k": "c3",
+   "quien": "F",
+   "texto": "[shouting, dramatic] ¡Y a marcar las doce… para siempre!"
+  },
+  {
+   "k": "n",
+   "quien": "N",
+   "texto": "[deadpan] Y por eso tu microondas es así. [lively] ¿Tú qué castigo le pondrías?"
+  }
+ ]
+}
