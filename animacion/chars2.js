@@ -50,3 +50,14 @@ export function bank(c,p){start(c,p);const A=p.arms||{};legs(c,p,180,74,{fr:.000
  c.lineWidth=10;for(const s of[-1,1])for(const k of[0,1,2]){c.beginPath();const x=s*(66+k*17)+(p.fx||0);c.moveTo(x,-566+k*9);c.lineTo(x+s*15,-596+k*10);c.stroke()}
  c.save();c.translate((p.fx||0),-410);c.fillStyle='#e8224a';c.lineWidth=9;c.beginPath();c.moveTo(-50,0);c.quadraticCurveTo(-22,-34,0,-14);c.quadraticCurveTo(22,-34,50,0);c.quadraticCurveTo(0,46,-50,0);c.closePath();c.fill();c.stroke();c.lineWidth=6;c.beginPath();c.moveTo(-40,0);c.quadraticCurveTo(0,12,40,0);c.stroke();c.restore();
  for(let i=0;i<5;i++){const a=i/5*2*PI;c.fillStyle='#ff5a8a';c.lineWidth=8;c.beginPath();c.arc(116+Math.cos(a)*26,-672+Math.sin(a)*26,20,0,7);c.fill();c.stroke()}c.fillStyle='#f2c14e';c.beginPath();c.arc(116,-672,15,0,7);c.fill();c.stroke();c.restore();finish(c,p)}
+// Tablet: el otro. Bata de seda, bigote fino y peinado engominado
+export function tablet(c,p){start(c,p);const A=p.arms||{},RB='#1f7a6d',RD='#12574d';legs(c,p,180,96,{fr:.55,w:46,col:'#2a2436',cuff:'#463d5a'});
+ const arm=(o,s)=>{limb(c,s*205,-420,o.x,o.y,o.b);sleeve(c,s*205,-420,o.x,o.y,o.b,.68,54,RB,'#f2c14e');hand(c,o.x,o.y,o)};if(A.back)arm(A.back,-1);if(A.front&&!p.over)arm(A.front,1);
+ c.save();c.translate(0,-180);c.rotate(p.head||0);c.translate(0,180);c.lineJoin='round';c.strokeStyle=K;c.lineWidth=19;
+ c.beginPath();c.roundRect(-236,-800,472,625,54);const g=c.createLinearGradient(-236,0,236,0);g.addColorStop(0,'#f0dcc0');g.addColorStop(1,'#a98c66');c.fillStyle=g;c.fill();c.stroke();
+ c.beginPath();c.roundRect(-204,-768,408,562,30);const q=c.createLinearGradient(0,-768,0,-206);q.addColorStop(0,'#ffe2f0');q.addColorStop(1,'#b98af0');c.fillStyle=q;c.fill();c.lineWidth=10;c.stroke();
+ c.save();c.clip();c.lineWidth=13;for(const s of[-1,1]){c.fillStyle=RB;c.beginPath();c.moveTo(s*214,-190);c.lineTo(s*214,-440);c.lineTo(s*130,-440);c.lineTo(s*10,-190);c.closePath();c.fill();c.stroke();c.fillStyle='#f2c14e';c.beginPath();c.moveTo(s*130,-440);c.lineTo(s*168,-440);c.lineTo(s*52,-190);c.lineTo(s*10,-190);c.closePath();c.fill();c.lineWidth=9;c.stroke();c.lineWidth=13}
+ c.strokeStyle='rgba(255,255,255,.45)';c.lineWidth=28;c.beginPath();c.moveTo(-214,-520);c.lineTo(-40,-790);c.stroke();c.restore();
+ face(c,p,0,-585,.98,{white:true});c.save();c.translate((p.fx||0),-541);c.strokeStyle=K;c.lineWidth=10;c.lineCap='round';for(const s of[-1,1]){c.beginPath();c.moveTo(s*8,0);c.quadraticCurveTo(s*50,-4,s*66,-24);c.stroke()}c.restore();
+ c.fillStyle='#e9e2d4';c.strokeStyle=K;c.lineWidth=16;c.beginPath();c.moveTo(-214,-786);c.bezierCurveTo(-190,-890,40,-920,214,-790);c.bezierCurveTo(90,-836,-60,-836,-214,-786);c.closePath();c.fill();c.stroke();c.strokeStyle='#b3a994';c.lineWidth=8;c.beginPath();c.moveTo(-130,-822);c.quadraticCurveTo(0,-872,130,-826);c.stroke();
+ c.restore();if(A.front&&p.over)arm(A.front,1);if(p.rose)rose(c,p.rose.x,p.rose.y,p.rose.r||0);finish(c,p)}
