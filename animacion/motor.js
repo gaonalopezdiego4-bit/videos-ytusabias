@@ -54,6 +54,7 @@ export function compose(f,t,over,grade,caps){
  const id=aoX.createImageData(AW,AH);for(let y=0;y<AH;y++)for(let x=0;x<AW;x++){const i=(y*AW+x)*4,j=((AH-1-y)*AW+x)*4,v=aoP[j];id.data[i]=Math.min(255,v*.85+38);id.data[i+1]=Math.min(255,v*.92+20);id.data[i+2]=Math.min(255,v*.88+30);id.data[i+3]=255}aoX.putImageData(id,0,0);
  bgX.globalCompositeOperation='multiply';bgX.imageSmoothingQuality='high';bgX.globalAlpha=grade.ao??.85;bgX.drawImage(aoC,0,0,W,H);bgX.globalAlpha=1;
  X.globalCompositeOperation='source-over';X.globalAlpha=1;const d=grade.dof||0;if(d){const o=d*3;X.filter=`blur(${d}px)`;X.drawImage(bgC,-o,-o*H/W,W+2*o,H+2*o*H/W);X.filter='none'}else X.drawImage(bgC,0,0);
+ if(grade.pre){X.save();grade.pre();X.restore()}
  // 3. personajes y muebles de primer plano, nítidos
  actors.forEach(a=>{a.material.colorWrite=true;a.material.depthWrite=true});const back=vis.filter(o=>!o.userData.actor&&!o.userData.fg&&!o.parent.userData.fg);hide(back);R.setClearColor(0,0);R.setClearAlpha(0);R.render(S,cam);show(back);S.background=bg;X.drawImage(R.domElement,0,0);
  over.forEach(o=>{X.save();o();X.restore()});

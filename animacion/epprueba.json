@@ -1,0 +1,32 @@
+{
+ "voces": {
+  "N": "Ea3eYxXujQVVwq2KhqGC",
+  "O": "rEVYTKPqwSMhytFPayIb"
+ },
+ "tempo": {
+  "N": 1.3,
+  "O": 1.1
+ },
+ "pausas": {
+  "a": 0.04,
+  "b": 0.04,
+  "c": 0.45
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "N",
+   "texto": "[intriguing storyteller] Este microondas calentó un arroz, y terminó en la cárcel. Todo empezó a medianoche, cuando Doña Olla vio una luz rara en la cocina."
+  },
+  {
+   "k": "b",
+   "quien": "O",
+   "texto": "[screaming] ¡¡Es radiactivo!!"
+  },
+  {
+   "k": "c",
+   "quien": "N",
+   "texto": "[fast, amused] El pobre salió corriendo, pero no llegó ni a la esquina: ¡se le acabó el cable! Y ahora tiene una sola noche para demostrar que es inocente."
+  }
+ ]
+}
