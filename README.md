@@ -26,6 +26,7 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/culpable-o-inocente-1-microondas-v2.mp4` | ¿Culpable o inocente? Episodio 1: el microondas (versión final) |
 | `videos/culpable-o-inocente-1-microondas.mp4` | Episodio 1, primera versión (reemplazada por la v2) |
 | `videos/microondas-por-dentro.mp4` | Cómo calienta el microondas, por dentro (escena para el episodio 1, voz provisional) |
+| `videos/prueba-historia-microondas-v2.mp4` | Prueba de 20 s con Edwin, Yolanda y música latina (no publicar todavía) |
 | `videos/prueba-historia-microondas.mp4` | Prueba de 17 s del formato de historia narrada (no publicar todavía) |
 | `videos/casting-voces.mp4` | Uso interno: casting de voces de la serie (no publicar) |
 | `videos/muestras-musica.mp4` | Tres muestras de música y una mezcla con narrador (uso interno, no publicar) |
