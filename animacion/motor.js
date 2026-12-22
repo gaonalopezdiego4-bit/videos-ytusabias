@@ -17,7 +17,7 @@ const grime=(g,w,h,n=60,a=.05)=>{for(let i=0;i<n;i++){const x=rnd()*w,y=rnd()*h,
  g.strokeStyle='rgba(20,10,10,.28)';for(let i=0;i<n/3;i++){g.lineWidth=1+rnd()*2;g.beginPath();const x=rnd()*w,y=rnd()*h;g.moveTo(x,y);g.lineTo(x+(rnd()-.5)*50,y+(rnd()-.5)*26);g.stroke()}};
 const mat=(c,o={})=>new T.MeshStandardMaterial({color:c,roughness:.72,...o});
 const lm=[],edges=[],actors=[];const lineM=(w=.011)=>{const m=new LineMaterial({color:0x17100e,linewidth:w,worldUnits:true});m.resolution.set(W,H);lm.push(m);return m};const LM=lineM(),LMt=lineM(.007);
-function mesh(geo,m,x,y,z,o={}){const k=new T.Mesh(geo,m);k.position.set(x,y,z);if(o.r)k.rotation.set(...o.r);k.castShadow=o.cast!==false;k.receiveShadow=true;if(o.edge!==false){const l=new LineSegments2(new LineSegmentsGeometry().fromEdgesGeometry(new T.EdgesGeometry(geo,o.ang||28)),o.thin?LMt:LM);k.add(l);edges.push(l)}k.userData.fg=!!o.fg;(o.p||S).add(k);return k}
+function mesh(geo,m,x,y,z,o={}){const k=new T.Mesh(geo,m);k.position.set(x,y,z);if(o.r)k.rotation.set(...o.r);k.castShadow=o.cast!==false;k.receiveShadow=true;if(o.edge!==false){const l=new LineSegments2(new LineSegmentsGeometry().fromEdgesGeometry(new T.EdgesGeometry(geo,o.ang||28)),o.thin?LMt:LM);k.add(l);edges.push(l)}k.userData.fg=!!o.fg;k.userData.occ=!!o.occ;(o.p||S).add(k);return k}
 const ball=(q)=>{const g=new T.IcosahedronGeometry(q,1),p=g.attributes.position;for(let i=0;i<p.count;i++){const k=.78+.42*Math.abs(Math.sin(p.getX(i)*91+p.getY(i)*57+p.getZ(i)*133+q*400));p.setXYZ(i,p.getX(i)*k,p.getY(i)*k,p.getZ(i)*k)}g.computeVertexNormals();return g};
 const box=(w,h,d,m,x,y,z,o)=>mesh(new T.BoxGeometry(w,h,d),m,x,y,z,o),cyl=(a,b,h,m,x,y,z,o)=>mesh(new T.CylinderGeometry(a,b,h,28),m,x,y,z,o);
 const planks=(base,dark)=>cv(1024,1024,(g,w,h)=>{for(let i=0;i<8;i++){const x=i*128;g.fillStyle=base[i%base.length];g.fillRect(x,0,128,h);g.strokeStyle=dark;for(let j=0;j<9;j++){g.globalAlpha=.16+rnd()*.2;g.lineWidth=1.5+rnd()*2.5;const a=x+8+rnd()*112;g.beginPath();g.moveTo(a,0);g.bezierCurveTo(a+12,h*.3,a-14,h*.6,a+4,h);g.stroke()}g.globalAlpha=1;g.fillStyle='#1d120d';g.fillRect(x-3,0,6,h);const y=(i*389)%1024;g.fillRect(x,y,128,6);g.beginPath();g.arc(x+18,y+22,4,0,7);g.arc(x+110,y+22,4,0,7);g.fill()}grime(g,w,h,50,.09)});
@@ -41,6 +41,7 @@ const aoC=document.createElement('canvas');aoC.width=AW;aoC.height=AH;const aoX=
 const tmp=document.createElement('canvas');tmp.width=W/4;tmp.height=H/4;const G=tmp.getContext('2d');
 const bgC=document.createElement('canvas');bgC.width=W;bgC.height=H;const bgX=bgC.getContext('2d');
 const noiseC=[0,1,2,3].map(()=>{const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d'),d=g.createImageData(256,256);for(let i=0;i<d.data.length;i+=4){d.data[i]=d.data[i+1]=d.data[i+2]=rnd()*255;d.data[i+3]=9}g.putImageData(d,0,0);return c});
+const occM=new T.MeshBasicMaterial({colorWrite:false}); // tapa a los personajes sin pintarse
 export function compose(f,t,over,grade,caps){
  for(const a of actors)if(!a.userData.fixed)a.rotation.y=Math.atan2(cam.position.x-a.position.x,cam.position.z-a.position.z);
  const vis=[];S.traverseVisible(o=>{if(o.isMesh||o.isSprite)vis.push(o)});
@@ -56,7 +57,7 @@ export function compose(f,t,over,grade,caps){
  X.globalCompositeOperation='source-over';X.globalAlpha=1;const d=grade.dof||0;if(d){const o=d*3;X.filter=`blur(${d}px)`;X.drawImage(bgC,-o,-o*H/W,W+2*o,H+2*o*H/W);X.filter='none'}else X.drawImage(bgC,0,0);
  if(grade.pre){X.save();grade.pre();X.restore()}
  // 3. personajes y muebles de primer plano, nítidos
- actors.forEach(a=>{a.material.colorWrite=true;a.material.depthWrite=true});const back=vis.filter(o=>!o.userData.actor&&!o.userData.fg&&!o.parent.userData.fg);hide(back);R.setClearColor(0,0);R.setClearAlpha(0);R.render(S,cam);show(back);S.background=bg;X.drawImage(R.domElement,0,0);
+ actors.forEach(a=>{a.material.colorWrite=true;a.material.depthWrite=true});const back=vis.filter(o=>!o.userData.actor&&!o.userData.fg&&!o.parent.userData.fg&&!o.userData.occ);const oc=vis.filter(o=>o.userData.occ).map(o=>[o,o.material]);oc.forEach(q=>q[0].material=occM);hide(back);R.setClearColor(0,0);R.setClearAlpha(0);R.render(S,cam);show(back);oc.forEach(q=>q[0].material=q[1]);S.background=bg;X.drawImage(R.domElement,0,0);
  over.forEach(o=>{X.save();o();X.restore()});
  G.filter='brightness(.8) contrast(1.7) blur(9px)';G.drawImage(out,0,0,tmp.width,tmp.height);X.globalCompositeOperation='screen';X.globalAlpha=grade.bloom??.3;X.drawImage(tmp,0,0,W,H);X.globalCompositeOperation='source-over';X.globalAlpha=1;
  const v=X.createRadialGradient(W/2,H*.47,H*.28,W/2,H*.47,H*.66);v.addColorStop(0,'rgba(8,4,18,0)');v.addColorStop(1,`rgba(8,4,18,${grade.vig??.4})`);X.fillStyle=v;X.fillRect(0,0,W,H);

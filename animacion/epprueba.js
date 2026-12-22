@@ -50,7 +50,7 @@ function house(x,w,h,k,trim,i){box(w,h,.3,Mx('#fff',{map:stucco(k)}),x,h/2,-.16,
  box(1.02,2.2,.08,Mx(trim),x-w*.24,1.12,.04,A);box(.84,2.0,.08,Mx(['#2f7f86','#d6473b','#f2c14e','#3a5fa8'][i%4]),x-w*.24,1.02,.08,A);mesh(new T.SphereGeometry(.05,12,8),brass,x-w*.24+.3,1.02,.15,{...A,edge:false});win(x+w*.2,1.55,1.05,1.05,Mx(trim));if(h>3.6){win(x-w*.22,3.0,.85,.8,Mx(trim));win(x+w*.22,3.0,.85,.8,Mx(trim))}
  for(let j=0;j<4;j++)mesh(new T.IcosahedronGeometry(.13,1),Mx(['#d8417a','#6fb04a','#ef8a3a','#4f9a45'][j]),x+w*.2-.36+j*.24,1.02,.24,{...A,edge:false})}
 // casa de Doña Olla: con hueco real en ventana y puerta (puerta x −2, ventana x .9)
-{const k=Mx('#fff',{map:stucco('#ef8f6a')}),z=-.06,d=.24;box(.72,4.4,d,k,-2.94,2.2,z,A);box(1.02,2.2,d,k,-2.07,3.3,z,A);box(1.66,4.4,d,k,-.73,2.2,z,A);box(1.6,1.0,d,k,.9,.5,z,A);box(1.6,1.9,d,k,.9,3.45,z,A);box(1.6,4.4,d,k,2.5,2.2,z,A);
+{const A={p:St,occ:true};const k=Mx('#fff',{map:stucco('#ef8f6a')}),z=-.06,d=.24;box(.72,4.4,d,k,-2.94,2.2,z,A);box(1.02,2.2,d,k,-2.07,3.3,z,A);box(1.66,4.4,d,k,-.73,2.2,z,A);box(1.6,1.0,d,k,.9,.5,z,A);box(1.6,1.9,d,k,.9,3.45,z,A);box(1.6,4.4,d,k,2.5,2.2,z,A);
  box(6.6,.12,1.1,Mx('#fff',{map:rep(roofT.clone(),3.2,.6)}),0,4.62,.05,{...A,r:[.42,0,0]});for(const[x,y,w,h]of[[.9,.98,1.9,.12],[.9,2.52,1.9,.12],[.05,1.75,.12,1.6],[1.75,1.75,.12,1.6],[-2.62,1.1,.12,2.3],[-1.52,1.1,.12,2.3],[-2.07,2.26,1.22,.12]])box(w,h,.16,cream,x,y,.09,A);
  box(2,.24,.34,Mx('#8a4d2b'),.9,.82,.24,A);for(let j=0;j<9;j++)mesh(new T.IcosahedronGeometry(.12+rnd()*.05,1),Mx(['#d8417a','#5fa544','#ef8a3a','#4f9a45'][j%4]),.12+j*.2,1.0+rnd()*.06,.26,{...A,edge:false})}
 const doorHole=box(1,2.2,.05,emi('#ff9a3a',.9),-2.07,1.1,-.3,{...A,edge:false,cast:false});
@@ -60,7 +60,7 @@ const cones=[];[-5,3.4,9.2,15,20.8].forEach(x=>{cyl(.05,.08,3.9,dark,x,1.9,1.65,
 for(const[x,k]of[[1.6,'#d6473b'],[7.9,'#4f9a45'],[13.1,'#e8b545'],[18.6,'#3a5fa8']]){cyl(.24,.2,.7,Mx(k),x,.34,.55,A);cyl(.27,.27,.08,dark,x,.72,.55,A)}
 for(const[x,s]of[[5,1],[12,1.15],[18,1]]){cyl(.08,.12,1.6,wood,x,.7,1.5,A);[[0,2,.62],[-.38,1.7,.45],[.42,1.75,.48]].forEach(([a,b,r])=>mesh(new T.IcosahedronGeometry(r*s,1),Mx('#3f7a4a'),x+a,b*s,1.45,{...A,ang:50}))}
 // objetos que cruzan delante de la cámara
-const front=[];[[3.6],[7.6],[12.2],[17]].forEach(([x])=>front.push(cyl(.09,.11,6,dark,x,2.8,4.4,{...A,fg:false})));
+const front=[];[[3.6],[7.6],[12.2],[17]].forEach(([x])=>front.push(cyl(.09,.11,6,dark,x,2.8,4.4,{...A,occ:true})));
 const cableM=new T.MeshStandardMaterial({color:'#26222b',roughness:.5});let cable=null;
 function setCable(P){if(cable){S.remove(cable);cable.geometry.dispose();cable=null}if(!P)return;cable=new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(P.map(p=>new T.Vector3(...p))),90,.045,8),cableM);cable.castShadow=true;cable.userData.fg=true;S.add(cable)}
 // patrulla
@@ -73,7 +73,7 @@ box(1.15,.12,2.4,Mx('#d8d2c0'),-1.8,.62,-1.8,C);box(1.1,.16,2.3,Mx('#ef8f4a',{ro
 cyl(.24,.18,.42,Mx('#e4eaf0',{roughness:.25}),1.8,.22,-2.7,C);cyl(.27,.27,.07,Mx('#e4eaf0'),1.8,.46,-2.7,C);box(.5,.5,.2,Mx('#e4eaf0'),1.8,.72,-3.1,C);
 {const m=Mx('#fff',{transparent:true,map:cv(512,256,g=>{g.strokeStyle='#f4f0e0';g.lineWidth=9;g.lineCap='round';for(let j=0;j<3;j++){for(let i=0;i<4;i++){g.beginPath();g.moveTo(40+j*150+i*26,50+rnd()*10);g.lineTo(36+j*150+i*26,150+rnd()*14);g.stroke()}g.beginPath();g.moveTo(22+j*150,130);g.lineTo(136+j*150,64);g.stroke()}})});const q=new T.Mesh(new T.PlaneGeometry(1.1,.55),m);q.position.set(1.6,1.75,-3.28);Ce.add(q)}
 const shaft=new T.Mesh(new T.PlaneGeometry(1.35,4.4),add('#a8c8ff',.13));shaft.position.set(60,1.35,-1.75);shaft.rotation.x=-1.0;S.add(shaft);
-const Ba=grp(60,0,0),BA={p:Ba};for(let i=0;i<13;i++)if(i!==8&&i!==9||1)cyl(.05,.05,3.4,Mx('#46607a',{metalness:.5,roughness:.35}),-2.4+i*.4,1.7,0,BA);for(const y of[.45,2.6])box(5,.12,.14,Mx('#46607a',{metalness:.5,roughness:.35}),0,y,0,BA);
+const Ba=grp(60,0,0),BA={p:Ba,occ:true};for(let i=0;i<13;i++)if(i!==8&&i!==9||1)cyl(.05,.05,3.4,Mx('#46607a',{metalness:.5,roughness:.35}),-2.4+i*.4,1.7,0,BA);for(const y of[.45,2.6])box(5,.12,.14,Mx('#46607a',{metalness:.5,roughness:.35}),0,y,0,BA);
 // ---------- luces por lugar
 function light(k){const S1=(c,i,x,y,z,tx,ty,tz)=>{sun.color.set(c);sun.intensity=i;sun.position.set(x,y,z);sun.target.position.set(tx,ty,tz);sun.target.updateMatrixWorld()};
  if(k==='cocina'){hemi.color.set('#6f86e8');hemi.groundColor.set('#3a2350');hemi.intensity=.62;S1('#7f9cff',1.7,3,5,6,0,.8,-3.4);S.environmentIntensity=.1}
@@ -98,7 +98,7 @@ function kitchen1(t,f,ov,g){light('cocina');moon.visible=false;const u=t;setCabl
  Ba.visible=t>2.36;const b=seg(t,2.36,2.56);Ba.position.set(1.62,lerp(3.8,0,inn(b)),-3.35);if(b>0&&b<1)ov.push(smear(0,60));
  for(let i=0;i<5;i++){const k=(t*.8+i*.2)%1;const[a,q]=proj(1.62+Math.sin(i*3+t*3)*.12,1.72+(-bY-690)/500*.78+k*.55,-4.35);if(t<2.4)ov.push(()=>blob(a,q,18+34*k,'#fff',.5*(1-k),null))}
  g.bloom=.42;g.vig=.4;if(t<.2)g.flash=.5*(1-t/.2)}
-function cell1(t,f,ov,g){light('celda');Ba.position.set(60,0,0);setCable(null);const u=t-T1,sh=Math.exp(-u*9)*.06,sk=Math.sin(t*44)*5;
+function cell1(t,f,ov,g){light('celda');Ba.position.set(60.07,0,0);setCable(null);const u=t-T1,sh=Math.exp(-u*9)*.06,sk=Math.sin(t*44)*5;
  moon.visible=true;moon.position.set(60.3,4.2,-16);moon.scale.setScalar(.55);
  const gr=E(t,T1+.1,T1+.32);M.set({t,capy:lerp(520,0,out(seg(t,T1,T1+.22))),led:'¡AY!',ledc:'#ff6a5a',light:.7,sq:.12*Math.exp(-Math.max(0,u-.2)*8)*Math.cos(u*24)*(u>.2?1:0),head:.05*Math.sin(t*13),dx:sk,arms:{back:{x:-205,y:lerp(-690,-470,gr),b:-50,ang:-PI/2},front:{x:205,y:lerp(-690,-470,gr),b:50,ang:-PI/2}},over:1,eye:{big:1.3,x:Math.sin(t*9)*.7,y:.1},brow:{y:20,a:-.45},mouth:{wavy:true,w:.8}},60,0,-.42,1.12);
  pt.color.set('#7fb0ff');pt.intensity=3;pt.position.set(60.6,2.6,1.6);L2.color.set('#ffd9a0');L2.intensity=2.2;L2.position.set(59.6,1.2,1.4);L3.intensity=0;
@@ -124,13 +124,13 @@ function chase(t,f,ov,g){light('calle');const u=t-T3;moon.visible=true;moon.scal
  const st=E(t,TS,TS+.2),back=seg(t,TS+.3,TS+.78);if(!run){x=XE+.55*out(s/.2);if(s>.3)x=lerp(XE+.55,XE-2.35,out(back));y=s<.3?.32*st:.32+1.15*4*back*(1-back)*.9-.32*back;rot=s<.3?lerp(.16,-.3,st):-.3-back*(2*PI-.3);if(back>=1){y=0;rot=.05*Math.sin(t*12)}}
  const sit=back>=1,land=sit?Math.exp(-(t-TS-.78)*10):0;sq=run?.03*Math.sin(t*50):s<.3?-.14*st:land*.28;
  const ph=(x-X0)*2*PI/1.0,sc=.98;const R1=run&&t>T3+.06;
- M.set({t,nocap:true,led:run?'FUGA':sit?'×_×':'¡UY!',ledc:run?'#5dff9a':'#ff6a5a',light:.9,...(R1?{walk:-ph,stride:150,up:120,dir:1}:sit?{lift:0}:{walk:t*30,stride:120,up:120,dir:1}),dy:run?Math.abs(Math.sin(ph))*46:0,rot,sq,sweat:run?1:0,dir:1,fx:sit?0:34,arms:run?{back:{x:-330+80*Math.sin(ph),y:-430-70*Math.cos(ph),b:-50,ang:PI},front:{x:340+90*Math.sin(ph),y:-440+80*Math.cos(ph),b:50,ang:0}}:sit?{back:{x:-335,y:-250,b:40},front:{x:335,y:-250,b:-40}}:{back:{x:-300,y:-640,b:40,ang:-1.8},front:{x:400,y:-560,b:20,ang:-.3}},eye:sit?{big:1.05,x:Math.sin(t*22),y:Math.cos(t*22)}:{big:1.3,x:run?(Math.sin(t*3.2)>.3?-1:.8):.2,y:run?0:-.4},brow:{y:22,a:sit?0:-.4},mouth:sit?{wavy:true,w:.8}:{o:run?.6+.15*Math.sin(t*20):.85,w:run?.95:.8}},x,y,zS,sc);
+ M.set({t,nocap:true,led:run?'FUGA':sit?'×_×':'¡UY!',ledc:run?'#5dff9a':'#ff6a5a',light:.9,...(R1?{walk:-ph,stride:150,up:120,dir:1}:sit?{lift:0}:{walk:t*30,stride:120,up:120,dir:1}),dy:run?Math.abs(Math.sin(ph))*46:0,rot,sq,sweat:run?1:0,dir:1,fx:sit?0:34,arms:run?{back:{x:-330+80*Math.sin(ph),y:-430-70*Math.cos(ph),b:-50,ang:PI},front:{x:340+90*Math.sin(ph),y:-440+80*Math.cos(ph),b:50,ang:0}}:sit?{back:{x:-335,y:-250,b:40},front:{x:335,y:-250,b:-40}}:{back:{x:-300,y:-640,b:40,ang:-1.8},front:{x:400,y:-560,b:20,ang:-.3}},eye:sit?{big:1.05,x:Math.sin(t*22),y:Math.cos(t*22)}:{big:1.3,x:run?(Math.sin(t*3.2)>.3?-1:.8):.2,y:run?0:-.4},brow:{y:22,a:sit?0:-.4},mouth:sit?{wavy:true,w:.8}:{o:run?.6+.15*Math.sin(t*20):.85,w:run?.95:.8}},x,y,lerp(-.12,zS,E(t,T3+.04,T3+.34)),sc);
  // Doña Olla detrás con el sartén
  const xo=Math.min(RUN(Math.max(T3,t-.44))-.1,XE-1.15),orun=t>T3+.38&&xo<XE-1.15,po=(xo-X0)*2*PI/.86,duck=E(t,TS+.32,TS+.45)*(1-E(t,TS+.72,TS+.9));if(t>T3+.34)O.set({t,...(orun?{walk:-po,stride:118,up:90,dir:1}:{}),dy:orun?Math.abs(Math.sin(po))*38:0,rot:orun?.1:-.02,sq:duck*.42,anger:1,fx:orun?40:sit?-34:10,pan:orun?.35+.35*Math.sin(t*13):.1,arms:{back:{x:-280,y:-430+70*Math.cos(po)*orun,b:40},front:{x:270,y:orun?-640:-480,b:40,ang:-PI/2}},eye:orun?{o:1,x:.6}:{big:1.15,x:sit?-1:.8,y:duck?-.9:0},brow:{y:orun?-6:18,a:orun?.6:0},mouth:orun?{teeth:true,o:.35,w:.8}:{o:.35,w:.5}},xo,0,zS-.22,.98);
  // cable: ondea y se tensa
  const cx=x-.42,cy=y+.62,ten=E(t,TS-.3,TS),am=(1-ten)*.16,P=[[X0,.55,.15],[X0+.15,.5*(1-ten)*.2+.7*ten+.02,.7]],n=14;for(let i=1;i<n;i++){const k=i/n,X1=lerp(X0+.15,cx,k),lo=.05+Math.abs(Math.sin(i*1.7-t*9))*am*k*1.6;const vib=ten*Math.sin(k*PI)*Math.sin(t*95)*.05*(run?0:Math.exp(-s*4));P.push([X1,lerp(lo,lerp(.7,cy,k),ten*(back>0?1-out(back*1.6)*.95:1))+vib,zS-.02+Math.sin(i*2.1)*am*.8])}P.push([cx,cy,zS]);setCable(P);
  // puerta que sale volando
- const dv=seg(t,T3,T3+.5);door.visible=dv<1;door.position.set(lerp(-2.07,-1.5,dv),1.08+dv*1.1,lerp(.02,6.6,inn(dv*1.02)));door.rotation.set(-dv*2.2,dv*1.2,dv*.8);
+ const dv=seg(t,T3,T3+.5);door.visible=dv<1;door.position.set(lerp(-2.07,-1.5,dv),1.08+dv*1.1,lerp(.05,6.8,dv));door.rotation.set(-dv*2.2,dv*1.2,dv*.8);
  wins.forEach(([wx,m])=>m.emissiveIntensity=1.5*E(x,wx-1.2,wx-.6));
  const lamp=[-5,3.4,9.2,15].map(a=>a+.62),nr=[...lamp].sort((a,b)=>Math.abs(a-x)-Math.abs(b-x));pt.color.set('#ffae4e');pt.intensity=17;pt.position.set(nr[0],3.4,1.75);L2.color.set('#ffae4e');L2.intensity=9;L2.position.set(nr[1],3.4,1.9);L3.intensity=0;
  // sirenas al final
