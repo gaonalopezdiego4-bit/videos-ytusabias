@@ -101,6 +101,7 @@ Nada del escenario queda quieto. Cada lugar lleva:
 - Por mejorar: cuerpos que se doblan, vistas de perfil y de espaldas, manos que agarran.
 
 ## Voz, música y texto
+- **La fórmula que le gustó a la gente (regla del usuario, 23 dic 2026): la voz y la música de El Cargador v3.** Edwin abre contando el problema en una frase, con música latina desde el primer segundo (`musica/2-latino.mp3`); vuelve a mitad con un dato seco ("Duraron separados… once minutos") y cierra pidiendo etiquetar. Los personajes hablan como telenovela: frases cortas, pausa antes del remate y emoción exagerada. Partir de `epcargador3.json` y `epcargador3_sfx.py`.
 - Voces a velocidad natural (tempo 1.0) y con emoción. Narrador: Edwin. Los identificadores están en los `animacion/ep*.json`.
 - La música cambia con la escena y se corta en seco para el remate.
 - Subtítulos blancos de 1 o 2 palabras; letreros grandes solo para rematar chistes.
