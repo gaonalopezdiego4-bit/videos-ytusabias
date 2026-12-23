@@ -64,6 +64,8 @@ class Flujo(unittest.TestCase):
         R.anotar('voto', 'g', F.cargar(self.r)['version'], decision='no', motivo='x'); self.assertRaises(SystemExit, F.exigir_aprobado, self.r)
     def test_final_predecible(self): self.adivinan = True; self.assertEqual(F.evaluar_todo(self.r, self.mudo), 'REVISION')
     def test_corte(self): a, b = F.cortar('# x\nA: uno\nB: dos\nA: tres\n(acción)\nB: cuatro\nA: cinco'); self.assertNotIn('cuatro', a); self.assertNotIn('acción', a); self.assertIn('tres', a)
+    def test_recuperar_version(self):
+        a = F.cargar(self.r)['version']; open(self.r, 'a').write('B: Otra.\n'); b = F.cargar(self.r)['version']; self.assertEqual(F.vigente('g'), b); open(self.r, 'w').write(GUION); F.cargar(self.r); self.assertEqual(F.vigente('g'), a)
     def test_ganchos(self): F.evaluar_todo(self.r, self.mudo); F.ganchos(self.r, self.mudo); self.assertEqual(R.buscar('ganchos')[0]['datos']['recomendado'], 'alternativa 4')
     def test_registro_alterado(self):
         F.cargar(self.r); L = open(R.RUTA).read().replace('Pelean', 'Cantan'); open(R.RUTA, 'w').write(L); self.assertTrue(R.verificar()); self.assertRaises(SystemExit, R.anotar, 'voto')

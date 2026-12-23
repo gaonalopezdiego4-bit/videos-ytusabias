@@ -13,9 +13,10 @@ def datos():
         elif t == 'espectador': v['espectadores'].append(d)
         elif t == 'fase': v['fases'].append(d)
         elif t == 'calibracion': v['calibraciones'].append({F.RUB[k]['nombre']: round(sum(c['nota'] for c in i['criterios']) / len(i['criterios']), 1) for k, i in d['informes'].items()})
+        elif t == 'vigente': pass
         elif t == 'voto': v['votos'].append(d)
         else: v[t] = d
-    return dict(guiones=[dict(id=g['id'], versiones=list(g['versiones'].values())) for g in G.values()], resultados=A.resultados(), analisis=A.analizar('tiempo_medio', F.U['muestra_minima']), comparacion=A.comparar(), integro=not R.verificar(E), entradas=len(E), umbrales=F.U, criterios={k: c[0] for r in F.RUB.values() for k, c in r['criterios'].items()}, fuentes=F.fuentes(), generado=E[-1]['fecha'][:16].replace('T', ' ') if E else '')
+    return dict(guiones=[dict(id=g['id'], versiones=list(g['versiones'].values()), vigente=F.vigente(g['id'])) for g in G.values()], resultados=A.resultados(), analisis=A.analizar('tiempo_medio', F.U['muestra_minima']), comparacion=A.comparar(), integro=not R.verificar(E), entradas=len(E), umbrales=F.U, criterios={k: c[0] for r in F.RUB.values() for k, c in r['criterios'].items()}, fuentes=F.fuentes(), generado=E[-1]['fecha'][:16].replace('T', ' ') if E else '')
 def generar():
     q = os.path.join(F.AQUI, 'panel.html')
     with open(os.path.join(F.AQUI, 'panel.plantilla.html'), encoding='utf8') as f: t = f.read()

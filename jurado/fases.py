@@ -35,6 +35,10 @@ def independencia(escritor):
     return 'Escritor, jurado y auditor son modelos distintos, pero de la misma familia (Claude): la independencia es parcial y pueden compartir errores.'
 
 # ---------- guiones ----------
+def vigente(gid):
+    """Versión en uso: la última cargada, aunque sea una anterior que se recuperó."""
+    v = [e for e in R.buscar(None, gid) if e['tipo'] in ('guion', 'vigente')]; return v[-1]['version'] if v else None
+
 def cargar(ruta):
     t = open(ruta, encoding='utf8').read(); meta = dict(re.findall(r'^@(\w+):\s*(.+)$', t, re.M))
     cuerpo = re.sub(r'^@.*\n?', '', t, flags=re.M).strip()
@@ -43,6 +47,7 @@ def cargar(ruta):
     ver = hashlib.sha256((meta['idea'] + '\n' + cuerpo).encode()).hexdigest()[:10]
     if not R.buscar('guion', gid, ver):
         R.anotar('guion', gid, ver, texto=cuerpo, idea=meta['idea'], titulo=meta.get('titulo', gid), numero=len(R.buscar('guion', gid)) + 1, escritor=meta.get('escritor', 'desconocido'), plataforma=meta.get('plataforma', ''), canal=meta.get('canal', ''), prueba=meta.get('prueba', ''))
+    if vigente(gid) != ver: R.anotar('vigente', gid, ver)
     return R.buscar('guion', gid, ver)[-1]
 
 def numerado(texto):

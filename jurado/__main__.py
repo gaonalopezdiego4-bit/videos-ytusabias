@@ -12,9 +12,7 @@ c('voto', 'voto final de la persona dueña', g, ('decision', dict(choices=['si',
 c('importar', 'importa métricas reales', r); c('analizar', 'predicción contra realidad', ('--metrica', dict(default='tiempo_medio'))); c('panel', 'genera el panel'); c('db', 'genera la base SQLite para consultar')
 a = p.parse_args(); J = lambda x: print(json.dumps(x, ensure_ascii=False, indent=1))
 def ultima(x):
-    v = R.buscar('guion', x)
-    if not v: sys.exit('No existe ese guion')
-    return v[-1]['version']
+    return F.vigente(x) or sys.exit('No existe ese guion')
 try:
     if a.c == 'evaluar': v = F.evaluar_todo(a.ruta); print('VEREDICTO:', v); sys.exit(0 if v in ('APROBADO', 'CONDICIONADO') else 2)
     if a.c == 'ganchos': F.ganchos(a.ruta)

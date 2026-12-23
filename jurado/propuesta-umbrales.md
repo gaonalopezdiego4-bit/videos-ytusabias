@@ -1,8 +1,8 @@
-# Propuesta de umbrales (sin aprobar)
+# Umbrales aprobados el 2026-12-23
 
-Con los umbrales de arranque no pasa ningún guion, ni siquiera El Cargador. Esta propuesta sale de dos mediciones de cinco guiones con resultado conocido. No está activa.
+Con los umbrales de arranque no pasaba ningún guion, ni siquiera El Cargador. Esta propuesta sale de dos mediciones de cinco guiones con resultado conocido. Está activa.
 
-| Umbral | Hoy | Propuesta |
+| Umbral | Antes | Ahora |
 |---|---|---|
 | Promedio: rechazo / revisión / aprobado directo | 5,0 / 6,5 / 7,5 | 4,5 / 5,0 / 6,5 |
 | Dimensión crítica: rechazo / revisión | 4,5 / 6,0 | 4,0 / 5,0 |
