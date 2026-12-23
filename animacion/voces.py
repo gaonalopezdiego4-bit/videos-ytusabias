@@ -3,7 +3,7 @@ import json,base64,subprocess,sys
 from concurrent.futures import ThreadPoolExecutor
 ep=sys.argv[1];G=json.load(open(f'{ep}.json'));V=G['voces']
 def go(l):
-    r=subprocess.run(['curl','-s','-X','POST',f"https://api.elevenlabs.io/v1/text-to-speech/{V[l['quien']]}/with-timestamps?output_format=mp3_44100_128",'-H','Content-Type: application/json','-d',json.dumps({'text':l['texto'],'model_id':l.get('modelo','eleven_v3'),'language_code':'es','voice_settings':{'stability':0.5}})],capture_output=True).stdout
+    r=subprocess.run(['curl','-s','-X','POST',f"https://api.elevenlabs.io/v1/text-to-speech/{V[l['quien']]}/with-timestamps?output_format=mp3_44100_128",'-H','Content-Type: application/json','-d',json.dumps({'text':l['texto'],'model_id':l.get('modelo','eleven_v3'),'language_code':'es','voice_settings':{'stability':l.get('estabilidad',0.5)}})],capture_output=True).stdout
     d=json.loads(r)
     if 'audio_base64' not in d:return l['k']+' '+r[:300].decode()
     p=f"voces/{ep}/{l['k']}";open(p+'.mp3','wb').write(base64.b64decode(d['audio_base64']));json.dump(d['alignment'],open(p+'.json','w'))

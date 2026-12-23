@@ -116,7 +116,7 @@ export function match(c,p){start(c,p);const B=p.burnt||0,H=p.hot||0;const J=p.ju
  if(B>.3){c.globalAlpha=B;c.strokeStyle='#120e0d';c.lineWidth=8;c.beginPath();c.moveTo(-30,-985);c.lineTo(-10,-930);c.lineTo(-44,-905);c.lineTo(-24,-870);c.moveTo(150,-860);c.lineTo(112,-838);c.lineTo(124,-806);c.stroke()}c.restore();
  c.strokeStyle=`rgba(255,255,255,${.9-.6*B})`;c.lineCap='round';c.lineWidth=18;c.beginPath();c.moveTo(-146,-800);c.quadraticCurveTo(-130,-890,-78,-932);c.stroke();
  if(!p.noface)face(c,p,0,-770,1,{white:true});
- hd();c.lineWidth=19;c.strokeStyle=K;c.stroke();if(J){c.save();if(p.wigr){c.translate(0,-860);c.rotate(p.wigr);c.translate(0,860)}wig(c,B,H);c.restore()}c.restore();
+ hd();c.lineWidth=19;c.strokeStyle=K;c.stroke();if(J&&!p.calvo){c.save();if(p.wigr||p.wigy){c.translate(p.wigx||0,-860-(p.wigy||0));c.rotate(p.wigr||0);c.translate(0,860)}wig(c,B,H);c.restore()}c.restore();
  const fr=A.front;if(fr){limb(c,54,-470,fr.x,fr.y,fr.b??-40);sleeve(c,58,-468,fr.x,fr.y,fr.b??-40,SF,SW,GI,GI2);if(p.gavel!=null)gavel(c,fr.x,fr.y,p.gavel);hand(c,fr.x,fr.y,fr)}
  finish(c,p)}
 
