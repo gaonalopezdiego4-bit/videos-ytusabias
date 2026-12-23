@@ -3,6 +3,8 @@
 Responder en español, corto y claro. Referencia de calidad: `videos/el-cargador-v3.mp4` (código: `animacion/epcargador3.js`). Todo video nuevo debe igualarlo o superarlo.
 
 ## Serie y personajes
+**Como en Los Simpson (regla del usuario):** elenco fijo y capítulos independientes. Cada capítulo cambia de historia, de lugar y de protagonista, y no tiene nada que ver con el anterior: al empezar el siguiente, todo volvió a la normalidad. Sin fórmula repetida (la vecina que oye es un recurso, no una obligación). Lo que no cambia es la personalidad de cada uno. Elenco: los que ya salen en los videos renderizados (Fósforo, Bombillo, Microondas, Lavadora, Celular, Cargador, Tablet, Batería Portátil, Doña Olla y los enchufes); Don Teclas queda en espera.
+
 Comedia de barrio con elenco fijo: todo tipo de electrodomésticos, celulares y objetos de la casa que viven dramas de personas. Los mismos personajes vuelven y se cruzan en cada capítulo (la tienda, la calle, la casa), pero cada capítulo se entiende solo: sin "parte 2" ni finales que dependan de otro. Reutilizar primero el elenco y sus voces; sumar un personaje nuevo solo si la historia lo pide. Cada personaje tiene una cara pública y una verdadera personalidad que se le sale; ir completando estas fichas con lo que el usuario defina. Nombre propuesto, sin aprobar: "Barrio Enchufe".
 - **Don Teclas:** celular de teclas de 2004. Orgulloso, irrompible, nunca se descarga, a todos les dice "mijo". (Por dibujar.)
 - **Celular:** galán, presumido, siempre en 1 %. **Cargador:** drama de telenovela, celos. **Tablet:** elegante, el otro. **Batería Portátil:** la tentación.
