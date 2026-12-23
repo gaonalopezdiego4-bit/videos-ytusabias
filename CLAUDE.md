@@ -3,16 +3,23 @@
 Responder en español, corto y claro. Referencia de calidad: `videos/el-cargador-v3.mp4` (código: `animacion/epcargador3.js`). Todo video nuevo debe igualarlo o superarlo.
 
 ## Serie y personajes
-**Como en Los Simpson (regla del usuario):** elenco fijo y capítulos independientes. Cada capítulo cambia de historia, de lugar y de protagonista, y no tiene nada que ver con el anterior: al empezar el siguiente, todo volvió a la normalidad. Sin fórmula repetida (la vecina que oye es un recurso, no una obligación). Lo que no cambia es la personalidad de cada uno. Elenco: los que ya salen en los videos renderizados (Fósforo, Bombillo, Microondas, Lavadora, Celular, Cargador, Tablet, Batería Portátil, Doña Olla y los enchufes); Don Teclas queda en espera.
+**Como en Los Simpson (regla del usuario):** elenco fijo y capítulos independientes. Cada capítulo cambia de historia, de lugar y de protagonista, y al empezar el siguiente todo volvió a la normalidad. Sin fórmula repetida. Lo que no cambia es la personalidad de cada uno.
+
+**Elenco aprobado (siete, con una sola pareja; no llenar el barrio de parejas):**
+- **Celular y Cargador:** la única pareja. Él se apaga sin ella.
+- **Cerradura y Llave:** mamá e hijo. Él no entra si ella no le abre. Ella no se duerme hasta que él llega; él tiene 38 años y todavía vive con ella. Dibujados en `animacion/barrio.js`.
+- **Bombillo y Fósforo:** amigos. Los dos alumbran. Plata, juegos y orgullo.
+- **Doña Olla:** la vecina de la tienda. Fósforo le prende el fogón.
+- De fondo o de visita: enchufes, Tablet, Batería Portátil, Lavadora y Microondas (ya no son esposos), Pelusa y Toby. Don Teclas, en espera.
 
 **Los lazos tienen que tener sentido (regla del usuario):** dos personajes son pareja, familia o rivales por lo que los objetos hacen en la vida real, como el Celular y el Cargador, que se necesitan y viven unidos. Prueba: "están juntos porque…" se completa con algo que cualquiera ve en su casa. Al usuario no le convence la Lavadora como esposa del Microondas, y rechazó al hijo Audífono: no proponerlos.
 
 Comedia de barrio con elenco fijo: todo tipo de electrodomésticos, celulares y objetos de la casa que viven dramas de personas. Los mismos personajes vuelven y se cruzan en cada capítulo (la tienda, la calle, la casa), pero cada capítulo se entiende solo: sin "parte 2" ni finales que dependan de otro. Reutilizar primero el elenco y sus voces; sumar un personaje nuevo solo si la historia lo pide. Cada personaje tiene una cara pública y una verdadera personalidad que se le sale; ir completando estas fichas con lo que el usuario defina. Nombre propuesto, sin aprobar: "Barrio Enchufe".
 - **Don Teclas:** celular de teclas de 2004. Orgulloso, irrompible, nunca se descarga, a todos les dice "mijo". (Por dibujar.)
 - **Celular:** galán, presumido, siempre en 1 %. **Cargador:** drama de telenovela, celos. **Tablet:** elegante, el otro. **Batería Portátil:** la tentación.
-- **Doña Olla:** dueña de la tienda, chismosa, no fía. **Microondas:** esposo de la Lavadora, nervioso, pita cuando miente.
+- **Doña Olla:** dueña de la tienda, chismosa, no fía. **Microondas:** nervioso, pita cuando miente.
 - **Bombillo:** tiene ideas brillantes y se le olvidan. **Fósforo:** el juez del barrio. Serio, con toga y peluca, dice que es muy tranquilo; con unos tragos sale su verdadera personalidad: un borracho grosero que insulta a todos y se prende. Insultos chistosos de barrio ("cabezón"), sin vulgaridades que limiten el video.
-- **Lavadora:** esposa del Microondas. Celosa, con rulos; centrifuga cuando se enoja.
+- **Lavadora:** celosa, con rulos; centrifuga cuando se enoja.
 - **Enchufes:** vecinos chismosos. **Pelusa y Toby:** cameos.
 
 ## Lo orgánico primero (regla del usuario)

@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:LF;src:url(node_modules/@fontsource/libre-franklin/files/libre-franklin-latin-900-normal.woff2)} body{margin:0}</style><canvas id=o width=1800 height=1160></canvas><script type="module">
+import {llave,cerradura} from './barrio.js';
+const PI=Math.PI,X=o.getContext('2d'),C=document.createElement('canvas');C.width=1200;C.height=1600;const g=C.getContext('2d');
+const pared=(x,a,b,p)=>{const q=X.createLinearGradient(x,0,x+600,900);q.addColorStop(0,a);q.addColorStop(1,b);X.fillStyle=q;X.fillRect(x,0,600,1160);X.fillStyle=p;X.fillRect(x,930,600,230)};
+const pon=(f,p,x,y,s)=>{f(g,p);X.fillStyle='rgba(8,4,20,.4)';X.beginPath();X.ellipse(x,y+4,150,24,0,0,7);X.fill();X.drawImage(C,x-600*s,y-1540*s,1200*s,1600*s)};
+const t=(s,x,y,z,c='#fff')=>{X.font=`900 ${z}px LF,"DejaVu Sans"`;X.textAlign='center';X.lineJoin='round';X.lineWidth=z*.24;X.strokeStyle='#000';X.strokeText(s,x,y);X.fillStyle=c;X.fillText(s,x,y)};
+await document.fonts.load('900 50px LF');await document.fonts.ready;
+pared(0,'#1b1a52','#0e0b30','#191442');X.fillStyle='rgba(255,214,130,.16)';X.beginPath();X.moveTo(60,0);X.lineTo(230,0);X.lineTo(560,1160);X.lineTo(80,1160);X.fill();
+pon(llave,{capucha:1,head:.06,rot:.03,walk:.9,dir:1,stride:70,up:50,eye:{x:.6,y:.1},brow:{y:4,a:.1},mouth:{s:-.2,w:.6},arms:{back:{x:-190,y:-330,b:20,ang:PI/2},front:{x:200,y:-330,b:-20,ang:PI/2}}},300,1010,.72);
+pared(600,'#d9805f','#a9523c','#5a2f3a');X.fillStyle='rgba(255,215,130,.34)';X.beginPath();X.moveTo(840,0);X.lineTo(960,0);X.lineTo(1190,1160);X.lineTo(610,1160);X.fill();
+pon(llave,{head:-.05,eye:{x:-.2,y:.1,o:.8},brow:{a:-.55,y:2},mouth:{s:-.7,w:.6},arms:{back:{x:-235,y:-300,b:30,ang:PI/2},front:{x:240,y:-520,b:-110,ang:-.2}}},900,1010,.72);
+pared(1200,'#2f7484','#1b4657','#3c2748');
+pon(cerradura,{eye:{x:-.7,o:.75},brow:{a:.5,y:-8},mouth:{o:.5},arms:{back:{x:-300,y:-330,b:-60,ang:0},front:{x:300,y:-640,b:-70,ang:-PI/2,chancla:1,r:.25}}},1500,1010,.72);
+t('LLEGA A OSCURAS',300,90,50,'#ffd23c');t('SE PRENDE LA LUZ',900,90,50,'#ffd23c');t('LA MAMÁ',1500,90,50,'#ffd23c');t('parece un muchacho',300,1110,40);t('38 años',900,1110,40);t('no se duerme hasta que llega',1500,1110,34);
+window.ready=1</script>
