@@ -11,6 +11,12 @@ Comedia de barrio con elenco fijo: todo tipo de electrodomésticos, celulares y 
 - **Lavadora:** esposa del Microondas. Celosa, con rulos; centrifuga cuando se enoja.
 - **Enchufes:** vecinos chismosos. **Pelusa y Toby:** cameos.
 
+## Lo orgánico primero (regla del usuario)
+Funciona lo que parece una escena real de casa: una discusión de pareja, la vecina que no se pierde el chisme. Los aparatos solo le ponen cara a una pelea que la gente ya ha tenido.
+- Prueba: cambiar los aparatos por personas. Si la escena deja de tener sentido, la idea se bota.
+- Empezar con la discusión ya prendida y con frases que se dicen de verdad ("No me pasa nada"). Nada de tramas armadas (juicios, pruebas, castigos).
+- Rechazados por esto: "Fósforo se tomó unos tragos" y "El juez no se acuerda". No proponer publicarlos.
+
 ## Filtro para escoger ideas
 Proponer varias ideas en una tabla, con puntaje de 1 a 5 en cada criterio (máximo 25), y recomendar una. Se trabaja la que tenga 22 o más. Aclarar que el puntaje es criterio propio, no datos.
 - **Gancho:** se entiende y atrapa en una frase.
@@ -29,7 +35,7 @@ Todo en verde: 10 de 10. Si falla uno, reescribirlo o botarlo antes de mostrarlo
 3. Hay algo que perder (la pareja, el orgullo, el puesto) y la tensión sube en cada escena.
 4. Cada escena causa la siguiente ("por eso", "pero"), nunca "y luego".
 5. Si se quita una frase y todo se entiende igual, esa frase sobra.
-6. Hay una situación que la gente ha vivido esta semana, no solo un chiste de aparatos.
+6. Hay una situación que la gente ha vivido esta semana, no solo un chiste de aparatos, y pasa la prueba de "Lo orgánico primero".
 7. El giro sorprende, pero la pista estaba desde el comienzo.
 8. Tiene una frase que la gente repetiría o mandaría a alguien.
 9. Se entiende sin sonido. Máximo 3 personajes que hablan, más el narrador.
