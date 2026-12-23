@@ -43,5 +43,6 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/casting-voces.mp4` | Uso interno: casting de voces de la serie (no publicar) |
 | `videos/muestras-musica.mp4` | Tres muestras de música y una mezcla con narrador (uso interno, no publicar) |
 | `videos/prueba-modo-avion-3d.mp4` | Prueba de estilo, sin voces: el poder "Modo avión", con el viaje en 3D (12,6 s). No es para publicar |
+| `videos/prueba-poderes-del-barrio.mp4` | Prueba de estilo, sin voces: los poderes de los otros seis personajes, cada uno con su dimensión en 3D (42 s). No es para publicar |
 
 El formato de las series nuevas (escenarios 3D, personajes dibujados, narrador) está en `animacion/`. Para rehacer un video con ropa: `animacion/hacer.sh bombillo`.

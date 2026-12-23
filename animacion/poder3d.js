@@ -4,24 +4,24 @@ import {T,S,R,cam,X,W,H,PI,cv,hsh,look,text,hemi,sun,pt,tono} from './motor.js';
 import {lerp,cl,ease,spring} from './chars.js';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 export const O=200; // la dimensión vive lejos del barrio
-const D=new T.Group();D.position.set(O,0,0);D.visible=false;S.add(D);
-const phy=(c,o={})=>new T.MeshPhysicalMaterial({color:c,roughness:.28,metalness:.1,clearcoat:.7,clearcoatRoughness:.15,envMapIntensity:1.5,...o});
-const neo=(c,k=2)=>new T.MeshStandardMaterial({color:'#000',emissive:c,emissiveIntensity:k});
-const M=(g,m,x=0,y=0,z=0,p=D,r)=>{const k=new T.Mesh(g,m);k.position.set(x,y,z);if(r)k.rotation.set(...r);p.add(k);return k};
-const ext=(f,d,b=.012,seg=4)=>{const s=new T.Shape();f(s);const g=new T.ExtrudeGeometry(s,{depth:d,bevelEnabled:true,bevelSize:b,bevelThickness:b,bevelSegments:seg,curveSegments:18});g.translate(0,0,-d/2);return g};
-const tubo=(pts,r,n=24)=>new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p))),n,r,14);
+export const D=new T.Group();D.position.set(O,0,0);D.visible=false;S.add(D);
+export const phy=(c,o={})=>new T.MeshPhysicalMaterial({color:c,roughness:.28,metalness:.1,clearcoat:.7,clearcoatRoughness:.15,envMapIntensity:1.5,...o});
+export const neo=(c,k=2)=>new T.MeshStandardMaterial({color:'#000',emissive:c,emissiveIntensity:k});
+export const M=(g,m,x=0,y=0,z=0,p=D,r)=>{const k=new T.Mesh(g,m);k.position.set(x,y,z);if(r)k.rotation.set(...r);p.add(k);return k};
+export const ext=(f,d,b=.012,seg=4)=>{const s=new T.Shape();f(s);const g=new T.ExtrudeGeometry(s,{depth:d,bevelEnabled:true,bevelSize:b,bevelThickness:b,bevelSegments:seg,curveSegments:18});g.translate(0,0,-d/2);return g};
+export const tubo=(pts,r,n=24)=>new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p))),n,r,14);
 // ---------- túnel
-const tm=new T.ShaderMaterial({side:T.BackSide,fog:false,toneMapped:false,uniforms:{t:{value:0},mal:{value:0},v:{value:0}},vertexShader:'varying vec3 p;varying float d;void main(){p=position;vec4 q=modelViewMatrix*vec4(position,1.);d=-q.z;gl_Position=projectionMatrix*q;}',
- fragmentShader:`varying vec3 p;varying float d;uniform float t,mal,v;
+const tm=new T.ShaderMaterial({side:T.BackSide,fog:false,toneMapped:false,uniforms:{ca:{value:new T.Color()},cb:{value:new T.Color()},cc:{value:new T.Color()},cf:{value:new T.Color()},tem:{value:0},t:{value:0},mal:{value:0},v:{value:0}},vertexShader:'varying vec3 p;varying float d;void main(){p=position;vec4 q=modelViewMatrix*vec4(position,1.);d=-q.z;gl_Position=projectionMatrix*q;}',
+ fragmentShader:`varying vec3 p;varying float d;uniform float t,mal,v,tem;uniform vec3 ca,cb,cc,cf;
  float h(vec2 q){return fract(sin(dot(q,vec2(127.1,311.7)))*43758.5);}
  float n(vec2 q){vec2 i=floor(q),f=fract(q);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
  float fb(vec2 q){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*n(q);q=q*2.03+7.1;a*=.5;}return s;}
  void main(){float a=atan(p.y,p.x),z=p.z+v;vec2 c=vec2(cos(a+z*.09),sin(a+z*.09))*2.2;float w=fb(c+vec2(z*.16,-z*.11)+fb(c*1.4+t*.3)*1.6);
  vec3 A=mix(vec3(.05,.02,.20),vec3(.16,.0,.03),mal),B=mix(vec3(.42,.08,.85),vec3(.85,.08,.10),mal),C=mix(vec3(.05,.75,1.),vec3(1.,.45,.08),mal);
- vec3 k=mix(A,B,smoothstep(.25,.7,w));k+=C*pow(smoothstep(.45,.85,w),2.)*1.1;
+ A=mix(A,ca,tem);B=mix(B,cb,tem);C=mix(C,cc,tem);vec3 k=mix(A,B,smoothstep(.25,.7,w));k+=C*pow(smoothstep(.45,.85,w),2.)*1.1;
  float g=abs(fract((a/6.28318+z*.02)*12.)-.5);k+=C*.5*smoothstep(.03,.0,g)*(.5+.5*sin(z*1.2));
  float s=step(.986,h(floor(vec2(a*34.,z*2.6))));k+=s*vec3(1.);
- float far=smoothstep(8.,42.,d);k=mix(k,mix(vec3(.75,.93,1.),vec3(1.,.55,.35),mal),far*far);gl_FragColor=vec4(k,1.);}`});
+ float far=smoothstep(8.,42.,d);k=mix(k,mix(mix(vec3(.75,.93,1.),vec3(1.,.55,.35),mal),cf,tem),far*far);gl_FragColor=vec4(k,1.);}`});
 const tun=M(new T.CylinderGeometry(6,6,110,72,1,true),tm);tun.geometry.rotateX(PI/2);const fin=[-1,1].map(q=>M(new T.CircleGeometry(6.2,48),new T.MeshBasicMaterial({color:'#dff4ff',toneMapped:false,fog:false,side:T.DoubleSide}),0,0,q*46));
 // ---------- bloques metálicos, aros y rayas de velocidad
 const NB=190,blo=new T.InstancedMesh(new RoundedBoxGeometry(1,1,1,3,.12),phy('#fff',{metalness:.75,roughness:.22}),NB);D.add(blo);blo.frustumCulled=false;for(let i=0;i<NB;i++)blo.setColorAt(i,new T.Color(['#5a2fd0','#2b1f86','#1f8fd6','#c02a9a','#352a70'][i%5]));
@@ -38,7 +38,7 @@ const ico=[];{const K=(p,...r)=>{const g=new T.Group();D.add(g);p(g);ico.push(g)
  K(g=>{for(const q of[.16,.29,.42])M(new T.TorusGeometry(q,.045,12,30,PI/2),phy('#35b8ff'),0,-.2,0,g,[0,0,PI/4]);M(new T.SphereGeometry(.07,18,14),phy('#35b8ff'),0,-.18,0,g)});
  K(g=>{for(const x of[-.16,.18]){M(new T.SphereGeometry(.12,20,16),phy('#ff8a1f'),x,-.24,0,g).scale.set(1.2,.85,.8);M(new T.CylinderGeometry(.028,.028,.55,12),phy('#ff8a1f'),x+.11,.02,0,g)}M(new RoundedBoxGeometry(.4,.11,.07,3,.02),phy('#ff8a1f'),.12,.28,0,g)})}}
 // ---------- Celular en 3D
-const C=new T.Group(),Cu=new T.Group();D.add(C);C.add(Cu);
+export const C=new T.Group();const Cu=new T.Group();D.add(C);C.add(Cu);
 const cue=phy('#23273a',{metalness:.85,roughness:.22,clearcoat:1}),cuero=phy('#7a3b22',{roughness:.42,clearcoat:.45}),cuero2=phy('#4a1f0e',{roughness:.45,clearcoat:.35}),oro=phy('#ffc13a',{metalness:1,roughness:.16}),jean=phy('#2f3f74',{roughness:.8,clearcoat:0}),negro=phy('#17131a',{roughness:.3}),blanco=phy('#fffdf6',{roughness:.18}),pelo=phy('#2c1810',{roughness:.36,clearcoat:.6}),rojo=phy('#e8382f');
 M(new RoundedBoxGeometry(.72,1.22,.2,8,.095),cue,0,0,0,Cu);
 const sc=document.createElement('canvas');sc.width=512;sc.height=940;const sg=sc.getContext('2d'),sT=new T.CanvasTexture(sc);sT.colorSpace=T.SRGBColorSpace;sT.anisotropy=8;let sk='';
@@ -85,15 +85,18 @@ const texs=new Map();export function hoja(cn,k,o={}){HO.visible=!!cn;if(!cn)retu
 // ---------- escenario en movimiento: v = metros recorridos
 const mx=new T.Matrix4(),qx=new T.Quaternion(),ex=new T.Euler(),mod=(a,n)=>((a%n)+n)%n;
 const luz=[['#ff3fb4',3,1.5,2.5],['#2fd6ff',-3,.5,1.5]].map(([k,x,y,z])=>{const l=new T.PointLight(k,0,14,1.2);l.position.set(O+x,y,z);S.add(l);return l});
-export function tunel(t,v,mal=0){D.visible=true;tm.uniforms.t.value=t;tm.uniforms.v.value=v;tm.uniforms.mal.value=mal;fin.forEach(m=>m.material.color.set(mal>.5?'#ffd9a0':'#dff4ff'));
+// tema de otro personaje: {a,b,c,f: colores del túnel (0-1), aro:[3], niebla, luz1, luz2, geo, mat, cols, ico}
+let TE=null,geo0=blo.geometry,mat0=blo.material;const col0=['#5a2fd0','#2b1f86','#1f8fd6','#c02a9a','#352a70'];
+const ponTema=q=>{if(TE===q)return;(TE?.ico||[]).forEach(g=>g.visible=false);TE=q;ico.forEach(g=>g.visible=!q);(q?.ico||[]).forEach(g=>g.visible=true);const U=tm.uniforms;U.tem.value=q?1:0;if(q){U.ca.value.setRGB(...q.a);U.cb.value.setRGB(...q.b);U.cc.value.setRGB(...q.c);U.cf.value.setRGB(...q.f)}blo.geometry=q?.geo||geo0;blo.material=q?.mat||mat0;const c=q?.cols||col0;for(let i=0;i<NB;i++)blo.setColorAt(i,new T.Color(c[i%c.length]));blo.instanceColor.needsUpdate=true};
+export function tunel(t,v,mal=0,tema=null){D.visible=true;ponTema(tema);tm.uniforms.t.value=t;tm.uniforms.v.value=v;tm.uniforms.mal.value=mal;fin.forEach(m=>m.material.color.set(TE?TE.niebla:mal>.5?'#ffd9a0':'#dff4ff'));
  for(let i=0;i<NB;i++){const a=hsh(i)*2*PI+.05*t,r=4.3+1.3*hsh(i+9),z=mod(hsh(i+3)*70-v,70)-35,s=.35+1.0*hsh(i+5);ex.set(0,0,a);qx.setFromEuler(ex);mx.compose(new T.Vector3(Math.cos(a)*r,Math.sin(a)*r,z),qx,new T.Vector3(s*(.8+.5*Math.sin(t*4+i)),s,s*(1+1.5*hsh(i+6))));blo.setMatrixAt(i,mx)}blo.instanceMatrix.needsUpdate=true;
  for(let i=0;i<NS;i++){const a=hsh(i+50)*2*PI,r=1.3+2.6*hsh(i+59),z=mod(hsh(i+53)*60-v*1.7,60)-30;qx.identity();mx.compose(new T.Vector3(Math.cos(a)*r,Math.sin(a)*r,z),qx,new T.Vector3(1,1,.6+2.2*hsh(i+55)));ray.setMatrixAt(i,mx)}ray.instanceMatrix.needsUpdate=true;
- aros.forEach((m,i)=>{m.position.z=mod(i*10-v,70)-35;m.rotation.z=t*2;m.material.emissive.set(mal>.5?['#ff2a2a','#ff8a1f'][i%2]:['#ff3fb4','#2fd6ff','#8a5aff'][i%3])});
- ico.forEach((g,i)=>{const a=i*2.4+t*.35,r=2.0+.75*hsh(i+20);g.position.set(Math.cos(a)*r,Math.sin(a)*r*1.15,mod(i*3.7-v*.55,34)-17);g.rotation.set(.5*Math.sin(t*2+i),t*1.6+i,.3*Math.sin(t*1.7+i));g.scale.setScalar(1.25)})}
+ aros.forEach((m,i)=>{m.position.z=mod(i*10-v,70)-35;m.rotation.z=t*2;m.material.emissive.set(TE?TE.aro[i%3]:mal>.5?['#ff2a2a','#ff8a1f'][i%2]:['#ff3fb4','#2fd6ff','#8a5aff'][i%3])});
+ (TE?.ico||ico).forEach((g,i)=>{const a=i*2.4+t*.35,r=2.0+.75*hsh(i+20);g.position.set(Math.cos(a)*r,Math.sin(a)*r*1.15,mod(i*3.7-v*.55,34)-17);g.rotation.set(.5*Math.sin(t*2+i),t*1.6+i,.3*Math.sin(t*1.7+i));g.scale.setScalar(1.25)})}
 export const fuera=()=>{D.visible=false;luz.forEach(l=>l.intensity=0);S.fog=null};
 // ---------- imagen final de la dimensión. e = 0 junto a la costura con el dibujo, 1 = efectos plenos
 const b1=document.createElement('canvas');b1.width=W/4;b1.height=H/4;const B1=b1.getContext('2d'),b2=document.createElement('canvas');b2.width=W;b2.height=H;const B2=b2.getContext('2d');const niebla=new T.Fog('#8fd4ff',10,40);
-export function pinta(e,vel,over,mal=0){const ei=S.environmentIntensity;S.environmentIntensity=.75;niebla.color.set(mal>.5?'#ff9a6a':'#9fdcff');S.fog=niebla;hemi.color.set('#b8c8ff');hemi.groundColor.set(mal>.5?'#ff3a2a':'#c02ab0');hemi.intensity=1.0;sun.color.set('#fff4e0');sun.intensity=2.6;sun.position.set(O+2.5,4,6);sun.target.position.set(O,0,0);sun.target.updateMatrixWorld();pt.intensity=0;luz[0].color.set(mal>.5?'#ff3a1f':'#ff3fb4');luz.forEach(l=>l.intensity=26);
+export function pinta(e,vel,over,mal=0){const ei=S.environmentIntensity;S.environmentIntensity=.75;niebla.color.set(mal>.5?'#ff9a6a':'#9fdcff');S.fog=niebla;hemi.color.set('#b8c8ff');hemi.groundColor.set(mal>.5?'#ff3a2a':'#c02ab0');hemi.intensity=1.0;sun.color.set('#fff4e0');sun.intensity=2.6;sun.position.set(O+2.5,4,6);sun.target.position.set(O,0,0);sun.target.updateMatrixWorld();pt.intensity=0;luz[0].color.set(mal>.5?'#ff3a1f':'#ff3fb4');luz.forEach(l=>l.intensity=26);if(TE){niebla.color.set(TE.niebla);hemi.groundColor.set(TE.luz1);luz[0].color.set(TE.luz1);luz[1].color.set(TE.luz2)}else luz[1].color.set('#2fd6ff');
  R.setRenderTarget(null);R.setClearColor(0,1);R.setClearAlpha(1);R.shadowMap.autoUpdate=false;R.render(S,cam);R.shadowMap.autoUpdate=true;S.environmentIntensity=ei;
  X.globalCompositeOperation='source-over';X.globalAlpha=1;X.filter='none';X.drawImage(R.domElement,0,0);
  if(e>0&&vel>0){B2.globalCompositeOperation='source-over';B2.clearRect(0,0,W,H);B2.drawImage(X.canvas,0,0);const q=B2.createRadialGradient(W/2,H/2,H*.17,W/2,H/2,H*.5);q.addColorStop(0,'rgba(0,0,0,0)');q.addColorStop(1,'rgba(0,0,0,1)');B2.globalCompositeOperation='destination-in';B2.fillStyle=q;B2.fillRect(0,0,W,H);for(let i=1;i<=14;i++){const s=1+i*.011*vel;X.globalAlpha=e*.42/(i*.35+1);X.drawImage(b2,W/2-W/2*s,H/2-H/2*s,W*s,H*s)}X.globalAlpha=1}

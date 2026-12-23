@@ -5,6 +5,9 @@ Responder en español, corto y claro. Referencia de calidad: `videos/el-cargador
 ## Serie y personajes
 **Protagonista de la serie (regla del usuario, 23 dic 2026): el Celular, un hombre fiestero.** Los capítulos giran alrededor de él; los demás del elenco reaccionan a sus embarradas. Su ficha detallada está propuesta, sin aprobar. Esta regla manda sobre el tema de abajo cuando se contradigan.
 
+**Poderes (estilo aprobado por el usuario, 23 dic 2026: "Excelente"):** el barrio se dibuja en 2D y, cuando alguien usa su poder, el dibujo se rompe y todo pasa a una dimensión en 3D (3 o 4 segundos cada vez). El poder sale de lo que el objeto hace en la vida real, se usa para bobadas y siempre sale mal. Motor: `animacion/poder3d.js` (túnel, dibujo que se rompe, Celular) y `animacion/poderes3d.js` (los otros seis, cada uno con su dimensión). Ejemplos: `epavion.js` y `epoderes.js`.
+- **Celular:** modo avión, desaparece y se teletransporta; en 1 % reaparece donde esté. **Cargador:** revive con un toque; brava, da corrientazos. **Bombillo:** ve el futuro y se le olvida. **Fósforo:** superfuerza de fuego; queda chiquito. **Doña Olla:** superoído; no se puede callar. **Llave:** abre cualquier puerta, menos la de la mamá. **Cerradura:** nadie pasa, pero al hijo siempre le abre.
+
 **Tema del canal (aprobado por el usuario, 23 dic 2026): "Lo que tus cosas saben de ti".** Los objetos ven todo lo que hace el dueño de la casa y lo comentan cuando él no los oye. El dueño casi no sale: solo mano, pies o voz, para que cualquiera se sienta aludido. Mismo elenco y capítulos independientes. Se prueba con tres capítulos y se compara cuánta gente se queda, comparte y sigue.
 
 **Como en Los Simpson (regla del usuario):** elenco fijo y capítulos independientes. Cada capítulo cambia de historia, de lugar y de protagonista, y al empezar el siguiente todo volvió a la normalidad. Sin fórmula repetida. Lo que no cambia es la personalidad de cada uno.
