@@ -2,8 +2,13 @@
 
 Responder en español, corto y claro. Referencia de calidad: `videos/el-cargador-v3.mp4` (código: `animacion/epcargador3.js`). Todo video nuevo debe igualarlo o superarlo.
 
-## Nicho
-Celulares, aparatos y objetos de la casa que viven dramas de personas (pareja, celos, familia, trabajo), como El Cargador. Cada video es una historia distinta y completa: nada de "parte 2" ni capítulos que dependan de otro. Los personajes pueden reaparecer como cameo.
+## Serie y personajes
+Comedia de barrio con elenco fijo: aparatos y objetos que viven dramas de personas. Los mismos personajes vuelven y se cruzan en cada capítulo (la tienda, la calle, la casa), pero cada capítulo se entiende solo: sin "parte 2" ni finales que dependan de otro. Reutilizar primero el elenco y sus voces; sumar un personaje nuevo solo si la historia lo pide. Nombre propuesto, sin aprobar: "Barrio Enchufe".
+- **Don Teclas:** celular de teclas de 2004. Orgulloso, irrompible, nunca se descarga, a todos les dice "mijo". (Por dibujar.)
+- **Celular:** galán, presumido, siempre en 1 %. **Cargador:** drama de telenovela, celos. **Tablet:** elegante, el otro. **Batería Portátil:** la tentación.
+- **Doña Olla:** dueña de la tienda, chismosa, no fía. **Microondas:** nervioso, pita cuando no debe.
+- **Bombillo:** tiene ideas brillantes y se le olvidan. **Fósforo:** dice que es muy tranquilo y se prende.
+- **Enchufes:** vecinos chismosos. **Pelusa y Toby:** cameos.
 
 ## Filtro para escoger ideas
 Proponer varias ideas en una tabla, con puntaje de 1 a 5 en cada criterio (máximo 25), y recomendar una. Se trabaja la que tenga 22 o más. Aclarar que el puntaje es criterio propio, no datos.
@@ -13,7 +18,7 @@ Proponer varias ideas en una tabla, con puntaje de 1 a 5 en cada criterio (máxi
 - **Comentarios:** la gente toma partido o etiqueta a alguien.
 - **Fácil de hacer:** aprovecha personajes y lugares que ya existen.
 
-Ideas ya evaluadas y pendientes: El celular viejo (25), El Wifi se fue (23), La Alarma (23), El Control del sofá (22), La lechuga (23), La novena (22, solo en diciembre), La media perdida (20), Viuda del GTA 6 (19).
+Ideas ya evaluadas y pendientes: El reemplazo del celular (25), El Wifi se fue (23), La Alarma (23), El Control del sofá (22), La lechuga (23), La novena (22, solo en diciembre), La media perdida (20), Viuda del GTA 6 (19).
 En parodias de tendencias se imita la situación, nunca el video, el audio ni a la persona.
 
 ## Filtro del guion (antes de grabar voces)
