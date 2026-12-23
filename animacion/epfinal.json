@@ -1,0 +1,78 @@
+{
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "T": "CPv3Zr3CQCqE4ZzuCgBP",
+  "C": "NGuczaxV7CJACyG07XxA",
+  "X": "k8cFOyAg7B9qwBlDDNTC"
+ },
+ "tempo": {
+  "N": 1.0,
+  "T": 1.0,
+  "C": 1.0,
+  "X": 1.0
+ },
+ "pausas": {
+  "a": 0.12,
+  "b": 0.5,
+  "c": 0.55,
+  "d": 0.3,
+  "e": 0.15,
+  "f": 0.9,
+  "g": 0.2,
+  "h": 0.6,
+  "i": 0.25,
+  "j": 0.75
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "N",
+   "texto": "[epic sports announcer, excited] Gran final. Nueve mil a nueve mil. ¡Y falta un perro!"
+  },
+  {
+   "k": "b",
+   "quien": "T",
+   "texto": "[shouting, thrilled] ¡Que pase… Leo!"
+  },
+  {
+   "k": "c",
+   "quien": "N",
+   "texto": "[amazed storyteller] Entró con tanta aura… que se fue la luz."
+  },
+  {
+   "k": "d",
+   "quien": "T",
+   "texto": "[screaming with joy] ¡Diez mil! ¡Ganamos!"
+  },
+  {
+   "k": "e",
+   "quien": "C",
+   "texto": "[fake, flattering, begging] Jefe… siempre creímos en usted."
+  },
+  {
+   "k": "f",
+   "quien": "N",
+   "texto": "[storyteller, low, suspenseful, clear diction] Pelusa… ¡abrió un ojo!"
+  },
+  {
+   "k": "g",
+   "quien": "T",
+   "texto": "[whispering, terrified and moved] Nadie respire. Me escogió."
+  },
+  {
+   "k": "h",
+   "quien": "N",
+   "texto": "[deadpan] Toby no se movió… en tres días."
+  },
+  {
+   "k": "i",
+   "quien": "X",
+   "texto": "[dark, menacing, slow] Faltaba yo."
+  },
+  {
+   "k": "j",
+   "quien": "N",
+   "texto": "[urgent, dramatic] ¡El nahual llegó! Comenta tu mascota: ¡hay que defender la casa!"
+  }
+ ]
+}
