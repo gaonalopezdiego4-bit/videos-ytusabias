@@ -3,6 +3,8 @@
 Responder en español, corto y claro. Referencia de calidad: `videos/el-cargador-v3.mp4` (código: `animacion/epcargador3.js`). Todo video nuevo debe igualarlo o superarlo.
 
 ## Serie y personajes
+**Tema del canal (aprobado por el usuario, 23 dic 2026): "Lo que tus cosas saben de ti".** Los objetos ven todo lo que hace el dueño de la casa y lo comentan cuando él no los oye. El dueño casi no sale: solo mano, pies o voz, para que cualquiera se sienta aludido. Mismo elenco y capítulos independientes. Se prueba con tres capítulos y se compara cuánta gente se queda, comparte y sigue.
+
 **Como en Los Simpson (regla del usuario):** elenco fijo y capítulos independientes. Cada capítulo cambia de historia, de lugar y de protagonista, y al empezar el siguiente todo volvió a la normalidad. Sin fórmula repetida. Lo que no cambia es la personalidad de cada uno.
 
 **Elenco aprobado (siete, con una sola pareja; no llenar el barrio de parejas):**
