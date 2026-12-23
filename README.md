@@ -31,6 +31,7 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/fosforo-se-tomo-unos-tragos.mp4` | Fósforo se tomó unos tragos: el juez confiesa delante de todos (35 s) |
 | `videos/el-juez-no-se-acuerda.mp4` | El juez no se acuerda: Fósforo juzga un caso que conoce demasiado bien (35 s) |
 | `videos/lo-que-habia-en-la-nevera.mp4` | ¿Te comiste lo que había en la nevera? El Microondas y la Lavadora pelean por una torta (33 s) |
+| `videos/que-te-acabo-de-decir.mp4` | "¿Qué te acabo de decir?" (Celular y Cargador, 34,6 s): él dijo que sí sin oír. Movimiento 12,7. Sin publicar. |
 | `videos/el-cargador-v2.mp4` | El Cargador, versión 2: cuatro lugares, la Tablet y doble giro (32 s) |
 | `videos/el-cargador.mp4` | El Cargador: telenovela del Celular y el Cargador (31 s) |
 | `videos/culpable-o-inocente-1-microondas-v3.mp4` | Episodio 1, tercera versión, más explicativa (reemplazada por la v4) |
