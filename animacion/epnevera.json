@@ -1,0 +1,116 @@
+{
+ "voces": {
+  "L": "4XEbsjgNfNYAZsjyF0EG",
+  "M": "NGuczaxV7CJACyG07XxA"
+ },
+ "tempo": {
+  "L": 1.0,
+  "M": 1.0
+ },
+ "pausas": {
+  "a": 0.12,
+  "b": 0.12,
+  "c": 0.1,
+  "d": 0.1,
+  "e": 0.7,
+  "f": 0.08,
+  "g": 0.08,
+  "h": 0.06,
+  "i": 0.4,
+  "j": 0.08,
+  "k": 0.05,
+  "l": 0.12,
+  "m": 0.12,
+  "n": 0.35,
+  "o": 0.12,
+  "p": 0.45,
+  "q": 1.35
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "L",
+   "texto": "[calm but cold, suspicious] ¿Te comiste lo que había en la nevera?"
+  },
+  {
+   "k": "b",
+   "quien": "M",
+   "texto": "[distracted, casual] ¿Qué cosa?"
+  },
+  {
+   "k": "c",
+   "quien": "L",
+   "texto": "[cold, slow, holding back anger] Lo que había en la nevera."
+  },
+  {
+   "k": "d",
+   "quien": "M",
+   "texto": "[nervous, making excuses] Es que no decía que era tuyo."
+  },
+  {
+   "k": "e",
+   "quien": "L",
+   "texto": "[offended, dry] ¿Y tenía que decir?"
+  },
+  {
+   "k": "f",
+   "quien": "M",
+   "texto": "[apologetic] Pues… te compro otro."
+  },
+  {
+   "k": "g",
+   "quien": "L",
+   "texto": "[hurt, dry, quiet] No, ya no quiero."
+  },
+  {
+   "k": "h",
+   "quien": "M",
+   "texto": "[tired, decided] Voy y te lo compro."
+  },
+  {
+   "k": "i",
+   "quien": "L",
+   "texto": "[annoyed, dry] Que no."
+  },
+  {
+   "k": "j",
+   "quien": "L",
+   "texto": "[shouting from a balcony, angry] ¿Te vas a ir así?"
+  },
+  {
+   "k": "k",
+   "quien": "M",
+   "texto": "[shouting from the street, exasperated] ¡A comprarte otro!"
+  },
+  {
+   "k": "l",
+   "quien": "L",
+   "texto": "[shouting, furious] ¡Que no quiero otro!"
+  },
+  {
+   "k": "m",
+   "quien": "M",
+   "texto": "[sighs, giving up] Bueno, perdón. Era tuyo."
+  },
+  {
+   "k": "n",
+   "quien": "L",
+   "texto": "[voice breaking, hurt] No era mío. Era tuyo. Te lo guardé de tu cumpleaños."
+  },
+  {
+   "k": "o",
+   "quien": "M",
+   "texto": "[confused, soft] ¿Y entonces por qué estamos peleando?"
+  },
+  {
+   "k": "p",
+   "quien": "L",
+   "texto": "[sulky, about to cry] Porque no me dejaste ni un poquito."
+  },
+  {
+   "k": "q",
+   "quien": "M",
+   "texto": "[sniffing, puzzled] ¿No huele a quemado?"
+  }
+ ]
+}
