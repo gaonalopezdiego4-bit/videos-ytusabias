@@ -40,17 +40,22 @@ Ideas ya evaluadas y pendientes: El reemplazo del celular (25), El Wifi se fue (
 En parodias de tendencias se imita la situación, nunca el video, el audio ni a la persona.
 
 ## Filtro del guion (antes de grabar voces)
-Todo en verde: 10 de 10. Si falla uno, reescribirlo o botarlo antes de mostrarlo. Mostrar el resultado junto al guion y aclarar que es criterio propio.
-1. La primera frase abre una pregunta que solo se responde al final. Nada de presentar personajes.
-2. Se cuenta en una línea: alguien quiere algo, pero algo se lo impide.
-3. Hay algo que perder (la pareja, el orgullo, el puesto) y la tensión sube en cada escena.
-4. Cada escena causa la siguiente ("por eso", "pero"), nunca "y luego".
-5. Si se quita una frase y todo se entiende igual, esa frase sobra.
-6. Hay una situación que la gente ha vivido esta semana, no solo un chiste de aparatos, y pasa la prueba de "Lo orgánico primero".
-7. El giro sorprende, pero la pista estaba desde el comienzo.
-8. Tiene una frase que la gente repetiría o mandaría a alguien.
-9. Se entiende sin sonido. Máximo 3 personajes que hablan, más el narrador.
-10. El final divide opiniones con una pregunta que se contesta en una palabra.
+Tres pasos en orden; si falla uno, no se sigue. Mostrar el resultado junto al guion, diciendo qué es medida y qué es opinión. No mostrar como listo un guion que no haya pasado los tres. El voto final es del usuario: si algo no le convence, anotar aquí por qué.
+
+**Paso 1. Eliminatorias (una falla y se bota):**
+1. Con personas en vez de objetos, la escena funciona igual.
+2. El lazo entre los personajes existe en la vida real de los objetos.
+3. Empieza con la discusión prendida y una frase que la gente dice de verdad.
+4. Se cuenta en una línea: alguien quiere algo y algo se lo impide. Cada escena causa la siguiente.
+5. No repite el tipo de pelea ni el final de los últimos tres capítulos.
+
+**Paso 2. Medidas (`python3 animacion/medir_guion.py guion.txt`):** 65 a 90 palabras; primera frase de máximo 8 (12 si es narrador); promedio de máximo 6 por frase y solo una de más de 10; máximo 3 personajes que hablan; mínimo 3 lugares. Rangos sacados de los guiones que gustaron (El Cargador v3: 68 palabras y 5,2 por frase; la nevera: 86 y 5,1); son pocos, ajustarlos con los datos de lo publicado.
+
+**Paso 3. Lectores a ciegas:** tres modelos distintos leen solo el guion, sin puntajes ni explicación, frase por frase.
+1. Mínimo 2 de 3 llegan al final sin querer deslizar; si se van, se arregla la frase donde se fueron.
+2. Máximo 1 de 3 adivina el final antes de leerlo.
+3. No todos escogen el mismo bando en la pregunta final.
+4. Mínimo 2 de 3 citan una frase que le mandarían a alguien.
 
 ## Filtro antes de entregar
 Todo en verde: 10 de 10. Si falla uno, corregir y volver a medir antes de entregar; nunca justificar un rojo ni inflar una medida. Si algo no se puede lograr, decirlo con la cifra real.
