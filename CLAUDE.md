@@ -3,10 +3,10 @@
 Responder en español, corto y claro. Referencia de calidad: `videos/el-cargador-v3.mp4` (código: `animacion/epcargador3.js`). Todo video nuevo debe igualarlo o superarlo.
 
 ## Serie y personajes
-Comedia de barrio con elenco fijo: aparatos y objetos que viven dramas de personas. Los mismos personajes vuelven y se cruzan en cada capítulo (la tienda, la calle, la casa), pero cada capítulo se entiende solo: sin "parte 2" ni finales que dependan de otro. Reutilizar primero el elenco y sus voces; sumar un personaje nuevo solo si la historia lo pide. Nombre propuesto, sin aprobar: "Barrio Enchufe".
+Comedia de barrio con elenco fijo: todo tipo de electrodomésticos, celulares y objetos de la casa que viven dramas de personas. Los mismos personajes vuelven y se cruzan en cada capítulo (la tienda, la calle, la casa), pero cada capítulo se entiende solo: sin "parte 2" ni finales que dependan de otro. Reutilizar primero el elenco y sus voces; sumar un personaje nuevo solo si la historia lo pide. Nombre propuesto, sin aprobar: "Barrio Enchufe".
 - **Don Teclas:** celular de teclas de 2004. Orgulloso, irrompible, nunca se descarga, a todos les dice "mijo". (Por dibujar.)
 - **Celular:** galán, presumido, siempre en 1 %. **Cargador:** drama de telenovela, celos. **Tablet:** elegante, el otro. **Batería Portátil:** la tentación.
-- **Doña Olla:** dueña de la tienda, chismosa, no fía. **Microondas:** nervioso, pita cuando no debe.
+- **Doña Olla:** dueña de la tienda, chismosa, no fía. **Microondas:** nervioso, pita cuando miente.
 - **Bombillo:** tiene ideas brillantes y se le olvidan. **Fósforo:** dice que es muy tranquilo y se prende.
 - **Enchufes:** vecinos chismosos. **Pelusa y Toby:** cameos.
 
@@ -22,7 +22,17 @@ Ideas ya evaluadas y pendientes: El reemplazo del celular (25), El Wifi se fue (
 En parodias de tendencias se imita la situación, nunca el video, el audio ni a la persona.
 
 ## Filtro del guion (antes de grabar voces)
-Pasar el guion por los requisitos 1 a 5 de la lista siguiente y mostrar el resultado junto al guion. Si falla alguno, reescribirlo antes de pedir aprobación. Los requisitos 6 a 10 se miden con el video terminado.
+Muy exigente: mínimo 9 de 10, y el 1, el 2 y el 7 son obligatorios. Si no llega, reescribirlo o botarlo antes de mostrarlo. Mostrar el resultado junto al guion y aclarar que es criterio propio.
+1. La primera frase abre una pregunta que solo se responde al final. Nada de presentar personajes.
+2. Se cuenta en una línea: alguien quiere algo, pero algo se lo impide.
+3. Hay algo que perder (la pareja, el orgullo, el puesto) y la tensión sube en cada escena.
+4. Cada escena causa la siguiente ("por eso", "pero"), nunca "y luego".
+5. Si se quita una frase y todo se entiende igual, esa frase sobra.
+6. Hay una situación que la gente ha vivido esta semana, no solo un chiste de aparatos.
+7. El giro sorprende, pero la pista estaba desde el comienzo.
+8. Tiene una frase que la gente repetiría o mandaría a alguien.
+9. Se entiende sin sonido. Máximo 3 personajes que hablan, más el narrador.
+10. El final divide opiniones con una pregunta que se contesta en una palabra.
 
 ## Filtro antes de entregar
 Se entrega con 8 de 10 como mínimo, mostrando el resultado real, pase o no pase.
