@@ -23,7 +23,7 @@ Ideas ya evaluadas y pendientes: El reemplazo del celular (25), El Wifi se fue (
 En parodias de tendencias se imita la situación, nunca el video, el audio ni a la persona.
 
 ## Filtro del guion (antes de grabar voces)
-Muy exigente: mínimo 9 de 10, y el 1, el 2 y el 7 son obligatorios. Si no llega, reescribirlo o botarlo antes de mostrarlo. Mostrar el resultado junto al guion y aclarar que es criterio propio.
+Todo en verde: 10 de 10. Si falla uno, reescribirlo o botarlo antes de mostrarlo. Mostrar el resultado junto al guion y aclarar que es criterio propio.
 1. La primera frase abre una pregunta que solo se responde al final. Nada de presentar personajes.
 2. Se cuenta en una línea: alguien quiere algo, pero algo se lo impide.
 3. Hay algo que perder (la pareja, el orgullo, el puesto) y la tensión sube en cada escena.
@@ -36,16 +36,16 @@ Muy exigente: mínimo 9 de 10, y el 1, el 2 y el 7 son obligatorios. Si no llega
 10. El final divide opiniones con una pregunta que se contesta en una palabra.
 
 ## Filtro antes de entregar
-Se entrega con 8 de 10 como mínimo, mostrando el resultado real, pase o no pase.
+Todo en verde: 10 de 10. Si falla uno, corregir y volver a medir antes de entregar; nunca justificar un rojo ni inflar una medida. Si algo no se puede lograr, decirlo con la cifra real.
 1. Conflicto claro antes del segundo 3.
 2. Situación que nos pasa a todos (pareja, casa, oficina).
 3. Un chiste o sorpresa cada 5 segundos.
 4. Giro que nadie espera.
 5. Final que invite a comentar o etiquetar.
-6. Máximo 5 segundos sin voz en total.
+6. Máximo 5 segundos sin voz en total. Se resuelve desde el guion: las pausas y los efectos importantes los dice un personaje ("¡Pi!", "No pitó…").
 7. Movimiento de 12 a 15 (`python3 animacion/medir.py videos/x.mp4`).
 8. Un plano nuevo cada 2,5 segundos o menos.
-9. Mínimo 3 lugares distintos.
+9. Mínimo 3 lugares distintos, y ninguno ocupa más de la mitad del video.
 10. Cuerpo entero en casi todos los planos: la cámara cerca no gusta.
 
 ## Guion
