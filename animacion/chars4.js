@@ -1,6 +1,7 @@
 // Personajes de "El Microondas no sabe mentir" (mismo lienzo que chars.js: 1200x1600, pies en 600,1540, 500 px = 1 unidad)
 import {start,finish,limb,hand,sleeve,legs,face,micro,lerp,cl} from './chars.js';
 const K='#17100e',PI=Math.PI;
+const argolla=(c,o)=>{if(!o)return;c.save();c.translate(o.x,o.y);c.rotate((o.ang??PI/2)+PI/2);c.lineCap='round';c.strokeStyle=K;c.lineWidth=21;c.beginPath();c.moveTo(-17,-8);c.lineTo(17,-8);c.stroke();c.strokeStyle='#ffd23c';c.lineWidth=12;c.stroke();c.fillStyle='#d8fbff';c.strokeStyle=K;c.lineWidth=5;c.lineJoin='round';c.beginPath();c.moveTo(-13,-22);c.lineTo(0,-6);c.lineTo(13,-22);c.lineTo(7,-32);c.lineTo(-7,-32);c.closePath();c.fill();c.stroke();c.restore()};
 // camisa blanca con la mancha roja, colgada del cuello
 export function camisa(c,x,y,r,t=0,k=1){c.save();c.translate(x,y);c.rotate(r+.06*Math.sin(t*7));c.scale(k,k);c.lineJoin='round';c.strokeStyle=K;c.lineWidth=14;const w=n=>14*Math.sin(t*9+n);
  c.fillStyle='#fffdf6';for(const s of[-1,1]){c.beginPath();c.moveTo(s*70,-6);c.lineTo(s*196+w(s),118);c.lineTo(s*146+w(s),166);c.lineTo(s*92,96);c.closePath();c.fill();c.stroke()}
@@ -29,9 +30,10 @@ export function lavadora(c,p){start(c,p);const A=p.arms||{},SL='#2fa58f',sp=p.sp
  c.fillStyle=`rgba(240,70,110,${.4+.3*hot})`;for(const s of[-1,1]){c.beginPath();c.ellipse(s*122+f,Y+34,24,15,0,0,7);c.fill()}
  c.strokeStyle='rgba(255,255,255,.75)';c.lineWidth=15;c.lineCap='round';c.beginPath();c.arc(0,Y,158,PI*1.08,PI*1.34);c.stroke();
  for(const s of[-1,1]){c.strokeStyle=K;c.lineWidth=17;c.beginPath();c.arc(s*256,-560,22,0,7);c.stroke();c.strokeStyle='#f2c14e';c.lineWidth=8;c.stroke()}
- c.restore();const h=p.shirt;if(h&&!h.top)camisa(c,h.x,h.y,h.r||0,t,h.k||1);if(A.front&&p.over)arm(A.front,1);if(h&&p.shirtBack)hand(c,A.back.x,A.back.y,A.back);finish(c,p)}
+ c.restore();const h=p.shirt;if(h&&!h.top)camisa(c,h.x,h.y,h.r||0,t,h.k||1);if(A.front&&p.over)arm(A.front,1);argolla(c,A.front);finish(c,p)}
 // Microondas de la serie: sin gorra de preso; con gorro de dormir (p.gorro), cobija (p.cobija) y tenedor (p.fork)
 export function microE(c,p){micro(c,{...p,nocap:1,bowl:null});c.save();c.translate(600+(p.dx||0),1540-(p.dy||0));const q=p.sq||0;c.scale(1+q*.6,1-q);c.rotate(p.rot||0);c.lineJoin=c.lineCap='round';c.strokeStyle=K;const t=p.t||0;
+ if(!p.cobija)argolla(c,p.arms&&p.arms.front);
  if(p.gorro){c.save();c.translate(-30,-618);const s=Math.sin(t*2.2)*16;c.lineWidth=15;c.fillStyle='#4a66c8';c.beginPath();c.moveTo(-170,0);c.bezierCurveTo(-150,-150,40,-190,190,-110);c.quadraticCurveTo(290,-60,300+s,40);c.quadraticCurveTo(230,-30,170,0);c.closePath();c.fill();c.stroke();c.fillStyle='#ffe27a';for(const[x,y]of[[-60,-60],[30,-110],[70,-40],[160,-80]]){c.beginPath();c.arc(x,y,11,0,7);c.fill()}c.fillStyle='#fff';c.beginPath();c.arc(302+s,58,34,0,7);c.fill();c.stroke();c.beginPath();c.roundRect(-186,-20,372,46,22);c.fill();c.stroke();c.restore()}
  if(p.cobija){c.lineWidth=16;c.beginPath();c.moveTo(-330,-262);for(let i=0;i<=8;i++)c.lineTo(-330+i*82,-262+10*Math.sin(i*1.9+t*2));c.lineTo(372,14);c.lineTo(-376,14);c.closePath();c.fillStyle='#d8417a';c.fill();c.save();c.clip();c.fillStyle='#f39ab8';for(let i=0;i<9;i++)c.fillRect(-380+i*92,-300,34,340);c.fillStyle='rgba(255,230,160,.8)';c.fillRect(-400,-168,800,26);c.fillRect(-400,-70,800,26);c.restore();c.stroke()}
  if(p.fork){const{x,y}=p.fork;c.save();c.translate(x,y);c.rotate(p.fork.r||0);c.lineWidth=20;c.beginPath();c.moveTo(0,40);c.lineTo(0,-120);c.stroke();c.strokeStyle='#dfe6f0';c.lineWidth=10;c.stroke();c.strokeStyle=K;c.fillStyle='#f6d27a';c.lineWidth=11;c.beginPath();c.ellipse(0,-140,58,44,0,0,7);c.fill();c.stroke();c.lineWidth=5;for(let i=0;i<4;i++){c.beginPath();c.ellipse(0,-140,50-i*11,34-i*7,.3*i+t*3,0,5);c.stroke()}c.fillStyle='#d91f2a';c.beginPath();c.ellipse(-6,-164,40,20,0,0,7);c.fill();c.restore()}
