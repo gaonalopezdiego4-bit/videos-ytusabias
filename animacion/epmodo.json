@@ -1,0 +1,138 @@
+{
+ "guion": "guiones/modo-avion.txt",
+ "voces": {
+  "L": "NGuczaxV7CJACyG07XxA",
+  "C": "T2hVhY4eduzTokIkSWvV",
+  "O": "4XEbsjgNfNYAZsjyF0EG"
+ },
+ "tempo": {
+  "L": 1.0,
+  "C": 1.0,
+  "O": 1.0
+ },
+ "pausas": {
+  "a": 0.08,
+  "b": 0.05,
+  "c": 0.05,
+  "d": 0.4,
+  "d2": 0.4,
+  "e": 0.08,
+  "f": 0.12,
+  "g": 0.08,
+  "h": 0.12,
+  "h2": 0.3,
+  "i": 0.25,
+  "j": 0.12,
+  "k": 0.9,
+  "l": 0.08,
+  "m": 0.06,
+  "n": 0.5,
+  "o": 0.1,
+  "p": 0.2,
+  "q": 0.12,
+  "r": 0.75
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "C",
+   "texto": "[angry, suspicious] ¿Y esa chaqueta para dormir?"
+  },
+  {
+   "k": "b",
+   "quien": "L",
+   "texto": "[sleepy, fake innocent] Es que tengo frío, mi amor."
+  },
+  {
+   "k": "c",
+   "quien": "C",
+   "texto": "[shouting, furious] ¡Hoy no sales!"
+  },
+  {
+   "k": "d",
+   "quien": "L",
+   "texto": "[whispering, mischievous] Modo avión."
+  },
+  {
+   "k": "d2",
+   "quien": "L",
+   "texto": "[screaming with joy] ¡Yujuuuuu!"
+  },
+  {
+   "k": "e",
+   "quien": "O",
+   "texto": "[gossipy, shouting over party] Vecino, ¿y su mujer?"
+  },
+  {
+   "k": "f",
+   "quien": "L",
+   "texto": "[partying, shouting, laughing] ¡Dormida! ¡Ni se dio cuenta!"
+  },
+  {
+   "k": "g",
+   "quien": "O",
+   "texto": "[worried] Se le acaba la pila."
+  },
+  {
+   "k": "h",
+   "quien": "L",
+   "texto": "[drunk, overconfident] Tranquila, que yo controlo."
+  },
+  {
+   "k": "h2",
+   "quien": "L",
+   "texto": "[screaming, falling] ¡Aaaaaaah!"
+  },
+  {
+   "k": "i",
+   "quien": "C",
+   "texto": "[gasps, terrified] ¡Ay, me pilló!"
+  },
+  {
+   "k": "j",
+   "quien": "C",
+   "texto": "[relieved, whispering] Ah, no. Se apagó."
+  },
+  {
+   "k": "k",
+   "quien": "C",
+   "texto": "[whispering, panicking, out of breath] Que no se prenda, que no se prenda…"
+  },
+  {
+   "k": "l",
+   "quien": "C",
+   "texto": "[sweet, fake] ¿Dormiste bien, mi amor?"
+  },
+  {
+   "k": "m",
+   "quien": "L",
+   "texto": "[nervous, fake calm] Toda la noche. ¿Y tú?"
+  },
+  {
+   "k": "n",
+   "quien": "C",
+   "texto": "[fake innocent, too quickly] También. Toda la noche."
+  },
+  {
+   "k": "o",
+   "quien": "C",
+   "texto": "[furious, slow, menacing] ¿Toda la noche?"
+  },
+  {
+   "k": "p",
+   "quien": "O",
+   "texto": "[cheerful, shouting] ¡Vecina, se le quedó la corona!"
+  },
+  {
+   "k": "q",
+   "quien": "L",
+   "texto": "[slow, triumphant, sarcastic] ¿Toda la noche?"
+  },
+  {
+   "k": "r",
+   "quien": "C",
+   "texto": "[snoring loudly] Jjjjj… fiuuu…"
+  }
+ ],
+ "corta": 0.18
+}
