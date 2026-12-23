@@ -4,6 +4,8 @@
 @plataforma: instagram
 @canal: ytusabias
 # El cuarto
+(Música latina desde el primer segundo. El Celular se peina a escondidas frente al espejo de su propia pantalla y se mete a la cama vestido de fiesta)
+Narrador: Este celular tiene un poder… y lo usa para irse de fiesta.
 (11:40 de la noche. La Cargador le quita la cobija de un tirón al Celular: está acostado con chaqueta, cadena y el copete recién peinado. Ella tiene un antifaz de dormir)
 Cargador: ¿Y esa chaqueta para dormir?
 Celular: Es que tengo frío, mi amor.
@@ -16,8 +18,7 @@ Celular: Modo avión.
 Doña Olla: Vecino, ¿y su mujer?
 Celular: ¡Dormida! Ni se dio cuenta.
 (Su pila, gigante, baja de ochenta a dos por ciento mientras baila)
-Doña Olla: Se le acaba la pila.
-Celular: Tranquila, que yo controlo.
+Narrador: Pero sin pila… vuelve donde su mujer.
 (Uno por ciento. Aviso rojo que llena la pantalla: VOLVIENDO A MI CARGADOR. Se le dañan las alas, da vueltas y cae de cara, apagado, en la mesa del lado)
 (Pausa. Junto a él, dos pantuflas dejan de bailar. La cámara sube despacio: es la Cargador, con el antifaz de balaca)
 Cargador: ¡Ay, me pilló!
@@ -25,7 +26,7 @@ Cargador: ¡Ay, me pilló!
 Cargador: Ah, no. Se apagó.
 # La calle
 (Ella corre en puntillas con él al hombro, apagado. Las ventanas se van prendiendo a su paso)
-Cargador: Que no se prenda, que no se prenda…
+Cargador: Que no se prenda…
 # El cuarto, por la mañana
 (La Cargador lo toca con un dedo: un rayo, y él revive de un brinco, ya en la cama. Cada uno se sacude el confeti a escondidas, de espaldas al otro)
 Cargador: ¿Dormiste bien, mi amor?
@@ -37,5 +38,6 @@ Cargador: ¿Toda la noche?
 Doña Olla: ¡Vecina, se le quedó la corona!
 (Él se destapa despacio y sonríe)
 Celular: ¿Toda la noche?
-(Ella se tapa hasta la cabeza y se pone a roncar)
+(Ella se tapa hasta la cabeza y se hace la dormida)
+Narrador: Etiqueta a la pareja que se vuela… por separado.
 (Letrero: ¿QUIÉN ES PEOR: ÉL O ELLA?)
