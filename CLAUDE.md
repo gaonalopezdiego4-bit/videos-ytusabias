@@ -2,6 +2,20 @@
 
 Responder en español, corto y claro. Referencia de calidad: `videos/el-cargador-v3.mp4` (código: `animacion/epcargador3.js`). Todo video nuevo debe igualarlo o superarlo.
 
+## Filtro para escoger ideas
+Proponer varias ideas en una tabla, con puntaje de 1 a 5 en cada criterio (máximo 25), y recomendar una. Se trabaja la que tenga 22 o más. Aclarar que el puntaje es criterio propio, no datos.
+- **Gancho:** se entiende y atrapa en una frase.
+- **Nos pasa a todos:** pareja, casa, oficina, familia.
+- **Giro:** el final sorprende.
+- **Comentarios:** la gente toma partido o etiqueta a alguien.
+- **Fácil de hacer:** aprovecha personajes y lugares que ya existen.
+
+Ideas ya evaluadas y pendientes: La lechuga (23), La novena (22, solo en diciembre), La media perdida (20), Viuda del GTA 6 (19).
+En parodias de tendencias se imita la situación, nunca el video, el audio ni a la persona.
+
+## Filtro del guion (antes de grabar voces)
+Pasar el guion por los requisitos 1 a 5 de la lista siguiente y mostrar el resultado junto al guion. Si falla alguno, reescribirlo antes de pedir aprobación. Los requisitos 6 a 10 se miden con el video terminado.
+
 ## Filtro antes de entregar
 Se entrega con 8 de 10 como mínimo, mostrando el resultado real, pase o no pase.
 1. Conflicto claro antes del segundo 3.
@@ -47,3 +61,8 @@ Nada del escenario queda quieto. Cada lugar lleva:
 - No se puede oír el audio: decirlo y pedir que lo escuchen.
 - Entregar cada video con texto para publicar y comentario para fijar. No publicar ni programar sin aprobación.
 - El repositorio es público: no subir voces clonadas ni audio de terceros.
+
+## Textos para publicar
+- **YouTube:** título con intriga, descripción (historia sin contar el final, pregunta, invitación a suscribirse, 3 hashtags con #Shorts), etiquetas y comentario para fijar.
+- **Instagram:** descripción corta que abre con la mejor frase del video, pregunta, a quién etiquetar, 5 hashtags, texto y segundo para la portada, comentario para fijar e historia con encuesta.
+- Todo en bloques listos para copiar. No revelar la sorpresa.
