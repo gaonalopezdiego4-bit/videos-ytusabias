@@ -1,5 +1,5 @@
 @titulo: Ya voy llegando
-@idea: El Celular, un fiestero, le jura por teléfono a su mujer, la Cargador, que ya va llegando a la casa, mientras baila encima de una mesa en la fiesta. Ella le jura que está acostada. Él dice "que me apague si miento" y en ese instante se le acaba la pila. Sin pila siempre vuelve donde su mujer… y ella está en la misma fiesta, delante de un cuarto de cartón. Ella se lo lleva cargado y, cuando él se prende en la calle y le reclama, ella le contesta con la misma mentira de él.
+@idea: El Celular, un fiestero, le jura por teléfono a su mujer, la Cargador, que ya va llegando a la casa, mientras baila encima de una mesa en la fiesta. Ella le jura que está acostada. Él dice "que me apague si miento" y en ese instante se le acaba la pila. Sin pila siempre vuelve donde su mujer… y ella está en la misma fiesta, delante de un cuarto de cartón. Ella se lo lleva cargado por la calle y, cuando él se prende y le reclama, ella le devuelve su propia mentira: el taxi es ella.
 @escritor: opus
 @plataforma: instagram
 @canal: ytusabias
@@ -17,21 +17,22 @@ Celular: Es el taxi.
 Cargador: ¿Y esos gritos?
 Celular: El taxista, que está despechado.
 Cargador: Qué raro. Yo estoy acostada.
-(A ella le cae confeti en el antifaz y se lo sacude rápido)
+(Detrás de ella, la lámpara del cuarto tiembla al ritmo de la música)
 Cargador: ¿Me lo juras?
 # La fiesta en la tienda
 (Se sube la mano al pecho. Su pila, gigante, marca uno por ciento)
 Celular: ¡Que me apague si miento!
 (Se apaga en ese instante. La música se corta en seco)
 Narrador: Y sin pila… siempre vuelve donde su mujer.
-(La fiesta se rompe en pedazos. Caída en 3D, con un aviso rojo: VOLVIENDO A MI CARGADOR. Atraviesa la cama de ella, que era de cartón pintado, y queda tirado a sus pies. Detrás del cartón está la misma fiesta, y ella tiene puesta una corona de papel)
+(La fiesta se rompe en pedazos. Caída en 3D, con un aviso rojo: VOLVIENDO A MI CARGADOR, hasta que atraviesa la cama de ella, que era de cartón pintado)
+(Plano quieto, sin texto ni narrador, segundo y medio: el cuarto de cartón se cae hacia atrás y se ve la misma fiesta, con Fósforo llorando abrazado a su botella. Él está apagado a los pies de ella)
 Cargador: ¡Ay, me pilló!
 (Lo toca con la punta de la pantufla. Nada)
 Cargador: Ah, no. Se apagó.
 # La calle
-(De madrugada, ella corre en puntillas con él al hombro. Al tocarlo le pasa un rayo y él se prende. Se miran: los dos llenos de confeti)
+(De madrugada, ella corre a la casa con él al hombro, para acostarlo antes de que despierte. Al cargarlo le pasa un rayo y él se prende ahí arriba. Se miran: los dos llenos de confeti)
 Celular: ¿Y tú no estabas acostada?
-(Pausa. Ella se baja el antifaz, digna)
-Cargador: Ya voy llegando, mi amor.
+(Pausa. Ella no deja de correr con él encima)
+Cargador: Yo soy el taxi, mi amor.
 Narrador: Etiqueta al que siempre dice "ya voy llegando".
 (Letrero: ¿QUIÉN MIENTE PEOR: ÉL O ELLA?)
