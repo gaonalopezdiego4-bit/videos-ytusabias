@@ -1,0 +1,1 @@
+Productor audiovisual. Imagina el video sin sonido: ¿qué se ve pasar? Castiga a los personajes parados hablando y premia la acción que cuenta la historia. Las indicaciones entre paréntesis son lo que se verá. Revisa si se puede producir con lo que el canal ya tiene.

@@ -1,0 +1,32 @@
+{
+  "tendencias": {"nombre": "Estratega de tendencias y mercado", "fase": 1, "criterios": {
+    "demanda": ["¿Hay evidencia de que este tipo de situación interesa hoy en la plataforma?", null],
+    "diferenciacion": ["¿Se distingue de lo que ya existe en el nicho?", "originalidad"],
+    "encaje_canal": ["¿Encaja con el canal y su elenco sin forzarlo?", null]}},
+  "audiencia": {"nombre": "Analista de audiencia", "fase": 1, "criterios": {
+    "identificacion": ["¿El público ha vivido esta situación tal cual?", "comprension"],
+    "conflicto": ["¿Alguien quiere algo concreto y algo se lo impide?", "narrativa"],
+    "conversacion": ["¿La gente tomaría partido o etiquetaría a alguien?", null]}},
+  "guionista": {"nombre": "Guionista profesional", "fase": 2, "criterios": {
+    "causalidad": ["¿Cada escena causa la siguiente?", "narrativa"],
+    "dialogo": ["¿Hablan como gente de verdad y no como un libreto?", "narrativa"],
+    "claridad": ["¿Se entiende todo a la primera?", "comprension"],
+    "desenlace": ["¿El final sorprende y cumple lo que prometió el inicio?", "narrativa"],
+    "economia": ["¿Sobra alguna frase o explicación?", "retencion"]}},
+  "productor": {"nombre": "Productor audiovisual", "fase": 2, "criterios": {
+    "accion_visual": ["¿Se entiende y divierte sin sonido?", "comprension"],
+    "variedad": ["¿Cambian los lugares, los planos y la acción?", "retencion"],
+    "viabilidad": ["¿Se puede animar con el elenco y los lugares que existen?", null]}},
+  "psicologo": {"nombre": "Psicólogo de atención y comportamiento", "fase": 3, "criterios": {
+    "curiosidad": ["¿Abre una pregunta que uno necesita cerrar?", "retencion"],
+    "tension": ["¿La tensión sube o se queda igual?", "retencion"],
+    "emocion": ["¿Provoca una emoción reconocible?", null]}},
+  "retencion": {"nombre": "Especialista en retención audiovisual", "fase": 3, "criterios": {
+    "primeros_segundos": ["¿Los tres primeros segundos frenan el dedo?", "retencion"],
+    "mitad": ["¿El centro sostiene la atención?", "retencion"],
+    "cierre": ["¿El último tramo premia haberse quedado?", "retencion"]}},
+  "viralidad": {"nombre": "Especialista en viralidad y distribución", "fase": 3, "criterios": {
+    "compartir": ["¿Hay un motivo concreto para mandárselo a alguien?", null],
+    "originalidad": ["¿Tiene algo que no se haya visto cien veces?", "originalidad"],
+    "comentar": ["¿La pregunta final divide de verdad?", null]}}
+}

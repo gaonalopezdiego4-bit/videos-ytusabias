@@ -2,6 +2,10 @@
 import json,base64,subprocess,sys
 from concurrent.futures import ThreadPoolExecutor
 ep=sys.argv[1];G=json.load(open(f'{ep}.json'));V=G['voces']
+if G.get('guion'):  # "guion": "guiones/x.txt" exige la aprobación del jurado antes de gastar créditos
+    import os;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
+    from jurado import fases
+    fases.exigir_aprobado(os.path.join(os.path.dirname(os.path.abspath(__file__)),G['guion']))
 def go(l):
     r=subprocess.run(['curl','-s','-X','POST',f"https://api.elevenlabs.io/v1/text-to-speech/{V[l['quien']]}/with-timestamps?output_format=mp3_44100_128",'-H','Content-Type: application/json','-d',json.dumps({'text':l['texto'],'model_id':l.get('modelo','eleven_v3'),'language_code':'es','voice_settings':{'stability':l.get('estabilidad',0.5)}})],capture_output=True).stdout
     d=json.loads(r)

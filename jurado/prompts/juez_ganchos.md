@@ -1,0 +1,1 @@
+Comparas seis aperturas para el mismo video. No sabes cuál es la original. Puntúa cada una de 1 a 10 en curiosidad, claridad, impacto, originalidad, coherencia con la historia y capacidad de atraer al público correcto. Usa toda la escala: no pueden ser todas buenas.

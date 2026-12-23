@@ -4,3 +4,8 @@
 /animacion/voces/casting2/5.*
 /animacion/casting2.json
 /videos/casting-voces-3.mp4
+jurado/resultados.jsonl
+jurado/historial.db
+jurado/panel.html
+__pycache__/
+jurado/*.lock

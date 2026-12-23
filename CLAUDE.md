@@ -51,11 +51,7 @@ Tres pasos en orden; si falla uno, no se sigue. Mostrar el resultado junto al gu
 
 **Paso 2. Medidas (`python3 animacion/medir_guion.py guion.txt`):** 65 a 90 palabras; primera frase de máximo 8 (12 si es narrador); promedio de máximo 6 por frase y solo una de más de 10; máximo 3 personajes que hablan; mínimo 3 lugares. Rangos sacados de los guiones que gustaron (El Cargador v3: 68 palabras y 5,2 por frase; la nevera: 86 y 5,1); son pocos, ajustarlos con los datos de lo publicado.
 
-**Paso 3. Lectores a ciegas:** tres modelos distintos leen solo el guion, sin puntajes ni explicación, frase por frase.
-1. Mínimo 2 de 3 llegan al final sin querer deslizar; si se van, se arregla la frase donde se fueron.
-2. Máximo 1 de 3 adivina el final antes de leerlo.
-3. No todos escogen el mismo bando en la pregunta final.
-4. Mínimo 2 de 3 citan una frase que le mandarían a alguien.
+**Paso 3. Jurado independiente (`python3 -m jurado evaluar animacion/guiones/x.txt`, guía en `jurado/README.md`):** quien escribe no decide. Nunca suavizar umbrales, rúbricas o prompts para que pase un guion: proponer el cambio con cifras y esperar la aprobación del usuario. Mostrar el veredicto real, aunque sea un rechazo. Poner `"guion": "guiones/x.txt"` en el `epNOMBRE.json` para que `voces.py` exija la aprobación. Al publicar, enlazar el video con `publicado` e importar las métricas de Metricool. Registrar con `voto` lo que decida el usuario.
 
 ## Filtro antes de entregar
 Todo en verde: 10 de 10. Si falla uno, corregir y volver a medir antes de entregar; nunca justificar un rojo ni inflar una medida. Si algo no se puede lograr, decirlo con la cifra real.

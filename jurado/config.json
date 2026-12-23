@@ -1,0 +1,11 @@
+{
+  "modelos": {"jurado": "haiku", "espectadores": ["haiku", "sonnet"], "ganchos": "opus", "jueces_ganchos": ["haiku", "sonnet"], "auditor": "sonnet", "juez": "sonnet", "investigador": "sonnet"},
+  "umbrales": {
+    "nota": "Hipótesis de arranque, sin calibrar con resultados. Cambiarlos exige registrar una rúbrica nueva.",
+    "promedio_rechazo": 5.0, "promedio_revision": 6.5, "promedio_aprobado": 7.5,
+    "dimension_rechazo": 4.5, "dimension_revision": 6.0,
+    "adivinan_revision": 3, "abandonos_revision": 2, "abandonos_rechazo": 4,
+    "solicitudes_revision": 3, "criticos_rechazo": 2,
+    "desacuerdo": 2.5, "mejora_gancho": 0.5, "muestra_minima": 8
+  }
+}

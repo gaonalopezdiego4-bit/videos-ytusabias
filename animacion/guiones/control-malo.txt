@@ -1,0 +1,21 @@
+@titulo: Control negativo (malo a propósito)
+@idea: Una bombilla le explica a un fósforo cómo se ahorra energía en la casa y los dos aprenden una lección importante.
+@escritor: opus
+@prueba: control
+# Sala
+(Bombillo y Fósforo están parados, uno frente al otro)
+Bombillo: Hola, amigo Fósforo. ¿Cómo estás hoy?
+Fósforo: Muy bien, gracias. ¿Y tú?
+Bombillo: Bien. Hoy hablaremos del ahorro de energía.
+Fósforo: ¡Qué tema tan interesante!
+# Cocina
+Bombillo: Debemos apagar las luces al salir.
+Fósforo: Tienes razón. No lo sabía.
+Bombillo: También hay que desconectar los aparatos.
+Fósforo: ¡Increíble! Eso ahorra mucho dinero.
+# Calle
+Bombillo: Así cuidamos el planeta entre todos.
+Fósforo: Gracias por enseñarme, amigo.
+Bombillo: De nada. Ahorrar es muy importante.
+Fósforo: Lo haré desde hoy en mi casa.
+(Los dos sonríen a la cámara. Letrero: ¡AHORRA ENERGÍA!)
