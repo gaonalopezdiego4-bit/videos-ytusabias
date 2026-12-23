@@ -1,0 +1,96 @@
+{
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "L": "4XEbsjgNfNYAZsjyF0EG",
+  "M": "NGuczaxV7CJACyG07XxA",
+  "O": "T2hVhY4eduzTokIkSWvV"
+ },
+ "tempo": {
+  "N": 1.0,
+  "L": 1.0,
+  "M": 1.0,
+  "O": 1.0
+ },
+ "pausas": {
+  "a": 0.12,
+  "b": 0.1,
+  "c": 0.55,
+  "d": 0.1,
+  "e": 0.65,
+  "f": 0.1,
+  "g": 1.0,
+  "h": 0.12,
+  "i": 0.1,
+  "j": 0.3,
+  "k": 0.45,
+  "l": 1.9,
+  "m": 1.0
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "N",
+   "texto": "[mischievous storyteller, suspenseful] Una mancha roja en la camisa de su esposo. Y él… pita cuando miente."
+  },
+  {
+   "k": "b",
+   "quien": "L",
+   "texto": "[suspicious, cold, jealous wife] ¿Dónde estabas anoche?"
+  },
+  {
+   "k": "c",
+   "quien": "M",
+   "texto": "[nervous, faking confidence] Trabajando."
+  },
+  {
+   "k": "d",
+   "quien": "L",
+   "texto": "[suspicious, voice trembling with anger] ¿Solo?"
+  },
+  {
+   "k": "e",
+   "quien": "M",
+   "texto": "[very nervous, sweet] Solito."
+  },
+  {
+   "k": "f",
+   "quien": "L",
+   "texto": "[furious telenovela, shouting] ¿¡Tienes otra!?"
+  },
+  {
+   "k": "g",
+   "quien": "M",
+   "texto": "[desperate, sincere] ¡No, mi amor!"
+  },
+  {
+   "k": "h",
+   "quien": "L",
+   "texto": "[confused, softer] Entonces… ¿de qué es la mancha?"
+  },
+  {
+   "k": "i",
+   "quien": "M",
+   "texto": "[ashamed, confessing, very clear diction] De… salsa. Cené donde Doña Olla."
+  },
+  {
+   "k": "j",
+   "quien": "O",
+   "texto": "[shouting from afar, cheeky, proud] ¡Y repitió!"
+  },
+  {
+   "k": "k",
+   "quien": "L",
+   "texto": "[hurt, very soft, about to cry] ¿Es que no te gusta mi comida?"
+  },
+  {
+   "k": "l",
+   "quien": "M",
+   "texto": "[terrified, hesitant] Me… encanta."
+  },
+  {
+   "k": "m",
+   "quien": "N",
+   "texto": "[deadpan] Lleva tres noches durmiendo en el balcón. [amused] ¿Tú habrías dicho la verdad?"
+  }
+ ]
+}

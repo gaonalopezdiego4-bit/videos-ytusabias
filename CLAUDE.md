@@ -3,11 +3,12 @@
 Responder en español, corto y claro. Referencia de calidad: `videos/el-cargador-v3.mp4` (código: `animacion/epcargador3.js`). Todo video nuevo debe igualarlo o superarlo.
 
 ## Serie y personajes
-Comedia de barrio con elenco fijo: todo tipo de electrodomésticos, celulares y objetos de la casa que viven dramas de personas. Los mismos personajes vuelven y se cruzan en cada capítulo (la tienda, la calle, la casa), pero cada capítulo se entiende solo: sin "parte 2" ni finales que dependan de otro. Reutilizar primero el elenco y sus voces; sumar un personaje nuevo solo si la historia lo pide. Nombre propuesto, sin aprobar: "Barrio Enchufe".
+Comedia de barrio con elenco fijo: todo tipo de electrodomésticos, celulares y objetos de la casa que viven dramas de personas. Los mismos personajes vuelven y se cruzan en cada capítulo (la tienda, la calle, la casa), pero cada capítulo se entiende solo: sin "parte 2" ni finales que dependan de otro. Reutilizar primero el elenco y sus voces; sumar un personaje nuevo solo si la historia lo pide. Cada personaje tiene una cara pública y una verdadera personalidad que se le sale; ir completando estas fichas con lo que el usuario defina. Nombre propuesto, sin aprobar: "Barrio Enchufe".
 - **Don Teclas:** celular de teclas de 2004. Orgulloso, irrompible, nunca se descarga, a todos les dice "mijo". (Por dibujar.)
 - **Celular:** galán, presumido, siempre en 1 %. **Cargador:** drama de telenovela, celos. **Tablet:** elegante, el otro. **Batería Portátil:** la tentación.
-- **Doña Olla:** dueña de la tienda, chismosa, no fía. **Microondas:** nervioso, pita cuando miente.
-- **Bombillo:** tiene ideas brillantes y se le olvidan. **Fósforo:** dice que es muy tranquilo y se prende.
+- **Doña Olla:** dueña de la tienda, chismosa, no fía. **Microondas:** esposo de la Lavadora, nervioso, pita cuando miente.
+- **Bombillo:** tiene ideas brillantes y se le olvidan. **Fósforo:** el juez del barrio. Serio, con toga y peluca, dice que es muy tranquilo; con unos tragos sale su verdadera personalidad: un borracho grosero que insulta a todos y se prende. Insultos chistosos de barrio ("cabezón"), sin vulgaridades que limiten el video.
+- **Lavadora:** esposa del Microondas. Celosa, con rulos; centrifuga cuando se enoja.
 - **Enchufes:** vecinos chismosos. **Pelusa y Toby:** cameos.
 
 ## Filtro para escoger ideas
