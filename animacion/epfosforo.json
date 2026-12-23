@@ -1,0 +1,82 @@
+{
+ "voces": {
+  "F": "k8cFOyAg7B9qwBlDDNTC",
+  "O": "T2hVhY4eduzTokIkSWvV",
+  "M": "NGuczaxV7CJACyG07XxA"
+ },
+ "tempo": {
+  "F": 1.0,
+  "O": 1.0,
+  "M": 1.0
+ },
+ "pausas": {
+  "a": 0.05,
+  "b": 0.05,
+  "c": 0.05,
+  "d": 0.05,
+  "e": 0.05,
+  "f": 0.08,
+  "g": 0.06,
+  "h": 0.08,
+  "i": 0.05,
+  "j": 0.12,
+  "k": 0.3
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "F",
+   "texto": "[drunk, slurring, confessing loudly] Yo condené a un inocente. ¡Y hoy les digo por qué!"
+  },
+  {
+   "k": "b",
+   "quien": "F",
+   "texto": "[drunk, slurring, fast, gossiping] Al Microondas lo acusaron de calentar pescado en la oficina."
+  },
+  {
+   "k": "c",
+   "quien": "F",
+   "texto": "[drunk, slurring, fast, mocking] La Lavadora, su esposa, juraba que no fue él. ¡Casi me centrifuga!"
+  },
+  {
+   "k": "d",
+   "quien": "F",
+   "texto": "[drunk, fast, laughing, mocking] Bombillo tenía la prueba, ¡y se le olvidó, por cabezón!"
+  },
+  {
+   "k": "e",
+   "quien": "F",
+   "texto": "[drunk, slurring, mocking] El Celular tenía el video, ¡pero estaba en uno por ciento!"
+  },
+  {
+   "k": "f",
+   "quien": "F",
+   "texto": "[drunk, shouting proudly] Entonces grité: ¡CULPABLE!"
+  },
+  {
+   "k": "g",
+   "quien": "O",
+   "texto": "[suspicious, sly, slow] Señor juez, ¿y de quién era el pescado?"
+  },
+  {
+   "k": "h",
+   "quien": "F",
+   "texto": "[drunk, laughing, very proud, shouting] ¡Mío! ¡Con limón y patacón!"
+  },
+  {
+   "k": "i",
+   "quien": "M",
+   "texto": "[furious, shocked, shouting] ¿¡Cómo así que suyo!?"
+  },
+  {
+   "k": "j",
+   "quien": "F",
+   "texto": "[suddenly sober, terrified, nervous] Eh… yo estoy muy tranquilo."
+  },
+  {
+   "k": "k",
+   "quien": "M",
+   "texto": "[solemn, triumphant, loud] Que decida el pueblo: ¿culpable, o inocente?"
+  }
+ ]
+}

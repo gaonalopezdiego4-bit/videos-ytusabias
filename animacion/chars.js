@@ -116,14 +116,14 @@ export function match(c,p){start(c,p);const B=p.burnt||0,H=p.hot||0;const J=p.ju
  if(B>.3){c.globalAlpha=B;c.strokeStyle='#120e0d';c.lineWidth=8;c.beginPath();c.moveTo(-30,-985);c.lineTo(-10,-930);c.lineTo(-44,-905);c.lineTo(-24,-870);c.moveTo(150,-860);c.lineTo(112,-838);c.lineTo(124,-806);c.stroke()}c.restore();
  c.strokeStyle=`rgba(255,255,255,${.9-.6*B})`;c.lineCap='round';c.lineWidth=18;c.beginPath();c.moveTo(-146,-800);c.quadraticCurveTo(-130,-890,-78,-932);c.stroke();
  if(!p.noface)face(c,p,0,-770,1,{white:true});
- hd();c.lineWidth=19;c.strokeStyle=K;c.stroke();if(J)wig(c,B,H);c.restore();
+ hd();c.lineWidth=19;c.strokeStyle=K;c.stroke();if(J){c.save();if(p.wigr){c.translate(0,-860);c.rotate(p.wigr);c.translate(0,860)}wig(c,B,H);c.restore()}c.restore();
  const fr=A.front;if(fr){limb(c,54,-470,fr.x,fr.y,fr.b??-40);sleeve(c,58,-468,fr.x,fr.y,fr.b??-40,SF,SW,GI,GI2);if(p.gavel!=null)gavel(c,fr.x,fr.y,p.gavel);hand(c,fr.x,fr.y,fr)}
  finish(c,p)}
 
-function wig(c,B,H){const W1=mix(mix('#fdfaf0','#ffd27a',H*.8),'#6f6865',B),W2=mix(mix('#cfc6b8','#f08a30',H*.8),'#3f3a38',B);const P=[];
+export function wig(c,B,H){const W1=mix(mix('#fdfaf0','#ffd27a',H*.8),'#6f6865',B),W2=mix(mix('#cfc6b8','#f08a30',H*.8),'#3f3a38',B);const P=[];
  for(const s of[-1,1])for(let i=0;i<5;i++)P.push([s*(178+(i>2?6:0)),-820+i*62,42,s]);for(let i=0;i<=8;i++){const a=PI*(1.1+.8*i/8);P.push([Math.cos(a)*158,-868+Math.sin(a)*118,50,Math.cos(a)<0?-1:1])}
  c.lineWidth=12;c.strokeStyle=K;for(const[x,y,r]of P){c.beginPath();c.arc(x,y,r+3,0,7);c.stroke()}c.fillStyle=W1;c.beginPath();c.ellipse(0,-938,150,62,0,0,7);c.fill();for(const[x,y,r,s]of P){const g=c.createRadialGradient(x-10,y-14,4,x,y,r);g.addColorStop(0,W1);g.addColorStop(1,W2);c.fillStyle=g;c.beginPath();c.arc(x,y,r,0,7);c.fill();c.strokeStyle='rgba(60,45,50,.55)';c.lineWidth=6;c.beginPath();c.arc(x,y,r*.55,s>0?PI:0,s>0?PI*2.4:PI*1.4,s<0);c.stroke()}}
-function gavel(c,x,y,a){c.save();c.translate(x,y);c.rotate(a);c.lineWidth=11;c.strokeStyle=K;c.beginPath();c.roundRect(-11,-150,22,190,8);c.fillStyle='#b5713c';c.fill();c.stroke();c.beginPath();c.roundRect(-78,-206,156,76,14);const g=c.createLinearGradient(0,-206,0,-130);g.addColorStop(0,'#d08c50');g.addColorStop(1,'#7d4320');c.fillStyle=g;c.fill();c.stroke();for(const q of[-52,38]){c.beginPath();c.rect(q,-206,14,76);c.fillStyle='#f2c14e';c.fill();c.lineWidth=6;c.stroke()}c.fillStyle=K;c.beginPath();c.arc(0,10,19,0,7);c.fill();c.restore()}
+export function gavel(c,x,y,a){c.save();c.translate(x,y);c.rotate(a);c.lineWidth=11;c.strokeStyle=K;c.beginPath();c.roundRect(-11,-150,22,190,8);c.fillStyle='#b5713c';c.fill();c.stroke();c.beginPath();c.roundRect(-78,-206,156,76,14);const g=c.createLinearGradient(0,-206,0,-130);g.addColorStop(0,'#d08c50');g.addColorStop(1,'#7d4320');c.fillStyle=g;c.fill();c.stroke();for(const q of[-52,38]){c.beginPath();c.rect(q,-206,14,76);c.fillStyle='#f2c14e';c.fill();c.lineWidth=6;c.stroke()}c.fillStyle=K;c.beginPath();c.arc(0,10,19,0,7);c.fill();c.restore()}
 // Doña Olla: olla a presión con pañoleta, aretes y gafas
 export function olla(c,p){start(c,p);legs(c,p,215,70,{fr:.42,w:46,col:'#6b3fa0',cuff:'#8d62c4'});const A=p.arms||{},r=(o,s)=>{limb(c,s*150,-430,o.x,o.y,o.b);sleeve(c,s*150,-430,o.x,o.y,o.b,.4,50,'#8d62c4','#f2c14e');hand(c,o.x,o.y,o)};if(A.back)r(A.back,-1);c.lineJoin='round';c.strokeStyle=K;
  c.lineWidth=17;c.save();c.translate(0,-215);c.rotate(p.head||0);c.translate(0,215);
