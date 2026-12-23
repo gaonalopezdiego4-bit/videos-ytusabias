@@ -1,0 +1,113 @@
+{
+ "voces": {
+  "L": "NGuczaxV7CJACyG07XxA",
+  "C": "T2hVhY4eduzTokIkSWvV",
+  "O": "4XEbsjgNfNYAZsjyF0EG"
+ },
+ "tempo": {
+  "L": 1.0,
+  "C": 1.0,
+  "O": 1.0
+ },
+ "pausas": {
+  "a": 0.1,
+  "b": 0.12,
+  "c": 0.1,
+  "d": 0.2,
+  "e": 0.18,
+  "f": 0.08,
+  "g": 0.08,
+  "h": 0.12,
+  "i": 0.12,
+  "j": 0.12,
+  "k": 0.16,
+  "l": 0.1,
+  "m": 0.14,
+  "n": 0.25,
+  "o": 0.5,
+  "p": 1.45
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "C",
+   "texto": "[calm, suspicious] ¿Me estás oyendo?"
+  },
+  {
+   "k": "b",
+   "quien": "L",
+   "texto": "[distracted, not listening] Ajá."
+  },
+  {
+   "k": "c",
+   "quien": "C",
+   "texto": "[impatient] ¿Entonces qué? ¿Sí o no?"
+  },
+  {
+   "k": "d",
+   "quien": "L",
+   "texto": "[distracted, sweet] Sí, mi amor. Siempre."
+  },
+  {
+   "k": "e",
+   "quien": "C",
+   "texto": "[cold, offended] Ah, bueno. Listo."
+  },
+  {
+   "k": "f",
+   "quien": "L",
+   "texto": "[worried, out of breath] Vecina, le dije que sí y se puso brava."
+  },
+  {
+   "k": "g",
+   "quien": "O",
+   "texto": "[gossipy, very curious] ¿Y qué le preguntó?"
+  },
+  {
+   "k": "h",
+   "quien": "L",
+   "texto": "[embarrassed] Solo le oí algo de los años."
+  },
+  {
+   "k": "i",
+   "quien": "O",
+   "texto": "[gossipy, alarmed] ¿Los años? Uy, mijo… le preguntó si está vieja."
+  },
+  {
+   "k": "j",
+   "quien": "L",
+   "texto": "[panicking] ¡Ay, no! ¡Y yo le dije \"siempre\"!"
+  },
+  {
+   "k": "k",
+   "quien": "L",
+   "texto": "[sweet, nervous] Mi amor, tú no estás vieja."
+  },
+  {
+   "k": "l",
+   "quien": "C",
+   "texto": "[offended, sharp] ¿Vieja? ¿Quién dijo vieja?"
+  },
+  {
+   "k": "m",
+   "quien": "L",
+   "texto": "[caught, quick] Nadie. La vecina."
+  },
+  {
+   "k": "n",
+   "quien": "C",
+   "texto": "[hurt, sincere] Te pregunté si después de tantos años todavía me oyes."
+  },
+  {
+   "k": "o",
+   "quien": "L",
+   "texto": "[sorry, tender] Perdón. ¿Y tú a mí sí me oyes?"
+  },
+  {
+   "k": "p",
+   "quien": "C",
+   "texto": "[distracted, absent] ¿Ah?"
+  }
+ ],
+ "corta": 0.13
+}

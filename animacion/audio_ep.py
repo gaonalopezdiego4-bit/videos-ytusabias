@@ -7,23 +7,40 @@ TONO=C.get('tono',{})
 def load(k,q,p=1):
     raw=subprocess.run(['ffmpeg','-v','error','-i',f'voces/{ep}/{k}.mp3','-af',f'aresample=44100,asetrate={int(44100*p)},aresample=44100,atempo={q/p}','-ar','44100','-ac','1','-f','s16le','-'],capture_output=True).stdout
     return np.frombuffer(raw,np.int16)/32768
+# "corta": acorta los silencios dentro de cada frase a ese máximo (s) sin tocar la velocidad de la voz
+CORTA=C.get('corta')
+def acorta(y):
+    e=np.convolve(np.abs(y),np.ones(882)/882,'same');q=e<.018;n=len(y);keep=np.ones(n,bool);i=0;m=int((CORTA or 9)*SR)
+    while i<n:
+        if q[i]:
+            j=i
+            while j<n and q[j]:j+=1
+            if j-i>m and i>0 and j<n:keep[i+m//2:j-(m-m//2)]=False
+            i=j
+        else:i+=1
+    z=[];ed=np.flatnonzero(np.diff(np.r_[0,keep.astype(int),0]));f=int(.006*SR)
+    for a,b in zip(ed[::2],ed[1::2]):
+        p=y[a:b].copy();p[:f]*=np.linspace(0,1,f);p[-f:]*=np.linspace(1,0,f);z.append(p)
+    return np.concatenate(z),np.r_[0,np.cumsum(keep)]/SR
 t=.12;L={};words=[];mouth={};parts=[]
 for l in C['lineas']:
     k,who=l['k'],l['quien'];q=TEMPO.get(who,1.05);x=norm(load(k,q,TONO.get(who,1)));e=np.convolve(np.abs(x),np.ones(882)/882,'same');on=np.where(e>.02)[0]
-    a0=max(0,on[0]/SR-.03);a1=min(len(x)/SR,on[-1]/SR+.07);y=x[int(a0*SR):int(a1*SR)].copy();h=300;y[:h]*=np.linspace(0,1,h);y[-h:]*=np.linspace(1,0,h)
-    L[k]=dict(s=round(t,3),e=round(t+a1-a0,3),quien=who);parts.append((t,y,k,who,a0,q));t+=a1-a0+GAP.get(k,.15)
+    a0=max(0,on[0]/SR-.03);a1=min(len(x)/SR,on[-1]/SR+.07);y=x[int(a0*SR):int(a1*SR)].copy();h=300;y[:h]*=np.linspace(0,1,h);y[-h:]*=np.linspace(1,0,h);mp=None
+    if CORTA:y,mp=acorta(y);a1=a0+len(y)/SR
+    L[k]=dict(s=round(t,3),e=round(t+a1-a0,3),quien=who);parts.append((t,y,k,who,a0,q,mp));t+=a1-a0+GAP.get(k,.15)
 DUR=round(t*30)/30;N=int(DUR*SR);NF=int(round(DUR*30));v=np.zeros(N)
 def add(m,x,t,g=1):
     i=int(t*SR)
     if i<0 or i>=N:return
     x=x[:N-i];m[i:i+len(x)]+=x*g
-for t0,y,k,who,a0,q in parts:
+for t0,y,k,who,a0,q,mp in parts:
     add(v,y,t0);a=json.load(open(f'voces/{ep}/{k}.json'));o,w=mouth.setdefault(who,(np.zeros(NF),np.zeros(NF)));env=np.array([np.sqrt(np.mean(y[int(n/30*SR):int((n+1)/30*SR)]**2)) for n in range(int(len(y)/SR*30))]);env=np.clip(env/.2,0,1)**.7;env[env<.12]=0
     tag=False;cur=None
     for c,s,e in zip(a['characters'],a['character_start_times_seconds'],a['character_end_times_seconds']):
         if c=='[':tag=True
         if tag:tag=c!=']';continue
         s=max(0,s/q-a0);e=e/q-a0
+        if mp is not None:s,e=(float(mp[min(len(mp)-1,max(0,int(v*SR)))]) for v in(s,e))
         if c==' ':
             if cur:words.append(cur)
             cur=None;continue
