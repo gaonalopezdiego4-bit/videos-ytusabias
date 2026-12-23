@@ -58,6 +58,14 @@ Todo en verde: 10 de 10. Si falla uno, corregir y volver a medir antes de entreg
 - De 25 a 35 segundos, humor y drama cotidiano, frases cortas. Casi nada de explicación; un dato curioso cabe en una frase y se verifica con fuentes.
 - Mostrar el guion y esperar aprobación antes de grabar voces, porque gastan créditos. Avisar cuánto gastarán.
 
+## Calidad de imagen (referencias del usuario: el preso del túnel y el tren)
+Código de ejemplo: `animacion/epnevera.js`. Nunca iluminar todo parejo.
+- **Luz con dirección:** poca luz ambiente de color, una luz fuerte de lado y sombras marcadas (`gobo` proyecta la ventana en la pared; conos de luz en las lámparas).
+- **Noche de verdad:** `noche(t)` oscurece en azul y deja charcos de luz en faroles y ventanas.
+- **Personajes con sombra propia:** `tono` en `motor.js`, con la luz del mismo lado que la escena.
+- **Colores profundos** en paredes y pisos; nada lavado.
+- **Ángulos raros y detalles:** desde adentro de un objeto, desde arriba, un objeto en primer plano. El detalle cercano es de cosas, no de caras.
+
 ## Fondos vivos (obligatorio)
 Nada del escenario queda quieto. Cada lugar lleva:
 - **Aire:** tela, hojas, humo o polvo en movimiento continuo y suave.
