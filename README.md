@@ -26,6 +26,7 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/culpable-o-inocente-1-microondas-v4.mp4` | ¿Culpable o inocente? Episodio 1: el microondas, con castigos absurdos (62 s) |
 | `videos/culpable-o-inocente-1-microondas-v5.mp4` | ¿Culpable o inocente? Episodio 1: el microondas, con castigos absurdos y planos más abiertos (62 s) |
 | `videos/el-cargador-v3.mp4` | El Cargador, versión 3: igual a la 2, con escenarios vivos (32 s) |
+| `videos/batalla-de-aura-gran-final.mp4` | Batalla de Aura: la gran final, con Leo |
 | `videos/el-cargador-v2.mp4` | El Cargador, versión 2: cuatro lugares, la Tablet y doble giro (32 s) |
 | `videos/el-cargador.mp4` | El Cargador: telenovela del Celular y el Cargador (31 s) |
 | `videos/culpable-o-inocente-1-microondas-v3.mp4` | Episodio 1, tercera versión, más explicativa (reemplazada por la v4) |
