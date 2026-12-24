@@ -22,8 +22,8 @@ export function phone(c,p){start(c,p);const on=p.on??1,A=p.arms||{},JK='#7a3b22'
   // bigotito
   c.save();c.translate((p.fx||0)*.94,-506+(p.fy||0)*.94);c.fillStyle=K;c.beginPath();c.moveTo(0,-6);c.bezierCurveTo(-24,-24,-52,-12,-72,-22);c.bezierCurveTo(-60,10,-22,12,0,4);c.bezierCurveTo(22,12,60,10,72,-22);c.bezierCurveTo(52,-12,24,-24,0,-6);c.fill();c.restore()}
  else{c.strokeStyle='#c9d2e8';c.lineWidth=13;c.lineCap='round';for(const s of[-1,1]){c.beginPath();c.moveTo(s*58-20,-580);c.lineTo(s*58+20,-540);c.moveTo(s*58+20,-580);c.lineTo(s*58-20,-540);c.stroke()}c.beginPath();c.arc(0,-440,34,-2.6,-.5);c.stroke()}
- // copete
- c.fillStyle='#2a1a14';c.strokeStyle=K;c.lineWidth=16;c.beginPath();c.moveTo(-140,-778);c.bezierCurveTo(-190,-880,-60,-930,20,-880);c.bezierCurveTo(70,-930,190,-890,150,-778);c.bezierCurveTo(90,-822,-30,-822,-140,-778);c.closePath();c.fill();c.stroke();c.strokeStyle='#6b4636';c.lineWidth=9;c.lineCap='round';c.beginPath();c.moveTo(-104,-820);c.quadraticCurveTo(-60,-880,10,-852);c.moveTo(40,-848);c.quadraticCurveTo(90,-880,122,-826);c.stroke();
+ // copete (p.cop: lo estira para el ¡plop!)
+ c.save();c.translate(0,-790);c.scale(1,p.cop??1);c.translate(0,790);c.fillStyle='#2a1a14';c.strokeStyle=K;c.lineWidth=16;c.beginPath();c.moveTo(-140,-778);c.bezierCurveTo(-190,-880,-60,-930,20,-880);c.bezierCurveTo(70,-930,190,-890,150,-778);c.bezierCurveTo(90,-822,-30,-822,-140,-778);c.closePath();c.fill();c.stroke();c.strokeStyle='#6b4636';c.lineWidth=9;c.lineCap='round';c.beginPath();c.moveTo(-104,-820);c.quadraticCurveTo(-60,-880,10,-852);c.moveTo(40,-848);c.quadraticCurveTo(90,-880,122,-826);c.stroke();c.restore();
  c.restore();if(A.front&&p.over)arm(A.front,1);if(p.rose)rose(c,p.rose.x,p.rose.y,p.rose.r||0);finish(c,p)}
 // Cargador: cubo blanco con clavijas doradas, chal rojo y cable con conector (p.plug = punta del cable)
 export function charger(c,p){start(c,p);const A=p.arms||{},SH='#c2233f',SD='#8d1430';

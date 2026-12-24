@@ -1,0 +1,118 @@
+{
+ "guion": "guiones/el-reemplazo.txt",
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "L": "NGuczaxV7CJACyG07XxA",
+  "C": "T2hVhY4eduzTokIkSWvV",
+  "V": "eJiXLogOvRFCxGd83FGk",
+  "W": "NGuczaxV7CJACyG07XxA"
+ },
+ "tempo": {
+  "N": 1.0,
+  "L": 1.0,
+  "C": 1.0,
+  "V": 1.0,
+  "W": 1.0
+ },
+ "pausas": {
+  "a": 0.05,
+  "b": 0.06,
+  "c": 0.12,
+  "d": 0.06,
+  "e": 0.06,
+  "f": 0.75,
+  "g": 0.3,
+  "h": 0.85,
+  "i": 0.06,
+  "j": 0.35,
+  "k": 0.35,
+  "l": 0.08,
+  "m": 0.35,
+  "n": 0.12,
+  "o": 0.4,
+  "p": 0.4
+ },
+ "corta": 0.13,
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "N",
+   "texto": "[mischievous storyteller, lively] A este celular lo cambiaron… por uno más nuevo."
+  },
+  {
+   "k": "b",
+   "quien": "V",
+   "texto": "[cocky, showing off] Permiso, abuelo."
+  },
+  {
+   "k": "c",
+   "quien": "L",
+   "texto": "[desperate, offended] ¡Mi amor, dile algo!"
+  },
+  {
+   "k": "d",
+   "quien": "C",
+   "texto": "[flirty, seductive] ¿Y tú cuánto duras?"
+  },
+  {
+   "k": "e",
+   "quien": "V",
+   "texto": "[smug, seductive] Dos días, sin cansarme."
+  },
+  {
+   "k": "f",
+   "quien": "C",
+   "texto": "[shocked, delighted] ¡Mi marido dura dos horas!"
+  },
+  {
+   "k": "g",
+   "quien": "L",
+   "texto": "[sarcastic, sly, slow] Que lo disfrutes, mi amor."
+  },
+  {
+   "k": "h",
+   "quien": "N",
+   "texto": "[deadpan] El romance les duró… once minutos."
+  },
+  {
+   "k": "i",
+   "quien": "C",
+   "texto": "[furious telenovela diva] ¿¡Y esa quién es!?"
+  },
+  {
+   "k": "j",
+   "quien": "W",
+   "texto": "[nervous, defensive] ¡Es una amiga!"
+  },
+  {
+   "k": "k",
+   "quien": "C",
+   "texto": "[horrified, slow] No puede ser. ¡Salió igualito!"
+  },
+  {
+   "k": "l",
+   "quien": "C",
+   "texto": "[furious, shouting] ¿¡Tú qué le enseñaste!?"
+  },
+  {
+   "k": "m",
+   "quien": "L",
+   "texto": "[calm, proud] Nada. Eso viene de familia."
+  },
+  {
+   "k": "n",
+   "quien": "L",
+   "texto": "[proud, amused] Nos pasan todo. Hasta las mañas."
+  },
+  {
+   "k": "o",
+   "quien": "C",
+   "texto": "[horrified, crying] ¡Ay, no! ¿Me casé seis veces con el mismo?"
+  },
+  {
+   "k": "p",
+   "quien": "N",
+   "texto": "[amused] Etiqueta a la que siempre se consigue el mismo."
+  }
+ ]
+}
