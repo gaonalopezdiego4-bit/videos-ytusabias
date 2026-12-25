@@ -36,15 +36,16 @@ _p=(MI-.15-ME)/5
 for i in range(5):add(s,pop(420+110*i,800+150*i,.08),ME+.12+i*_p*.95,.5)
 add(s,sweep(1600,300,.25),MI-.02,.12);add(s,thud(),MI+.24,1.0);add(s,ding(660),MI+.27,.2)
 add(s,click(),EN,.9);add(s,noise(.3,1800,9000)*np.exp(-T(.3)*9),EN,.3);plop_(EN+.03,.9);add(s,ding(1318),EN+.1,.2);add(s,ding(1976),EN+.2,.18);add(s,thud(),FM,.5)
-# música: latina desde el primer segundo; cortes en seco en «dos horas», el ¡plop! y el cajón
-L2='2-latino.mp3'
-b=wd('f','horas',2)+.3;add(m,fund(pista(L2,0,b),.02,.02),0,.55)
-add(m,fund(rapida('3-persecucion.mp3',2.0,CA-TX,1.0),.02,.02),TX,.5)
-add(m,fund(pista('5-telenovela.mp3',.45,.45+FI-RM),.02,.03),RM,.55)
+# música con la estructura de El Cargador v3: tramos largos, latina desde el primer segundo, telenovela en el drama y cortes en seco en los remates
+L2='2-latino.mp3';P5='5-telenovela.mp3'
+add(m,fund(pista(L2,0,S['d']-.05),.02,.02),0,.62)
+add(s,fxs('saxo')[:int(1.9*SR)]*np.linspace(1,0,int(1.9*SR)),S['d'],.2)
+b=wd('f','horas',2)+.3;add(m,fund(pista(P5,.45,.45+b-S['d']+.05),.02,.02),S['d']-.05,.72)
+c=wd('h','once',1.4)-.1;add(m,fund(rapida('3-persecucion.mp3',2.0,CA-TX,1.0),.02,.02),TX,.55)
+add(m,fund(pista(P5,3.2,3.2+c-CA),.02,.02),CA,.66)
 add(m,fund(rapida(L2,4.0,PU-FI,1.18),.02,.01),FI,1.0)
-add(m,fund(rapida('3-persecucion.mp3',7.0,PL-.2-PU-.25,1.0),.03,.02),PU+.25,.55)
-add(m,fund(pista('5-telenovela.mp3',3.2,3.2+DR-SA),.02,.03),SA,.55)
-add(m,fund(pista('1-misterio.mp3',5,5+LU-OP-.5),.05,.03),OP+.45,.45)
-add(m,fund(rapida(L2,2.0,S['o']-LU-.45,1.08),.02,.02),LU+.42,.75)
-add(m,fund(pista('5-telenovela.mp3',.45,.45+MI-ME),.02,.03),ME,.5)
-FL=13.96;add(m,fund(pista(L2,FL-(DUR-EN),FL),.02,.1),EN,.65)
+add(m,fund(pista(P5,.45,.45+PL-.2-PU-.2),.03,.02),PU+.2,.7)
+a0=SA;add(m,fund(pista(P5,14.0-(LU-a0),14.0),.05,.02),a0,.72)
+add(m,fund(rapida(L2,2.0,S['o']-LU-.45,1.08),.02,.02),LU+.42,.85)
+add(m,fund(pista(P5,.45,.45+MI-ME),.02,.03),ME,.7)
+FL=13.96;add(m,fund(pista(L2,FL-(DUR-EN),FL),.02,.1),EN,.75)
