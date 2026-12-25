@@ -46,6 +46,6 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/prueba-poderes-del-barrio.mp4` | Prueba de estilo, sin voces: los poderes de los otros seis personajes, cada uno con su dimensión en 3D (42 s). No es para publicar |
 | `videos/modo-avion.mp4` | **Modo avión**: el Celular se vuela a la fiesta, y no es el único (38,5 s). Voces, con el vuelo, la caída y el rayo en 3D. Sin publicar |
 | `videos/el-reemplazo-del-celular.mp4` | **El reemplazo del celular**: llega uno más nuevo, y sale igualito al viejo (37,5 s). Voces y música latina de El Cargador. Sin publicar |
-| `videos/el-reemplazo-del-celular-v2.mp4` | **El reemplazo del celular, versión 2**: mismas voces con sus pausas completas y la música armada como en El Cargador v3 (38,3 s). Sin publicar |
+| `videos/el-reemplazo-del-celular-v2.mp4` | **El reemplazo del celular, versión 2**: mismas voces con más pausas naturales y la música armada como en El Cargador v3 (36,5 s). Sin publicar |
 
 El formato de las series nuevas (escenarios 3D, personajes dibujados, narrador) está en `animacion/`. Para rehacer un video con ropa: `animacion/hacer.sh bombillo`.
