@@ -1,0 +1,104 @@
+{
+ "guion": "guiones/feliz-navidad-ex.txt",
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "L": "NGuczaxV7CJACyG07XxA",
+  "C": "T2hVhY4eduzTokIkSWvV",
+  "O": "4XEbsjgNfNYAZsjyF0EG"
+ },
+ "tempo": {
+  "N": 1.0,
+  "L": 1.0,
+  "C": 1.0,
+  "O": 1.0
+ },
+ "pausas": {
+  "a": 0.06,
+  "b": 0.05,
+  "c": 0.08,
+  "d": 0.05,
+  "e": 0.24,
+  "f": 0.02,
+  "g": 0.12,
+  "h": 0.08,
+  "i": 0.22,
+  "j": 0.05,
+  "k": 0.55,
+  "l": 0.02,
+  "m": 0.14,
+  "n": 0.3
+ },
+ "corta": 0.34,
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "N",
+   "texto": "[mischievous storyteller, lively] Este celular le deseó feliz Navidad… a su ex."
+  },
+  {
+   "k": "b",
+   "quien": "C",
+   "texto": "[suspicious, sharp] ¿A quién le escribes?"
+  },
+  {
+   "k": "c",
+   "quien": "L",
+   "texto": "[nervous, sweet, faking] A todos mis contactos, mi amor."
+  },
+  {
+   "k": "d",
+   "quien": "C",
+   "texto": "[jealous telenovela diva] ¿Y el corazón… también es para todos?"
+  },
+  {
+   "k": "e",
+   "quien": "L",
+   "texto": "[panicked, defensive] ¡Ese se manda solo!"
+  },
+  {
+   "k": "f",
+   "quien": "O",
+   "texto": "[gossipy, shouting across a party] ¡Para la Batería, la ex!"
+  },
+  {
+   "k": "g",
+   "quien": "O",
+   "texto": "[scandalized, thrilled gossip] ¡Uy! ¡Que todavía piensa en usted!"
+  },
+  {
+   "k": "h",
+   "quien": "L",
+   "texto": "[conceited, dreamy] ¡Sabía que me extrañaba!"
+  },
+  {
+   "k": "i",
+   "quien": "C",
+   "texto": "[cold, sarcastic] ¿Y qué dice?"
+  },
+  {
+   "k": "j",
+   "quien": "L",
+   "texto": "[crushed, slow] ¿Quién… es?"
+  },
+  {
+   "k": "k",
+   "quien": "C",
+   "texto": "[laughing, mocking tenderly] Ay, mi amor… ¡ni te tiene guardado!"
+  },
+  {
+   "k": "l",
+   "quien": "L",
+   "texto": "[suspicious, slow] ¿Y ese corazón?"
+  },
+  {
+   "k": "m",
+   "quien": "C",
+   "texto": "[nervous, caught] Ese… se manda solo."
+  },
+  {
+   "k": "n",
+   "quien": "N",
+   "texto": "[amused] Etiqueta al que hoy le escribe a su ex."
+  }
+ ]
+}
