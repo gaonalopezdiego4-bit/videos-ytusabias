@@ -12,7 +12,7 @@ Rosalba de adentro: No abra, mijo.
 Narrador: Las dos tenían la misma voz.
 # El monte, en un recuerdo
 (La abuela, con una vela. En la pared, la sombra de una mujer que salta en un solo pie)
-Narrador: Su abuela le había hablado de la Patasola.
+Narrador: Su abuela le hablaba de la Patasola.
 Narrador: Copia a cualquiera… pero tiene una sola pierna.
 # La entrada, bajo la lluvia
 (Por la rendija, con la linterna: el barro)
