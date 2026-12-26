@@ -1,0 +1,90 @@
+{
+ "guion": "guiones/la-otra-rosalba.txt",
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "F": "PENDIENTE",
+  "D": "PENDIENTE"
+ },
+ "tempo": {
+  "N": 1.0,
+  "F": 1.0,
+  "D": 1.0
+ },
+ "corta": 0.34,
+ "pausas": {
+  "a": 0.2,
+  "b": 0.2,
+  "c": 0.12,
+  "d": 0.22,
+  "e": 0.1,
+  "f": 0.8,
+  "h": 0.2,
+  "i": 0.35,
+  "j": 0.7,
+  "k": 0.4,
+  "l": 0.75,
+  "m": 0.65
+ },
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "N",
+   "texto": "[whispering] Su esposa le sirve el café… y tocan la puerta."
+  },
+  {
+   "k": "b",
+   "quien": "N",
+   "texto": "[whispering] Afuera… está ella."
+  },
+  {
+   "k": "c",
+   "quien": "F",
+   "texto": "[desperate] ¡Mijo, ábrame! ¡Esa no soy yo!"
+  },
+  {
+   "k": "d",
+   "quien": "D",
+   "texto": "[calm, cold] No abra, mijo."
+  },
+  {
+   "k": "e",
+   "quien": "N",
+   "texto": "[whispering] Una es la Patasola."
+  },
+  {
+   "k": "f",
+   "quien": "N",
+   "texto": "[whispering] Salta en una sola pierna. Y copia a cualquiera."
+  },
+  {
+   "k": "h",
+   "quien": "N",
+   "texto": "A la de adentro la tapa la mesa."
+  },
+  {
+   "k": "i",
+   "quien": "N",
+   "texto": "La de afuera dejó dos huellas. [whispering] Mire el dedo gordo."
+  },
+  {
+   "k": "j",
+   "quien": "N",
+   "texto": "¿Cuál es su esposa: A o B?"
+  },
+  {
+   "k": "k",
+   "quien": "N",
+   "texto": "[whispering] Si dijo A, se salvó. Si dijo B… ya la dejó entrar."
+  },
+  {
+   "k": "l",
+   "quien": "N",
+   "texto": "[whispering] Las dos son del pie izquierdo."
+  },
+  {
+   "k": "m",
+   "quien": "F",
+   "texto": "[sweet, creepy] ¿Más café, mijo?"
+  }
+ ]
+}
