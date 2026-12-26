@@ -51,5 +51,6 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/tenemos-que-hablar.mp4` | **Tenemos que hablar**: al Celular le llega ese mensaje y del susto confiesa todo antes de que le pregunten (33,5 s). Comedia contada como terror: niebla, sillón que gira y faros en `animacion/epsusto.js`. Sin publicar |
 | `videos/prueba-la-cobija.mp4` | Prueba de la serie de terror "Algo le jala la cobija" (32,6 s), con voces de robot provisionales. No es para publicar. |
 | `videos/prueba-la-otra-rosalba.mp4` | Prueba en movimiento de los personajes 3D con esqueleto (13 s, sin voces): `animacion/gente3d.js`, escena en `eprosalba.js` y sonido con `rosalba_audio.py`. No es para publicar. |
+| `videos/prueba-leyenda-suspenso.mp4` | Muestra de escenarios y música de suspenso para "La otra Rosalba" (36 s, voz de robot): `animacion/epleyenda.js`, música propia en `epleyenda_sfx.py`. Guion sin aprobar por el jurado. No es para publicar. |
 
 El formato de las series nuevas (escenarios 3D, personajes dibujados, narrador) está en `animacion/`. Para rehacer un video con ropa: `animacion/hacer.sh bombillo`.
