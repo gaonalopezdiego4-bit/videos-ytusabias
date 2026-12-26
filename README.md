@@ -49,5 +49,6 @@ Metricool los descarga desde aquí para programar las publicaciones.
 | `videos/el-reemplazo-del-celular-v2.mp4` | **El reemplazo del celular, versión 2**: mismas voces con más pausas naturales y la música armada como en El Cargador v3 (36,5 s). Sin publicar |
 | `videos/feliz-navidad-a-mi-ex.mp4` | **Feliz Navidad… a mi ex**: el Celular le escribe a su ex y ella contesta "¿Quién es?" (31,3 s). Balcón, aviones de papel y gorros nuevos en `animacion/epnavidad.js`. Sin publicar |
 | `videos/tenemos-que-hablar.mp4` | **Tenemos que hablar**: al Celular le llega ese mensaje y del susto confiesa todo antes de que le pregunten (33,5 s). Comedia contada como terror: niebla, sillón que gira y faros en `animacion/epsusto.js`. Sin publicar |
+| `videos/prueba-la-cobija.mp4` | Prueba de la serie de terror "Algo le jala la cobija" (32,6 s), con voces de robot provisionales. No es para publicar. |
 
 El formato de las series nuevas (escenarios 3D, personajes dibujados, narrador) está en `animacion/`. Para rehacer un video con ropa: `animacion/hacer.sh bombillo`.
