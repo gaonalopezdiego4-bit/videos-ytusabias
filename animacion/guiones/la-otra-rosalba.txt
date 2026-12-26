@@ -1,5 +1,5 @@
 @titulo: La otra Rosalba
-@idea: Suspenso de leyenda contado de "usted", para votar. Su esposa Rosalba le sirve el café cuando otra Rosalba, idéntica, toca la puerta y dice que la de adentro no es ella. Una de las dos es la Patasola, un espanto del monte que copia a la gente pero tiene una sola pierna. Usted busca los pies: a la de adentro se los tapa la mesa; la de afuera dejó dos huellas en el barro. A primera vista parecen de una persona normal, pero el que se fija ve, antes de votar, que las dos tienen el dedo gordo del mismo lado: son del mismo pie, porque llegó saltando. El narrador le dice que mire el dedo gordo y pide votar cuál es su esposa: A, la de adentro; B, la de afuera. Después responde a los dos: el que dijo A se salvó y el que dijo B le abrió la puerta al espanto. El final muestra qué le pasa al que abrió.
+@idea: Suspenso de leyenda contado de "usted", para votar. Su esposa Rosalba le sirve el café cuando otra Rosalba, idéntica, toca la puerta y dice que la de adentro no es ella. Una de las dos es la Patasola, un espanto del monte que copia a cualquiera pero tiene una sola pierna. Cada una le da a usted un motivo para desconfiar de la otra: la de adentro no se quiere levantar de la mesa, que le tapa los pies; la de afuera dejó dos huellas en el barro, pero hay algo raro en ellas. Se vota a cuál creerle: A, la de adentro; B, la de afuera. El video termina ahí, con la puerta abriéndose sola, y no da la respuesta: queda en el comentario fijado, para que la gente discuta y vuelva a mirar. La prueba está a la vista: las dos huellas son del mismo pie.
 @escritor: opus
 @plataforma: instagram
 @canal: ytusabias
@@ -13,19 +13,16 @@ Rosalba de adentro: No abra, mijo.
 # El monte
 (Entre los árboles secos, con la luna detrás, la sombra de una mujer que salta en una sola pierna)
 Narrador: Una es la Patasola.
-Narrador: Salta en una sola pierna.
-Narrador: Y copia a cualquiera.
+Narrador: Copia a cualquiera. Pero tiene una sola pierna.
 # La puerta
-(Él alumbra con la vela, buscándoles los pies. Pista 1: la mesa le tapa los pies a la de adentro. Pista 2: por la rendija, dos huellas en el barro, completas y de cerca más de dos segundos: las dos tienen el dedo gordo del mismo lado)
-Narrador: A la de adentro la tapa la mesa.
-Narrador: La de afuera dejó dos huellas. Mire el dedo gordo.
-(Letrero grande, con las dos en pantalla: A, ADENTRO. B, AFUERA)
-Narrador: ¿Cuál es su esposa: A o B?
-# La entrada, antes de amanecer
-(La puerta se abre sola y la vela se apaga)
-Narrador: Si dijo A, se salvó.
-Narrador: Si dijo B… ya la dejó entrar.
-(Las mismas huellas, de cerca, con el dedo gordo encerrado en un círculo)
-Narrador: Las dos son del pie izquierdo.
-(Detrás de él, Rosalba llega saltando en una sola pierna, se detiene, ladea la cabeza y sonríe)
-Rosalba de afuera: ¿Más café, mijo?
+(Él alumbra con la vela. Por la rendija se asoma la de afuera)
+Rosalba de afuera: ¡Dígale que se levante!
+(La mesa le tapa los pies a la de adentro. Ella no se mueve)
+Rosalba de adentro: Estoy cansada, mijo. Mírele los pies a ella.
+(Por la rendija, dos huellas en el barro, de cerca y más de dos segundos: las dos tienen el dedo gordo del mismo lado)
+Narrador: Afuera hay dos huellas.
+(Letrero grande, con las dos en pantalla, mirándolo: A, ADENTRO. B, AFUERA)
+Narrador: ¿A cuál le cree: A o B?
+# La entrada
+(Él, con la vela en la mano. La tranca se corre sola y la puerta se abre despacio. La vela se apaga. Detrás de él se prenden dos ojos)
+Narrador: Decida rápido… que ya se abrió la puerta.

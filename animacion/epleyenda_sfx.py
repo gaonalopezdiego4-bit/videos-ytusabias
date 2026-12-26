@@ -1,6 +1,6 @@
 # "La otra Rosalba": música de suspenso hecha aquí (sin pistas de terceros) y efectos
 i0=open('epnevera_sfx.py').read();exec(i0[:i0.index("nv=W(")])
-A1=W('a','tocan',2.5)-.02;B0=S['b']-.12;D0=S['d']-.1;E0=S['e']-.16;F1=S['f']-.08;G0=E['f']+.12;H0=S['h']+.45;I0=S['i']-.1;J0=S['j']-.12;J1=E['j']+.40;K0=E['k']+.05;L0=S['l']+.40;M0=E['l']-.25;SO=W('k','ya',.8)-.1
+A1=W('a','tocan',2.5)-.02;B0=S['b']-.12;D0=S['d']-.1;E0=S['e']-.16;F1=S['f']-.08;G0=E['f']+.10;H0=S['h']-.1;I0=S['i']-.1;J0=S['j']-.12;J1=E['j']+.40;SO=W('k','ya',.8)-.1
 rg=np.random.default_rng(13)
 def env(d,a,b):
     t=T(d);return np.clip(t/a,0,1)*np.clip((d-t)/b,0,1)
@@ -46,11 +46,11 @@ add(m,cuerda(SO-J0,1244.5,1.5,.1,6.5,5),J0,.018);add(m,cuerda(SO-J1+.02,233.1,.4
 q=J1-.05;p=.72
 while q<SO-.1:add(m,lat(),q,.45);q+=p;p*=.92
 add(m,sub(),SO,.34)
-D1=DUR-K0;add(m,bajo(D1,46.2),K0,.17);add(m,cuerda(M0-K0+.1,184.99,.3,.08),K0,.06);add(m,cuerda(M0-K0+.1,196.0,.5,.08),K0,.06);add(m,sube(M0-K0,240,930),K0,.13)
-for f in(233.1,246.9,349.2,370.0,739.9,784.0):add(m,cuerda(1.5,f,.012,1.2,7,14),M0,.075)
-add(m,sub(1.8,80),M0,.6)
-for i,f in enumerate((659.3,622.3,466.2)):add(m,caja(f),S['m']+.05+.55*i,.12)
-add(m,cuerda(DUR-S['m'],311.1,.6,.05),S['m'],.05);add(m,sube(DUR-E['m'],300,1500),E['m'],.16)
+add(m,bajo(DUR-SO,46.2),SO,.17);add(m,sube(DUR-SO-.05,300,1700),SO,.17)
+for f in(233.1,246.9,349.2,370.0):add(m,cuerda(DUR-SO-.3,f,.05,.1,7,12),SO+.30,.045)
+for f in(739.9,784.0,1108.7):add(m,cuerda(DUR-SO-.85,f,.02,.05,7,14),SO+.85,.05)
+q=SO+.5;p=.42
+while q<DUR-.3:add(m,lat(),q,.6);q+=p;p*=.93
 # --- ambiente y efectos
 add(s,viento(DUR),0,.10);add(s,lluvia(B0,400,5200),0,.045);add(s,lluvia(D0-B0,600,8000),B0,.10);add(s,lluvia(E0-D0,200,1400),D0,.05);add(s,lluvia(J1-G0,250,2600),G0,.045)
 add(s,tt[:int(2.6*SR)],.02,.40)
@@ -61,6 +61,5 @@ for i in range(1,6):add(s,thud(),F1+.05+.55*i,.35+.11*i)
 add(s,noise(.5,900,3800)*np.hanning(int(.5*SR)),H0+.05,.10);add(s,sub(1.6),I0,.5)
 add(s,gp[:int(.7*SR)],S['j']+.55,.30);add(s,gp[:int(.7*SR)],S['j']+.80,.30)
 add(s,chirr(1.15),J1+.05,.09);add(s,noise(.35,500,3000)*np.hanning(int(.35*SR)),SO-.05,.28);add(s,toc(70),SO+.02,.6)
-for i in range(3):add(s,thud(),M0+.02+.26*(i+1),.8)
-add(s,step(),L0+.38,.5);add(s,step(),L0+.62,.5)
-g0=np.interp(np.arange(N)/SR,[0,J0,J0+.1,SO,SO+.6,K0,DUR],[1.75,1.75,1.4,1.1,.9,1.25,1.5]);m*=g0;s*=.85
+add(s,sub(1.0,70),SO+.85,.5)
+g0=np.interp(np.arange(N)/SR,[0,J0,J0+.1,SO,SO+.5,DUR],[1.75,1.75,1.4,1.1,1.0,1.5]);m*=g0;s*=.85
