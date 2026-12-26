@@ -1,36 +1,38 @@
 @titulo: Algo le jala la cobija
-@idea: Capítulo de prueba de una serie aparte, aprobada por el usuario: personas dibujadas y un narrador externo, sin los objetos del barrio. Terror con humor. A un hombre la mamá lo echó de la casa por no lavar ni un plato. Arrienda un apartamento baratísimo y embrujado, y descubre que el monstruo de debajo de la cama le lava la loza. Feliz, lo pone a hacer todo el oficio, hasta que el monstruo se va llorando. Esa noche algo más grande le jala la cobija: la mamá del monstruo, que viene a reclamar y lo pone a trapear a él.
+@idea: Terror con humor. A un hombre la mamá lo echó de la casa por no lavar ni un plato. Arrienda un apartamento embrujado y descubre que el monstruo de debajo de la cama le lava la loza; en vez de asustarse, le pone más oficio, hasta que el monstruo renuncia. A las tres vuelven a jalarle la cobija, pero no es el monstruo: es la mamá de él, que viene a presentarle al monstruo como su nuevo hijo, porque ese sí lava.
 @escritor: opus
 @plataforma: instagram
 @canal: ytusabias
+@serie: terror
 @estilo: Cabeza blanca y cuerpo redondo, en escenarios 3D oscuros.
 # El cuarto, de noche
-(Primer cuadro: la cobija ya se está deslizando sola. Reloj: 3:00. Neón rojo SE ARRIENDA, BARATÍSIMO. Él, tieso, con una torre de platos sucios al lado)
+(Primer cuadro: la cobija ya se está deslizando sola. Reloj: 3:00. Trueno. Él, tieso, con una torre de platos sucios al lado)
 Narrador: A las tres, algo le jaló la cobija.
 Narrador: Y él vivía solo.
-(Una foto en la pared: la mamá lo saca de la casa, con chancla y maleta)
+(Una foto en la pared: él abrazado con la mamá. El vidrio está roto)
 Narrador: La mamá lo echó por no lavar un plato.
 (En la pantalla verde de una cámara, una mano larga y negra sale de debajo de la cama)
 Narrador: Puso una cámara… y lo vio salir.
 # La cocina, a oscuras
-(La sombra enorme, de espaldas. Un trueno. Se prende la luz: el monstruo, con guantes amarillos y delantal)
+(La sombra enorme, de espaldas. Un trueno. Se prende la luz: el monstruo, con guantes amarillos y delantal rosado)
 Narrador: Le estaba lavando los platos.
-(Él va a salir corriendo con la maleta. Frena. Sonríe. Vuelve con otra torre de platos)
+(Él sale corriendo con la maleta. Frena. Mira los platos limpios, mira la maleta… y la suelta. Vuelve con otra torre de platos)
 # La sala
 (El monstruo, ojeroso, trapea. Él levanta los pies en el sofá, sin mirarlo)
 Monstruo: ¿Usted no le tiene miedo a nada?
 Hombre: Solo a lavar.
-(Al monstruo le tiembla la boca. Se va llorando con su maletita)
+(Al monstruo le tiembla la boca. Tira el delantal y se va llorando con su maletita)
 Narrador: El monstruo renunció.
 # El cuarto, otra noche
-(Reloj: 3:00. Silencio)
+(Reloj: 3:00. Silencio. La cobija empieza a deslizarse)
 Narrador: Pero a las tres…
-(La cobija sale volando. De debajo de la cama se levanta la mamá del monstruo: igual a él, tres veces más grande, con rulos y chancla. El monstruo se asoma detrás de ella)
-Mamá: ¿Usted puso a trapear a mi niño?
-Hombre: Señora… ¿busca trabajo?
-(Ella levanta la chancla. Se le va la sonrisa a él)
-Mamá: ¡Coja el trapero!
-# La sala
-(El monstruo y su mamá en el sofá, con los pies arriba. Él trapea con el delantal rosado)
-Mamá: Y mañana… llamo a la suya.
+(Él sonríe sin abrir los ojos)
+Hombre: ¿Volvió por más platos?
+(De debajo de la cama se levanta una sombra con rulos y chancla. Un relámpago: es la mamá de él)
+Mamá: No, mijo. Vine yo.
+Hombre: ¿¡Mamá!?
+(El monstruo se asoma detrás de ella, peinado de lado y con saco de lana, y ella le acaricia la cabeza)
+Mamá: Le presento a su hermano.
+Monstruo: Yo sí lavo.
+(La foto de la pared: ahora la mamá abraza al monstruo. Él, atrás, lava una torre de platos con el delantal rosado)
 Narrador: ¿Quién lava los platos en tu casa?

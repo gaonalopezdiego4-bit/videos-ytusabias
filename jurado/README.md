@@ -32,3 +32,6 @@ Una versión no llega a una fase sin aprobar la anterior, y cambiar una letra cr
 - El registro encadenado delata cambios, pero no los impide. Borrar las últimas entradas solo se nota comparando con el historial de git.
 - Los prompts están protegidos contra cambios sin registro, no contra lectura: el repositorio es público.
 - Las métricas (`resultados.jsonl`), la base y el panel no se suben. Metricool no está conectado al programa: Claude descarga los datos y los importa.
+
+## Series aparte
+Un guion con `@serie: NOMBRE` se evalúa con `jurado/serie-NOMBRE.md` en vez de `canal.md`. Umbrales, rúbricas y prompts son los mismos. Crear o cambiar una descripción exige registrarla con `rubrica` y aprobación del usuario.
