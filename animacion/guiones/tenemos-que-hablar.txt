@@ -1,5 +1,5 @@
 @titulo: Tenemos que hablar
-@idea: Comedia contada como película de terror. Al Celular le llega un mensaje de su mujer, la Cargador: "Tenemos que hablar." Muerto del susto, llega a la casa y, antes de que ella abra la boca, confiesa todo: que rompió el florero y que la suegra sí llamó, tres veces, y él le colgó. Con cada confesión se le baja la pila. Ella solo quería preguntarle qué iban a hacer el treinta y uno. Pero ahora él está en 1 %, ella tiene el cable en la mano, y ahora sí tienen que hablar.
+@idea: Comedia contada como película de terror. Al Celular le llega un mensaje de su mujer, la Cargador: "Tenemos que hablar." Muerto del susto, llega a la casa y, antes de que ella abra la boca, confiesa todo: que una vez cargó con otro cable y que la suegra sí llamó, tres veces, y él le colgó. Con cada confesión se le baja la pila. Ella solo quería preguntarle qué iban a hacer el treinta y uno. Pero ahora él está en 1 %, ella tiene el cable en la mano, y ahora sí tienen que hablar.
 @escritor: opus
 @plataforma: instagram
 @canal: ytusabias
@@ -16,11 +16,12 @@ Celular: Me escribió… con punto final.
 (a Doña Olla se le cae la tapa; le echa la bendición)
 Doña Olla: ¿Con punto? ¡Huya!
 # El cuarto
-(la puerta rechina. Ella está de espaldas en una silla, a oscuras. Relámpago. La silla gira despacio. Él se tropieza y cae de rodillas)
+(la puerta rechina. Ella está de espaldas en una silla, a oscuras. Relámpago. La silla gira despacio. Él cae de rodillas)
 Cargador: Siéntate.
 (él se le agarra de los pies; pila en 30)
-Celular: ¡Yo rompí el florero!
-Cargador: ¿Cuál florero?
+Celular: ¡Yo cargué con otro cable!
+(ella se para de un salto; chispas en las puntas)
+Cargador: ¿¡Con cuál cable!?
 (él se esconde detrás de la cortina; pila en 10)
 Celular: ¡Y tu mamá sí llamó!
 Cargador: ¿Mi mamá llamó?
@@ -31,4 +32,4 @@ Celular: Ah.
 (la pila le llega a 1 %. Él estira la mano hacia el cable; ella lo levanta para que no lo alcance. La puerta se cierra sola)
 Cargador: Pero ahora sí… tenemos que hablar.
 (oscuridad; solo se ven los ojos de los dos)
-Narrador: Escríbele eso a alguien… y apaga el celular.
+Narrador: Mándale un "tenemos que hablar" a alguien… y apaga el teléfono.

@@ -1,0 +1,116 @@
+{
+ "guion": "guiones/tenemos-que-hablar.txt",
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "L": "NGuczaxV7CJACyG07XxA",
+  "C": "T2hVhY4eduzTokIkSWvV",
+  "O": "4XEbsjgNfNYAZsjyF0EG"
+ },
+ "tempo": {
+  "N": 1.0,
+  "L": 1.0,
+  "C": 1.0,
+  "O": 1.0
+ },
+ "pausas": {
+  "a": 0.12,
+  "b": 0.35,
+  "c": 0.08,
+  "d": 0.1,
+  "e": 0.35,
+  "f": 0.35,
+  "g": 0.4,
+  "h": 0.12,
+  "i": 0.1,
+  "j": 0.12,
+  "k": 0.1,
+  "l": 1.35,
+  "m": 0.3,
+  "n": 0.42,
+  "o": 0.3,
+  "p": 0.3
+ },
+ "corta": 0.34,
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "N",
+   "texto": "[hushed horror storyteller] A este celular le llegó un mensaje… aterrador."
+  },
+  {
+   "k": "b",
+   "quien": "L",
+   "texto": "[trembling, horrified] \"Tenemos… que hablar.\""
+  },
+  {
+   "k": "c",
+   "quien": "L",
+   "texto": "[panicking] ¿Qué hice? ¿Qué hice?"
+  },
+  {
+   "k": "d",
+   "quien": "O",
+   "texto": "[worried gossip] Vecino, está pálido."
+  },
+  {
+   "k": "e",
+   "quien": "L",
+   "texto": "[whispering, terrified] Me escribió… con punto final."
+  },
+  {
+   "k": "f",
+   "quien": "O",
+   "texto": "[gasps, then shouts] ¿Con punto? ¡Huya!"
+  },
+  {
+   "k": "g",
+   "quien": "C",
+   "texto": "[icy, calm, menacing] Siéntate."
+  },
+  {
+   "k": "h",
+   "quien": "L",
+   "texto": "[sobbing, confessing] ¡Yo cargué con otro cable!"
+  },
+  {
+   "k": "i",
+   "quien": "C",
+   "texto": "[furious, jealous diva] ¿¡Con cuál cable!?"
+  },
+  {
+   "k": "j",
+   "quien": "L",
+   "texto": "[desperate, crying] ¡Y tu mamá sí llamó!"
+  },
+  {
+   "k": "k",
+   "quien": "C",
+   "texto": "[shocked] ¿Mi mamá llamó?"
+  },
+  {
+   "k": "l",
+   "quien": "L",
+   "texto": "[wailing] ¡Tres veces! ¡Y yo le colgué!"
+  },
+  {
+   "k": "m",
+   "quien": "C",
+   "texto": "[flat, confused] Era para ver qué hacíamos el treinta y uno."
+  },
+  {
+   "k": "n",
+   "quien": "L",
+   "texto": "[tiny, embarrassed] Ah."
+  },
+  {
+   "k": "o",
+   "quien": "C",
+   "texto": "[slow, sinister, sweet] Pero ahora sí… tenemos que hablar."
+  },
+  {
+   "k": "p",
+   "quien": "N",
+   "texto": "[amused, mischievous] Mándale un \"tenemos que hablar\" a alguien… y apaga el teléfono."
+  }
+ ]
+}
