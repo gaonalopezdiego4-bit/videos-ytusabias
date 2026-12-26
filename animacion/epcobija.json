@@ -1,0 +1,110 @@
+{
+ "guion": "guiones/la-cobija.txt",
+ "voces": {
+  "N": "eenbp9bQ68w4OociIBtA",
+  "H": "PENDIENTE",
+  "M": "PENDIENTE",
+  "A": "PENDIENTE"
+ },
+ "tempo": {
+  "N": 1.0,
+  "H": 1.0,
+  "M": 1.0,
+  "A": 1.0
+ },
+ "pausas": {
+  "a": 0.12,
+  "b": 0.12,
+  "c": 0.12,
+  "d": 0.35,
+  "e": 1.9,
+  "f": 0.1,
+  "g": 0.45,
+  "h": 0.7,
+  "i": 0.35,
+  "j": 0.3,
+  "k": 0.08,
+  "l": 0.12,
+  "m": 0.12,
+  "n": 1.0,
+  "o": 0.35
+ },
+ "corta": 0.34,
+ "lineas": [
+  {
+   "k": "a",
+   "quien": "N",
+   "texto": "[hushed horror storyteller] A las tres… algo le jaló la cobija."
+  },
+  {
+   "k": "b",
+   "quien": "N",
+   "texto": "[whispering] Y él… vivía solo."
+  },
+  {
+   "k": "c",
+   "quien": "N",
+   "texto": "[dry, matter-of-fact] La mamá lo echó por no lavar un plato."
+  },
+  {
+   "k": "d",
+   "quien": "N",
+   "texto": "[suspenseful] Puso una cámara… y lo vio salir."
+  },
+  {
+   "k": "e",
+   "quien": "N",
+   "texto": "[deadpan] Le estaba… lavando los platos."
+  },
+  {
+   "k": "f",
+   "quien": "M",
+   "texto": "[exhausted, out of breath monster] ¿Usted no le tiene miedo a nada?"
+  },
+  {
+   "k": "g",
+   "quien": "H",
+   "texto": "[lazy, relaxed] Solo a lavar."
+  },
+  {
+   "k": "h",
+   "quien": "N",
+   "texto": "[sad telenovela] El monstruo… renunció."
+  },
+  {
+   "k": "i",
+   "quien": "N",
+   "texto": "[hushed, ominous] Pero a las tres…"
+  },
+  {
+   "k": "j",
+   "quien": "H",
+   "texto": "[sleepy, smug] ¿Volvió por más platos?"
+  },
+  {
+   "k": "k",
+   "quien": "A",
+   "texto": "[slow, menacing mother] No, mijo… Vine yo."
+  },
+  {
+   "k": "l",
+   "quien": "H",
+   "texto": "[terrified scream] ¿¡Mamá!?"
+  },
+  {
+   "k": "m",
+   "quien": "A",
+   "texto": "[proud, sweet] Le presento a su hermano."
+  },
+  {
+   "k": "n",
+   "quien": "M",
+   "texto": "[proud, childlike] Yo sí lavo."
+  },
+  {
+   "k": "o",
+   "quien": "N",
+   "texto": "[amused] ¿Quién lava los platos… en tu casa?"
+  }
+ ]
+}
