@@ -7,7 +7,7 @@ def notif(f=1760):
     t=T(.16);return (np.sin(2*np.pi*f*t)+.4*np.sin(2*np.pi*f*1.5*t))*np.exp(-t*26)
 S0=lambda k:S[k]-.05
 w0=lambda k,x,d:wd(k,x,d)-.05
-A2=w0('a','mensaje',1.4);B2=w0('b','hablar',1.1);D0=S0('d')-.12;E2=w0('e','con',1.3);F2=w0('f','huya',1.4);R0=E['f']+.05;G2=S0('g')+.12;H2=w0('h','otro',1.5);L2=w0('l','¡y',1.3);LU=E['l']+.12;O2=w0('o','tenemos',1.5);P0=E['o']+.16;P2=w0('p','y',2.2)
+A2=w0('a','mensaje',1.4);B2=w0('b','hablar',1.1);D0=S0('d')-.12;E2=w0('e','con',1.3);F2=w0('f','huya',1.4);R0=E['f']-.12;G2=S0('g')+.34;H2=w0('h','otro',1.5);L2=w0('l','¡y',1.3);LU=E['l']+.04;O2=w0('o','tenemos',1.5);P0=E['o']+.16;P2=w0('p','y',2.2)
 def viento(d,q=.5):
     t=T(d);x=noise(d,180,900)*(.55+.45*np.sin(2*np.pi*q*t))+.35*noise(d,900,1700)*np.maximum(0,np.sin(2*np.pi*q*.7*t+1))**3;return x*np.minimum(1,np.minimum(t/.15,(d-t)/.15))
 def rechina(d=.6):
@@ -34,7 +34,7 @@ for i in range(3):add(s,ding(880),S0('l')+.05+.16*i,.14)
 for q in(L2+.05,L2+.7):add(s,latido(),q,.55)
 # la lámpara
 add(s,pop(1800,2600,.05),LU,.6);add(s,pop(400,1200,.12),LU+.14,.3);add(s,fxs('resorte')[:int(.5*SR)],LU+.5,.10)
-add(s,ding(523),S0('n')+1.0,.14);add(s,ding(440),S0('n')+1.14,.14);add(s,whoosh(.35),S0('o')+.15,.35)
+add(s,ding(523),S0('n')+.5,.14);add(s,ding(440),S0('n')+.64,.14);add(s,whoosh(.35),S0('o')+.15,.35)
 for q in np.arange(S0('o')+.42,P0-.3,.42):add(s,step(),float(q),.4)
 add(s,noise(.15,2000,7000)*np.linspace(1,.2,int(.15*SR)),O2,.18);add(s,rechina(.35),P0-.36,.12);add(s,thud(),P0-.03,1.1)
 # la calle otra vez
