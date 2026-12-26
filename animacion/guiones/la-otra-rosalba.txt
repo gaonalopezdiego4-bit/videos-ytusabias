@@ -1,28 +1,29 @@
 @titulo: La otra Rosalba
-@idea: Terror de leyenda colombiana. En una finca cafetera, Rosalba sirve el café cuando otra Rosalba, con la misma voz, toca la puerta. Una es su mujer y la otra es la Patasola, un espanto del monte que tiene una sola pierna y copia a la gente. Eliécer mira las huellas de afuera, ve dos y abre. Al amanecer descubre que las dos huellas son del mismo pie: había llegado saltando.
+@idea: Terror de leyenda contado en segunda persona, para votar. Su esposa le sirve el café cuando otra, idéntica, toca la puerta y dice que la de adentro no es ella. Una es la Patasola, un espanto que copia a la gente y tiene una sola pierna. Usted revisa una pista por cada lado, todas se contradicen, y tiene que escoger. Al amanecer una huella le muestra en qué se equivocó.
 @escritor: opus
 @plataforma: instagram
 @canal: ytusabias
 @serie: terror
 # La cocina de la finca, de noche
-(La casa cortada por la mitad: adentro, Rosalba sirve café; afuera, bajo la lluvia, otra Rosalba idéntica toca la puerta)
-Narrador: Rosalba servía el café… cuando Rosalba tocó la puerta.
-Rosalba de afuera: Eliécer, ábrame. La de adentro no soy yo.
-Rosalba de adentro: No abra, mijo.
-Narrador: Las dos tenían la misma voz.
+(La casa cortada por la mitad: una Rosalba sirve café adentro; otra, idéntica, llega corriendo bajo la lluvia y golpea)
+Narrador: Su esposa le sirve el café… y tocan la puerta.
+Narrador: Es su esposa.
+Rosalba de afuera: ¡Mijo, ábrame! ¡Esa no soy yo!
+Rosalba de adentro: No abra. Se le enfría el café.
 # El monte, en un recuerdo
-(La abuela, con una vela. En la pared, la sombra de una mujer que salta en un solo pie)
-Narrador: Su abuela le hablaba de la Patasola.
+(La sombra de una mujer que salta en un solo pie entre los cafetales)
+Narrador: Una es la Patasola.
 Narrador: Copia a cualquiera… pero tiene una sola pierna.
-# La entrada, bajo la lluvia
-(Por la rendija, con la linterna: el barro)
-Narrador: Se asomó por la rendija. Dos huellas. Dos pies.
-Narrador: Entonces abrió.
-Rosalba de adentro: ¿Qué hizo, Eliécer?
-(Se apaga la lámpara. Un grito. Cuando vuelve la luz, solo queda una Rosalba, mojada, sirviendo el café)
-Rosalba de afuera: Qué frío hacía, mijo.
+# La puerta
+(Él mira por debajo de la mesa: el mantel tapa los pies de la de adentro. Mira por la rendija: afuera hay dos huellas)
+Narrador: A la de adentro la tapa la mesa.
+Narrador: Afuera hay dos huellas.
+Rosalba de afuera: ¡Mijo, tengo frío!
+Narrador: ¿A cuál le cree?
+Narrador: A, adentro. B, afuera.
+(Letrero grande: A o B. Tres golpes en la puerta. Él abre)
 # La entrada, al amanecer
-(Él barre. Se agacha. Las huellas, de cerca)
-Narrador: Al amanecer volvió a mirar las huellas.
-Narrador: Las dos… eran del pie izquierdo.
-(Detrás de él, en la puerta, Rosalba sonríe. Debajo de la falda, un solo pie. Letrero: ¿A CUÁL LE CREÍSTE?)
+(Las dos huellas, de cerca: las dos tienen el dedo gordo del mismo lado)
+Narrador: Dos huellas, sí. Pero del mismo pie.
+(Detrás de él, Rosalba llega saltando en una sola pierna, se detiene y sonríe)
+Rosalba de afuera: ¿Más café, mijo?
