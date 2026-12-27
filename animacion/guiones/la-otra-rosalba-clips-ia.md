@@ -21,7 +21,22 @@ Full body character of Eliécer, a Colombian coffee farmer man in his fifties, t
 Old Colombian farmhouse kitchen at night lit by a single candle, cracked plaster walls, old family portraits, wooden table with a long cloth reaching the floor, tin coffee pot, window with bare branches and moonlight, rain outside, no people.
 ```
 
-## Clips
+## Todo en un solo clip (Kling 4.5 en Higgsfield)
+Ajustes: modo References con las imágenes de Rosalba y Eliécer, 32 segundos, 9:16, primero **480p Draft**. Si sale bien, "Generate in 1080p". Sin probar todavía.
+```
+Stylized 3D animated feature film look, expressive faces, detailed hair and fabric, cinematic candlelight and blue moonlight, slow suspense. No text, no music. ROSALBA: image 1. ELIÉCER: image 2. Two identical Rosalbas: one INSIDE, dry; one OUTSIDE, soaked by rain. Spanish dialogue, Colombian accent. NARRATOR: deep male whisper, off screen.
+[0-4s] Old farmhouse kitchen, one candle. Rosalba pours coffee behind a table with a floor-length cloth. Three knocks; she freezes. Narrator: "Su esposa le sirve el café… y tocan la puerta."
+[4-8s] Outside, rain and fog, identical soaked Rosalba pleads at the door, low fog hides her feet. Narrator: "Afuera… está ella." Outside Rosalba, desperate: "¡Mijo, ábrame! ¡Esa no soy yo!"
+[8-10s] Inside Rosalba, lit from below, stares without blinking. Calm: "No abra, mijo."
+[10-15s] Misty forest, huge full moon, silhouette of a woman with two braids hops toward camera on one single leg. Narrator: "Una es la Patasola. Copia a cualquiera. Pero tiene una sola pierna."
+[15-17s] Through a crack in the door, outside Rosalba shouts: "¡Dígale que se levante!"
+[17-21s] Eliécer holds a candle toward the table; inside Rosalba stays seated, legs hidden by the cloth: "Estoy cansada, mijo. Mírele los pies a ella."
+[21-24s] Top view of wet mud: two bare footprints side by side, both left feet, candlelight passes over them. Narrator: "Afuera hay dos huellas… iguales."
+[24-27s] House cut in half by a wall: left, inside Rosalba in warm light; right, outside Rosalba in blue rain. Both slowly look at camera. Narrator: "¿A cuál le cree: A o B?"
+[27-32s] From outside, the door creaks open by itself, Eliécer with a candle in the doorway. The candle goes out. Darkness. Two pairs of glowing eyes open, one behind him, one in front of him. Narrator: "Decida rápido… que ya se abrió la puerta."
+```
+
+## Clips sueltos (si el de una sola pieza no sale)
 | # | Dura | Voz encima |
 |---|---|---|
 | 01 | 3 s | Su esposa le sirve el café… |
